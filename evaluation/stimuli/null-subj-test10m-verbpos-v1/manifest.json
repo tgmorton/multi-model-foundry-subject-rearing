@@ -4,25 +4,25 @@
     "baseline": {
       "ablation_registry_name": "identity",
       "output_sha256": {
-        "subject_drop.csv": "c73aac7ca109413cc4a24245cf15fa8ed99d9c253cd275ea8ccdc2eebc89e995"
+        "subject_drop.csv": "550064b511e78a5dd02a2d7afa806f62c4e50cb5b23e3ac219bbd08173e8c694"
       },
-      "pairs": 1573,
-      "rows": 3146
+      "pairs": 1572,
+      "rows": 3144
     }
   },
   "description": "Verb x position balanced null-subject pairs: main-clause subject pronouns sampled from the unseen test split (test_10M) with their real preceding context, 12 per verb x position3 cell (44 verbs; line_initial / sentence_initial / after_marker); recoverability deciles are covariates. See README.md.",
   "format_version": "condition-matched-stimuli.v1",
-  "item_key_sha256": "709cb857db634fb9d21780876520c24dc879ab0150be6328616760fb6e44218f",
+  "item_key_sha256": "1097cc7e3b7a96a1b21152ae15fdfd73a293529305790663aad022ec6b4c1a20",
   "rater": [
     "robbi"
   ],
   "sets": {
     "verbpos": {
-      "accepted_on_review": 575,
-      "cells_short": 4,
+      "accepted_on_review": 1572,
+      "cells_short": 5,
       "childes_min_sites": 25,
       "dir": "verbpos_v1",
-      "excluded_on_review": 581,
+      "excluded_on_review": 623,
       "extra_cols": [
         "decile_rater_base_s18500",
         "surp_rater_base_s18500"
@@ -30,14 +30,15 @@
       "extra_raters": [
         "rater_base_s18500"
       ],
+      "kept_from_earlier_draw": 1572,
       "label": "robbi",
       "max_item_tokens": 110,
       "min_gap_lines": 6,
       "n_candidates": 178285,
-      "n_items": 1573,
-      "n_pool": 38413,
+      "n_items": 1572,
+      "n_pool": 38371,
       "null_bare_verb_items": 238,
-      "pairs": 1573,
+      "pairs": 1572,
       "per_cell": 12,
       "pool": null,
       "position": "verbpos",
@@ -46,13 +47,13 @@
         "sentence_initial",
         "after_marker"
       ],
-      "reviewed_sha256": "ade778dbf7cac08d0253192aa164325ef79126d38834f9fffb61a08aea2306fa",
+      "reviewed_sha256": "3a3f9ed98c0600e5b1d27c3ad343a8cdd40f4a809e57f97937a3515ceec91676",
       "seed": 20261207,
       "target_words": [
         4,
         20
       ],
-      "unreviewed": 998,
+      "unreviewed": 0,
       "verbs": [
         "will",
         "am",
@@ -101,6 +102,6 @@
       ]
     }
   },
-  "vetted": false,
-  "vetting": "NOT VETTED. No person has read these items. 575 of the 1573 were accepted by a model reader in earlier draws (2026-11-12 to 2026-11-18); the other 998 are unread. Automatic checks only: the surface checks of sample_sets.clean(), deleting the pronoun gives exactly the null version, no duplicate target or context, hotspot positions. Built with --unvetted, so eval_v2_cell.py refuses the root until the unread items are reviewed and the root is rebuilt without that flag."
+  "vetted": true,
+  "vetting": "Read by a model reader, not by a person: every one of the 1572 items has an accepting verdict in reviewed.csv (review_batches.py). Automatic checks: the surface checks of sample_sets.clean(), deleting the pronoun gives exactly the null version, no duplicate target or context, hotspot positions."
 }
