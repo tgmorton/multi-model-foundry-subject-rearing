@@ -44,6 +44,13 @@ def main() -> None:
     ap.add_argument("--built", required=True, help="date the root was built (recorded in the manifest)")
     ap.add_argument("--vetting", required=True, help="who checked what, in one sentence")
     ap.add_argument("--allow-unreviewed", action="store_true")
+    ap.add_argument("--unvetted", action="store_true",
+                    help="write \"vetted\": false; eval_v2_cell.py refuses the root until it is rebuilt without this flag")
+    ap.add_argument("--extra-key-cols", nargs="*", default=[],
+                    help="more columns of sets.parquet to carry into item_key.csv (e.g. verb position3)")
+    ap.add_argument("--condition-cols", nargs="*", default=None,
+                    help="name each row's condition from these columns joined by '_' (default: <cell>_d<decile>)")
+    ap.add_argument("--description", default=None, help="manifest description (default: the decile-set text)")
     a = ap.parse_args()
 
     frames, set_meta = [], {}
@@ -52,7 +59,13 @@ def main() -> None:
         d = Path(d)
         s = pd.read_parquet(d / "sets.parquet")
         meta = json.loads((d / "sets.meta.json").read_text())
-        rv = pd.read_csv(d / "reviewed.csv")
+        if (d / "reviewed.csv").exists():
+            rv = pd.read_csv(d / "reviewed.csv")
+        elif a.allow_unreviewed:
+            rv = pd.DataFrame({"cand_id": pd.Series(dtype="int64"), "problem": pd.Series(dtype="object"),
+                               "null_grammatical": pd.Series(dtype="object")})
+        else:
+            raise SystemExit(f"{name}: no reviewed.csv in {d}")
         ok = set(rv[rv.problem == "none"].cand_id)
         unread = int((~s.cand_id.isin(ok)).sum())
         if unread and not a.allow_unreviewed:
@@ -62,7 +75,7 @@ def main() -> None:
         s = s.merge(rv[["cand_id", "null_grammatical"]], on="cand_id", how="left")
         frames.append(s)
         set_meta[name] = {**meta, "dir": d.name, "pairs": len(s), "unreviewed": unread,
-                          "reviewed_sha256": sha256(d / "reviewed.csv")}
+                          "reviewed_sha256": sha256(d / "reviewed.csv") if (d / "reviewed.csv").exists() else None}
     allrows = pd.concat(frames, ignore_index=True)
     # one row per distinct item; an item drawn into two sets must be the same text in both
     key = ["pool", "cand_id"]
@@ -85,7 +98,9 @@ def main() -> None:
     for category, g in items.groupby("category"):
         rows = []
         for r in g.itertuples():
-            common = {"item_id": r.item_id, "category": category, "condition": f"{r.cell}_d{r.decile}",
+            condition = ("_".join(str(getattr(r, c)) for c in a.condition_cols) if a.condition_cols
+                         else f"{r.cell}_d{r.decile}")
+            common = {"item_id": r.item_id, "category": category, "condition": condition,
                       "context": r.context, "language": "en", "names": "", "generator": f"test_10M:{r.stem}",
                       "cell": r.cell, "decile": r.decile, "pool": r.pool, "cand_id": r.cand_id, "sets": r.sets}
             rows.append({**common, "pronoun_status": 1, "target": r.target_overt, "hotspot_token": r.hotspot_token,
@@ -98,15 +113,19 @@ def main() -> None:
         assert not bad, f"{category}: hotspot does not match at {bad[:5]}"
         d.to_csv(out / f"{category}.csv", index=False)
         shas[f"{category}.csv"] = sha256(out / f"{category}.csv")
+    missing = [c for c in a.extra_key_cols if c not in items]
+    assert not missing, f"--extra-key-cols not in sets.parquet: {missing}"
     key_cols = (["item_id", "pool", "cand_id", "sets"] + [f"in_{n}" for n in set_meta] + KEEP
+                + [c for c in a.extra_key_cols if c not in KEEP]
                 + ["null_grammatical", "context", "target_overt", "target_null"])
     items[key_cols].to_csv(a.root / "item_key.csv", index=False)
     manifest = {
         "format_version": "condition-matched-stimuli.v1",
-        "vetted": True,
+        "vetted": not a.unvetted,
         "vetting": a.vetting,
         "built": a.built,
-        "description": "Decile-graded null-subject pairs sampled from the unseen test split (test_10M) with their "
+        "description": a.description or
+                       "Decile-graded null-subject pairs sampled from the unseen test split (test_10M) with their "
                        "real preceding context; one distinct item per row pair, set membership in item_key.csv",
         "rater": sorted({m["label"] for m in set_meta.values()}),
         "sets": set_meta,
