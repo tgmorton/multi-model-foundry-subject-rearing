@@ -20,7 +20,9 @@ fewest. Sentences that open with a dash or a quote mark are left out (a dash ope
 subtitles, so "sentence-initial" would not mean what it says), and so are restarts where the context ends
 in the very pronoun the sentence opens with. Items that an earlier review accepted are taken first, then
 a fixed pseudo-random order, so a redraw keeps every item that is still eligible. Two drawn items are never
-within --min-gap-lines of each other in a corpus file. Thin cells are drawn first.
+within --min-gap-lines of each other in a corpus file. Thin cells are drawn first. With --keep-drawn, every
+item of an earlier draw that is still eligible stays where it was and only the gaps left by rejected items
+are filled.
 
 The same surface checks and limits as sample_sets.py apply (clean(), main-clause positions, target length,
 rater tokens). Deleting the pronoun must give exactly the null version. Two more labels are kept as
@@ -135,6 +137,9 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=20261207)
     ap.add_argument("--reviewed", type=Path, default=None, help="reviewed.csv of earlier reads (accepted items go first)")
     ap.add_argument("--exclude", type=Path, nargs="*", default=[], help="files of cand_ids rejected on review")
+    ap.add_argument("--keep-drawn", type=Path, default=None,
+                    help="sets.parquet of an earlier draw: every item of it that is still eligible stays in its cell, "
+                         "and only the gaps are filled (a redraw after review then changes nothing else)")
     a = ap.parse_args()
     a.out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -204,6 +209,12 @@ def main() -> None:
 
     avail = pool.groupby(["verb", "position3"]).size().unstack(fill_value=0).reindex(index=a.verbs, columns=POSITIONS, fill_value=0)
     taken: dict = {}
+    keep = set()
+    if a.keep_drawn and a.keep_drawn.exists():
+        keep = set(pd.read_parquet(a.keep_drawn, columns=["cand_id"]).cand_id)
+    pool = pool.assign(kept=pool.cand_id.isin(keep))
+    for r in pool[pool.kept].itertuples():             # kept items hold their lines before anything new is drawn
+        taken.setdefault(r.stem, []).append(r.line_idx)
 
     def free(stem, line):
         return all(abs(line - t) >= a.min_gap_lines for t in taken.get(stem, ()))
@@ -212,10 +223,14 @@ def main() -> None:
     cells = sorted(((v, p) for v in a.verbs for p in POSITIONS), key=lambda vp: avail.loc[vp[0], vp[1]])
     for verb, pos in cells:
         u = pool[(pool.verb == verb) & (pool.position3 == pos)].sort_values(["accepted", "rand"], ascending=[False, True])
-        queues = {k: list(g.itertuples()) for k, g in u.groupby(["genre_group", "person"], sort=True)}
+        kept = u[u.kept].head(a.per_cell)
+        queues = {k: list(g.itertuples()) for k, g in u[~u.kept].groupby(["genre_group", "person"], sort=True)}
         count = {k: 0 for k in queues}
-        by_genre, by_person = {}, {}
-        got = []
+        by_genre, by_person = kept.genre_group.value_counts().to_dict(), kept.person.value_counts().to_dict()
+        for k, n in kept.groupby(["genre_group", "person"]).size().items():
+            if k in count:
+                count[k] = int(n)
+        got = list(kept.cand_id)
         while len(got) < a.per_cell and queues:
             # the source group with the fewest items so far, then the person with the fewest
             k = min(queues, key=lambda q: (by_genre.get(q[0], 0), by_person.get(q[1], 0), count[q], q))
@@ -245,7 +260,7 @@ def main() -> None:
     sets.insert(0, "item_id", np.arange(1, len(sets) + 1))
     assert sets.cand_id.is_unique and sets.norm_target.is_unique, "duplicate item or target"
     assert not sets.duplicated(["context", "target_overt"]).any(), "duplicate context and target"
-    sets.drop(columns=["rand", "norm_target", "exact_diff"]).to_parquet(a.out_dir / "sets.parquet")
+    sets.drop(columns=["rand", "norm_target", "exact_diff", "kept"]).to_parquet(a.out_dir / "sets.parquet")
     pd.DataFrame(short, columns=["verb", "position3", "wanted", "found", "available"]).to_csv(a.out_dir / "shortfall.csv", index=False)
     counts = sets.groupby(["verb", "position3"]).size().unstack(fill_value=0).reindex(index=a.verbs, columns=POSITIONS, fill_value=0)
     table = counts.add_prefix("drawn_").join(avail.add_prefix("available_"))
@@ -261,7 +276,8 @@ def main() -> None:
             "extra_raters": a.extra_rater, "extra_cols": extra_cols, "cells_short": len(short),
             "excluded_on_review": len(rejected), "accepted_on_review": int(sets.accepted.sum()),
             "null_bare_verb_items": int(sets.null_bare_verb.sum()), "childes_min_sites": a.childes_min,
-            "max_item_tokens": a.max_item_tokens, "target_words": a.target_words, "min_gap_lines": a.min_gap_lines}
+            "max_item_tokens": a.max_item_tokens, "target_words": a.target_words, "min_gap_lines": a.min_gap_lines,
+            "kept_from_earlier_draw": int(sets.kept.sum())}
     (a.out_dir / "sets.meta.json").write_text(json.dumps(meta, indent=2))
     pd.set_option("display.width", 200)
     print(f"drew {len(sets):,} items in {int((counts > 0).values.sum())} cells; {len(short)} cells short; "
