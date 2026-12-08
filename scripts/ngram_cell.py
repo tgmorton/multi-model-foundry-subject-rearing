@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """N-gram baseline cells: estimate order-1..5 models on a training corpus and score evaluation stimuli.
 
-One run covers one language and condition. For each order it builds a model on growing samples of the
-corpus (the "checkpoints") and scores every requested benchmark, writing the same tables an eval_v2 cell
-writes (items / pairs / per_token / checkpoints, one parquet per cell under <output_root>/<benchmark>/), so
-the analysis scripts read n-gram cells next to neural ones.
+One run covers one language and condition; the condition is the name of a composed corpus directory, so any
+corpus the neural models train on can be given (baseline, impoverish_case, pdrop2_rand50_base, ...). For each
+order it builds a model on growing samples of the corpus (the "checkpoints") and scores the benchmarks, writing
+the same tables an eval_v2 cell writes (items / pairs / per_token / checkpoints, one parquet per cell under
+<output_root>/<benchmark>/), so the analysis scripts read n-gram cells next to neural ones. Without --benchmark
+the benchmarks are the ones the neural cells of that condition are scored on, and every benchmark is read in the
+rendering that matches the condition's intervention (scripts/ngram_benchmarks.py).
 
     cell id           ngram_<n>-<lang>-<condition>-h0-s<seed>     (h0 is a placeholder; see below)
     architecture      ngram_<n>
@@ -18,7 +21,10 @@ for English is byte-identical to raw train_90M). It is read the way the trainer 
 checksums verified (top-level *.train in sorted order when there is no manifest), one sentencepiece encoding
 per line, no BOS/EOS, all lines concatenated and cut into chunks of --chunk_size tokens, the short remainder
 dropped. When the trainer's own chunked cache for the same corpus and tokenizer is on the volume, the chunks
-are compared with it and the run stops if they differ. A
+are compared with it and the run stops if they differ. With --source cache (or cache_or_text) the chunks are
+taken from that cache instead of being tokenized again: the same token chunks the neural models were fed, in a
+few seconds instead of minutes. The unigram table for SLOR is then counted over the chunks, which leaves out the
+last partial chunk of the corpus (under 1,000 tokens). A
 sample of T tokens is the first T / chunk_size chunks of one seeded permutation of the chunks, so samples
 are nested and, like a neural run's first epoch, each is a random part of the corpus. The last checkpoint
 is every chunk: one pass over the corpus. An n-gram model has no training noise; the only randomness is
@@ -33,9 +39,8 @@ target's summed log probability minus its summed add-one unigram log probability
 corpus (the definition of evaluation/unigram.py), per target token. The same unigram table is used at every
 checkpoint, as in eval_v2.
 
-    python scripts/ngram_cell.py --lang en --data_root /mnt/data \\
-        --benchmark null_subj_v2_condition_matched_v1=evaluation/stimuli/null-subj-v2-matched-v1 \\
-        --output_root /tmp/ngram_out [--publish]
+    python scripts/ngram_cell.py --lang en --condition pdrop2_rand50_base --data_root /mnt/data \\
+        --source cache_or_text --end_state_only --output_root /tmp/ngram_out [--publish]
 """
 from __future__ import annotations
 
@@ -56,13 +61,17 @@ import pandas as pd
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 from evaluation.ngram_kn import KNModel  # noqa: E402
+from ngram_benchmarks import benchmarks_for, stimulus_condition  # noqa: E402
 
 log = logging.getLogger("ngram_cell")
 STEP_TOKENS = 512_000                      # tokens per optimizer step of the GPT-2 large runs
 DEFAULT_SAMPLES = [512_000 * 2 ** i for i in range(8)]     # 512k ... 65.536M: the neural anchors inside epoch 1
 SCORING_VERSION = "ngram-kn-v1"
+TABLES = ("items", "pairs", "per_token", "checkpoints")
+TRAINER_DATA_ROOT = "/opt/repo/data"       # where the training pods link the volume (scripts/wave2_launcher.py)
 
 
 def peak_rss_gb() -> float:
@@ -122,18 +131,51 @@ def load_token_stream(corpus_dir: Path, sp, max_lines_per_file=None, threads: in
     return np.concatenate(parts)
 
 
-def find_trainer_cache(chunked_root: Path, corpus_hash: str, tokenizer_sha: str, chunk_size: int):
-    """Directory of the trainer's chunked cache for this corpus content, tokenizer and chunk length, or None."""
-    for meta_file in sorted(chunked_root.glob("*/meta.json")):
+def trainer_cache_key(corpus_path: str, corpus_hash: str, tokenizer_sha: str, chunk_size: int) -> str:
+    """model_foundry.cache_keys.compute_cache_key for an unmanipulated corpus, from the hashes instead of the files."""
+    payload = {"corpus_path": corpus_path, "corpus_content_hash": corpus_hash, "tokenizer_hash": tokenizer_sha,
+               "tokenizer_source": "tokenizer.model", "max_sequence_length": int(chunk_size), "manipulation": []}
+    blob = json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(blob).hexdigest()[:12]
+
+
+def find_trainer_cache(data_root: Path, corpus_dir: Path, corpus_hash: str, tokenizer_sha: str, chunk_size: int):
+    """Directory of the trainer's chunked cache for this corpus, tokenizer and chunk length, or None.
+
+    The cache key hashes the corpus path as the training pod saw it, so the key is computed for that path
+    (/opt/repo/data/<path under the data root>) and for the path as given; the cache's own meta.json then has to
+    name the same corpus content and tokenizer. (Reading every meta.json instead took three minutes on CephFS.)
+    """
+    paths = []
+    try:
+        rel = Path(os.path.abspath(corpus_dir)).relative_to(os.path.abspath(data_root))
+        paths.append(f"{TRAINER_DATA_ROOT}/{rel.as_posix()}")
+    except ValueError:
+        pass
+    paths.append(os.path.abspath(corpus_dir))
+    for path in paths:
+        d = data_root / "chunked" / trainer_cache_key(path, corpus_hash, tokenizer_sha, chunk_size)
         try:
-            m = json.loads(meta_file.read_text())
+            m = json.loads((d / "meta.json").read_text())
         except (OSError, ValueError):
             continue
         if (m.get("corpus_content_hash") == corpus_hash and m.get("tokenizer_hash") == tokenizer_sha
-                and m.get("max_sequence_length") == chunk_size and not m.get("manipulation")
-                and m.get("packing", "contiguous") == "contiguous"):
-            return meta_file.parent
+                and m.get("max_sequence_length") == chunk_size and not m.get("manipulation")):
+            return d
     return None
+
+
+def load_trainer_chunks(cache_dir: Path, chunk_size: int) -> np.ndarray:
+    """The dataset the trainer chunked, as an int32 array (n_chunks, chunk_size)."""
+    from datasets import load_from_disk
+    ds = load_from_disk(str(cache_dir))
+    parts = []
+    for part in ds.data.column("input_ids").chunks:           # arrow record batches, in row order
+        flat = part.flatten().to_numpy(zero_copy_only=False)
+        if len(flat) != len(part) * chunk_size:
+            raise SystemExit(f"trainer cache {cache_dir}: a chunk is not {chunk_size} tokens long")
+        parts.append(np.asarray(flat, dtype=np.int32))
+    return np.concatenate(parts).reshape(-1, chunk_size)
 
 
 def same_as_trainer_cache(chunks: np.ndarray, cache_dir: Path) -> bool:
@@ -155,11 +197,29 @@ def same_as_trainer_cache(chunks: np.ndarray, cache_dir: Path) -> bool:
     return True
 
 
+def tables_on_s3(s3, bucket: str, benchmarks: list, cell: str) -> bool:
+    """True when every table of this cell, for every benchmark, is on S3 already (whatever its content)."""
+    from botocore.exceptions import ClientError
+    for name in benchmarks:
+        for table in TABLES:
+            try:
+                s3.head_object(Bucket=bucket, Key=f"eval_results/{name}/{table}/cell_id={cell}.parquet")
+            except ClientError as exc:
+                if str(exc.response.get("Error", {}).get("Code", "")) in {"404", "NoSuchKey", "NotFound"}:
+                    return False
+                raise
+    return True
+
+
 def resolve_stimuli(root: Path, condition: str, lang: str, ev):
-    """(csv paths, manifest, manifest sha) for a condition-matched root or a plain directory of CSVs."""
+    """(csv paths, manifest, manifest sha) for a condition-matched root or a plain directory of CSVs.
+
+    In a condition-matched root the rendering is the one for the cell's intervention; a root that has no such
+    rendering is an error, never a fall-back to the baseline items.
+    """
     if (root / "manifest.json").is_file():
         manifest, sha = ev._validate_matched_stimuli(root, None)
-        d = root / condition / lang
+        d = root / stimulus_condition(condition) / lang
     else:
         manifest, sha = None, None
         d = root / lang if (root / lang).is_dir() else root
@@ -219,8 +279,13 @@ def main() -> None:
     ap.add_argument("--with_untrained", action="store_true",
                     help="also write checkpoint 0, a uniform distribution. Off by default: every pair ties under it, and "
                          "the tables record a tie as 'null preferred', which reads as 0%% overt rather than chance")
-    ap.add_argument("--benchmark", action="append", required=True, metavar="NAME=ROOT",
-                    help="benchmark key and its stimulus root (condition-matched root or directory of CSVs); repeatable")
+    ap.add_argument("--benchmark", action="append", metavar="NAME=ROOT",
+                    help="benchmark key and its stimulus root (condition-matched root or directory of CSVs); repeatable. "
+                         "Default: the benchmarks listed for the condition in scripts/ngram_benchmarks.py")
+    ap.add_argument("--source", choices=["text", "cache", "cache_or_text"], default="text",
+                    help="where the token chunks come from: text = tokenize the corpus; cache = the trainer's chunked "
+                         "cache for this corpus and tokenizer (stop if there is none); cache_or_text = the cache when "
+                         "there is one, else the text")
     ap.add_argument("--output_root", required=True)
     ap.add_argument("--publish", action="store_true", help="upload the tables to s3://$REGISTRY_BUCKET/eval_results/<benchmark>/")
     ap.add_argument("--overwrite_published", action="store_true")
@@ -249,7 +314,9 @@ def main() -> None:
 
     # ---- stimuli
     benches = []
-    for item in a.benchmark:
+    rendering = stimulus_condition(a.condition)
+    wanted = a.benchmark or [f"{key}={REPO_ROOT / root}" for key, root in benchmarks_for(a.lang, a.condition)]
+    for item in wanted:
         name, _, root = item.partition("=")
         paths, manifest, sha = resolve_stimuli(Path(root), a.condition, a.lang, ev)
         stim = build_or_load_cache(paths, sp, tok_file, out_root / name / "stimuli_cache")
@@ -260,41 +327,53 @@ def main() -> None:
             raise SystemExit(f"{name}: more than 10% of stimulus tokens are UNK")
         benches.append(dict(name=name, stim=stim, manifest=manifest, sha=sha))
 
-    # ---- corpus
+    # ---- corpus: token chunks, from the trainer's cache or from the text
     t0 = time.time()
-    if a.token_cache and Path(a.token_cache).is_file():
-        stream = np.load(a.token_cache)
-        log.info("token stream from %s: %d tokens", a.token_cache, len(stream))
-    else:
-        log.info("tokenizing %s", corpus_dir)
-        stream = load_token_stream(corpus_dir, sp, a.max_lines_per_file, a.threads)
-        if a.token_cache:
-            Path(a.token_cache).parent.mkdir(parents=True, exist_ok=True)
-            np.save(a.token_cache, stream)
-    uni_lp = unigram_log_probs(stream, vocab)
-    n_chunks = len(stream) // a.chunk_size
-    chunks = stream[:n_chunks * a.chunk_size].reshape(n_chunks, a.chunk_size)
-    del stream
-
-    # ---- provenance, and the comparison with what the trainer was fed
     from model_foundry.cache_keys import _corpus_content_hash
     tok_sha = sha256_file(tok_file)
-    corpus_hash = _corpus_content_hash(str(corpus_dir)) if not a.max_lines_per_file else "partial"
-    cache_note = "not_checked"
-    if a.check_trainer_cache != "off" and not a.max_lines_per_file:
-        cache_dir = find_trainer_cache(data_root / "chunked", corpus_hash, tok_sha, a.chunk_size)
-        if cache_dir is None:
-            if a.check_trainer_cache == "require":
-                raise SystemExit(f"no trainer cache under {data_root / 'chunked'} for this corpus and tokenizer")
-            cache_note = "no_trainer_cache_found"
-            log.warning("no trainer cache for this corpus and tokenizer under %s; chunks not compared", data_root / "chunked")
-        elif same_as_trainer_cache(chunks, cache_dir):
-            cache_note = f"equal:{cache_dir.name}"
-            log.info("chunks are identical to the trainer's cache %s (%d chunks)", cache_dir, n_chunks)
+    partial = bool(a.max_lines_per_file)
+    corpus_hash = _corpus_content_hash(str(corpus_dir)) if not partial else "partial"
+    cache_dir = None
+    if not partial and (a.source != "text" or a.check_trainer_cache != "off"):
+        cache_dir = find_trainer_cache(data_root, corpus_dir, corpus_hash, tok_sha, a.chunk_size)
+    if a.source == "cache" and cache_dir is None:
+        raise SystemExit(f"--source cache: no trainer cache under {data_root / 'chunked'} for {corpus_dir} and this tokenizer")
+    if a.source != "text" and cache_dir is not None:
+        chunks = load_trainer_chunks(cache_dir, a.chunk_size)
+        n_chunks = len(chunks)
+        uni_lp = unigram_log_probs(chunks.reshape(-1), vocab)
+        source, cache_note = "trainer_cache", f"source:{cache_dir.name}"
+        log.info("chunks read from the trainer's cache %s (%d chunks)", cache_dir, n_chunks)
+    else:
+        if a.token_cache and Path(a.token_cache).is_file():
+            stream = np.load(a.token_cache)
+            log.info("token stream from %s: %d tokens", a.token_cache, len(stream))
         else:
-            raise SystemExit(f"chunks differ from the trainer's cache {cache_dir}: not scoring")
+            log.info("tokenizing %s", corpus_dir)
+            stream = load_token_stream(corpus_dir, sp, a.max_lines_per_file, a.threads)
+            if a.token_cache:
+                Path(a.token_cache).parent.mkdir(parents=True, exist_ok=True)
+                np.save(a.token_cache, stream)
+        uni_lp = unigram_log_probs(stream, vocab)
+        n_chunks = len(stream) // a.chunk_size
+        chunks = stream[:n_chunks * a.chunk_size].reshape(n_chunks, a.chunk_size)
+        del stream
+        # the comparison with what the trainer was fed
+        source, cache_note = "text", "not_checked"
+        if a.check_trainer_cache != "off" and not partial:
+            if cache_dir is None:
+                if a.check_trainer_cache == "require":
+                    raise SystemExit(f"no trainer cache under {data_root / 'chunked'} for this corpus and tokenizer")
+                cache_note = "no_trainer_cache_found"
+                log.warning("no trainer cache for this corpus and tokenizer under %s; chunks not compared", data_root / "chunked")
+            elif same_as_trainer_cache(chunks, cache_dir):
+                cache_note = f"equal:{cache_dir.name}"
+                log.info("chunks are identical to the trainer's cache %s (%d chunks)", cache_dir, n_chunks)
+            else:
+                raise SystemExit(f"chunks differ from the trainer's cache {cache_dir}: not scoring")
     prov = {"corpus_dir": str(corpus_dir), "corpus_content_hash": corpus_hash, "tokenizer_sha256": tok_sha,
-            "chunk_size": a.chunk_size, "n_chunks": int(n_chunks), "trainer_cache_check": cache_note,
+            "chunk_size": a.chunk_size, "n_chunks": int(n_chunks), "source": source, "trainer_cache_check": cache_note,
+            "stimulus_condition": rendering,
             "git_ref": os.environ.get("GIT_REF", ""), "scoring_version": SCORING_VERSION}
     log.info("provenance: %s", json.dumps(prov))
 
@@ -331,7 +410,7 @@ def main() -> None:
                  "epoch": 1 if tokens == full_tokens else 0, "benchmark": b["name"], "scoring_version": SCORING_VERSION,
                  "stimuli_manifest_sha256": b["sha"], "stimuli_content_id": b["stim"].stimuli_id,
                  "stimuli_condition_output_sha256": json.dumps(((b["manifest"] or {}).get("conditions", {})
-                                                                .get(a.condition, {}).get("output_sha256", {})), sort_keys=True)}
+                                                                .get(rendering, {}).get("output_sha256", {})), sort_keys=True)}
                 for step, tokens in steps]
         (root / "checkpoints").mkdir(parents=True, exist_ok=True)
         pd.DataFrame(rows).to_parquet(root / "checkpoints" / f"cell_id={cell}.parquet", index=False)
@@ -343,9 +422,9 @@ def main() -> None:
         if s3 is not None:
             meta = {"benchmark": b["name"], "scoring_version": SCORING_VERSION, "run_id": cell, "cell_id": cell,
                     "stimuli_manifest_sha256": b["sha"] or "", "stimuli_content_id": b["stim"].stimuli_id,
-                    "corpus_content_hash": corpus_hash, "tokenizer_sha256": tok_sha,
+                    "corpus_content_hash": corpus_hash, "tokenizer_sha256": tok_sha, "stimulus_condition": rendering,
                     "trainer_cache_check": cache_note, "git_ref": prov["git_ref"]}
-            for table in ("items", "pairs", "per_token", "checkpoints"):
+            for table in TABLES:
                 f = root / table / f"cell_id={cell}.parquet"
                 status = ev._upload_once(s3, os.environ["REGISTRY_BUCKET"], f, f"eval_results/{b['name']}/{table}/{f.name}",
                                          meta, overwrite=a.overwrite_published)
@@ -356,6 +435,11 @@ def main() -> None:
     for order in a.orders:
         arch = f"ngram_{order}"
         cell = f"{arch}-{a.lang}-{a.condition}-h0-s{a.seed}"
+        if (s3 is not None and not a.overwrite_published
+                and tables_on_s3(s3, os.environ["REGISTRY_BUCKET"], [b["name"] for b in benches], cell)):
+            log.info("%s: every table is already on S3; left as it is and not recomputed "
+                     "(--overwrite_published replaces them)", cell)
+            continue
         acc = [dict(items=[], pairs=[], steps=[]) for _ in benches]
         for step, tokens in plan:
             t1 = time.time()

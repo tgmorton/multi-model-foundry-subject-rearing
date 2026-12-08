@@ -1,17 +1,21 @@
 # N-gram baselines (orders 1 to 5)
 
-Built 2026-12-08 on branch `feat/ngram-baselines`. Tested locally on the full English and Spanish corpora;
-nothing has been run on the cluster and nothing is on S3 yet.
+Built 2026-12-08 on branch `feat/ngram-baselines`. The English and Spanish baseline cells ran on the cluster
+that day and are on S3; their tables equal the local runs. The cells for the Study 2 removal corpora and the
+Study 1 interventions are prepared and tested locally, not launched.
 
 ## What it does
 
-`scripts/ngram_cell.py` takes one language and one condition. It estimates five models (unigram to 5-gram) on
-the corpus the neural cell of that condition trains on, at nine growing sample sizes, scores every benchmark
-with the eval_v2 measure, and writes the eval_v2 tables (`items`, `pairs`, `per_token`, `checkpoints`), one
-parquet per cell. Cells are named `ngram_<n>-<lang>-<condition>-h0-s0`, for example `ngram_3-en-baseline-h0-s0`.
+`scripts/ngram_cell.py` takes one language and one condition. The condition is the name of a composed corpus
+directory (`baseline`, `impoverish_case`, `pdrop2_rand50_base`, ...). It estimates five models (unigram to
+5-gram) on that corpus, at nine growing sample sizes or at the end state only, scores the benchmarks with the
+eval_v2 measure, and writes the eval_v2 tables (`items`, `pairs`, `per_token`, `checkpoints`), one parquet per
+cell. Cells are named `ngram_<n>-<lang>-<condition>-h0-s0`, for example `ngram_3-en-pdrop2_rand50_base-h0-s0`,
+so they sort beside the neural cells of the same corpus.
 
 Files: `evaluation/ngram_kn.py` (the model), `scripts/ngram_cell.py` (corpus, checkpoints, scoring, tables,
-upload), `scripts/render_ngram_job.py` (Job YAML), `evaluation/tests/test_ngram_kn.py` (23 tests).
+upload), `scripts/ngram_benchmarks.py` (which corpora, which benchmarks, which stimulus rendering),
+`scripts/render_ngram_job.py` (Job YAML), `evaluation/tests/test_ngram_kn.py` (26 tests).
 
 ## Choices
 
@@ -23,6 +27,9 @@ upload), `scripts/render_ngram_job.py` (Job YAML), `evaluation/tests/test_ngram_
 | Tokens | The shared sentencepiece tokenizer of the neural models (`tokenizers/<lang>_shared_unigram`). | Same pieces, so scores are per the same tokens. |
 | Training text | `manipulations/<lang>/<condition>/`, the directory the neural cell trains on, read with the trainer's own file resolver (compose manifest, checksums verified). For English the baseline directory is byte-identical to raw `train_90M` (checked against the manifest checksums). | "Baseline" for the neural models is the output of the identity pass, not the raw directory. |
 | Chunks | One encoding per line, no BOS or EOS, lines concatenated, cut every 1,000 tokens, remainder dropped: the trainer's chunker. If the trainer's chunked cache for the same corpus and tokenizer is on the volume, the run compares all chunks with it and stops on any difference. | The n-gram models then see exactly the token chunks the neural models see. |
+| Chunks, wave jobs | `--source cache_or_text`: the chunks are read from the trainer's chunked cache itself (found by the trainer's own cache key and checked against the cache's record of corpus content and tokenizer); the text is tokenized only when no cache exists. | Same input by construction, and it removes six minutes per pod in which the pod used a tenth of its memory request. On the English baseline the two sources give identical log probabilities at all nine checkpoints. |
+| Stimulus rendering | Each benchmark is read in the rendering for the cell's intervention, by eval_v2's rule: `pdrop2_<order><percent>_<short>` maps to the long name of `<short>` (`base` is `baseline`), anything else is its own name. A root without that rendering stops the run. | The neural cells are scored that way. The resulting stimulus ids equal the neural cells' for every condition prepared here. |
+| Benchmarks | Chosen from the condition when `--benchmark` is not given: baseline-rendered cells get the matched set (v1) and the four test_10M sets; an intervention gets the matched set (v2 for enrichment, the fixed items; v1 otherwise) and the decile set built with its own rater. | What the neural cells of each condition are scored on. |
 
 ## Boundaries
 
@@ -53,27 +60,61 @@ upload), `scripts/render_ngram_job.py` (Job YAML), `evaluation/tests/test_ngram_
 - **`h0`** is a placeholder so the id parses; there are no hyperparameters.
 - **SLOR** is filled in for every benchmark, with the add-one unigram table of the whole corpus (identical to the
   S3 table eval_v2 uses: the sums match the GPT-2 large cell exactly). For `ngram_1` it is meaningless at the end
-  state, because the model is that table.
+  state, because the model is that table. When the chunks come from the trainer's cache the table is counted
+  over the chunks and misses the last partial chunk (under 1,000 tokens); on the English baseline that moved no
+  SLOR by more than 0.001 and flipped none of 69,712 pair preferences.
 - **Not in the run registry.** There is no training run; the cells exist only as result tables. Provenance
   (corpus content hash, tokenizer hash, commit, result of the chunk comparison) is in the S3 object metadata
   and in the pod log.
-- **Other conditions** work the same way (`--condition impoverish_case` and so on) but were not asked for or run.
+- **`stimuli_condition_output_sha256`** holds the hashes of the rendering actually scored. For Study 2 cells the
+  neural sidecars leave it empty (they look the hashes up under the corpus slug); `stimuli_content_id` is the
+  column that is equal between an n-gram cell and a neural cell scored on the same items.
 
-## Running
+## Cells and jobs
+
+| Job | Cells | Checkpoints | Benchmarks |
+|---|---|---|---|
+| `thomas-ngram-en-baseline-v1` (ran 2026-12-08) | `baseline` | 9 | matched v1, `test10m_robbi_v1`, `test10m_robbi_nat_traj_v1`, `test10m_rater_base_s18500_v1`, `test10m_verbpos_v1` |
+| `thomas-ngram-es-baseline-v1` (ran 2026-12-08) | `baseline` (Spanish) | 9 | `null_subj_v2_es_staging_provisional` |
+| `thomas-ngram-en-pdrop2-base-v1` (Indexed, 55 pods) | `pdrop2_{rand,robbi,robbianti}{10,...,90,91,...,99}_base`, `pdrop2_all100_base` | end state | the same five as the English baseline, baseline rendering |
+| `thomas-ngram-en-study1-v1` (Indexed, 4 pods) | `impoverish_case`, `lemmatize_verbs`, `remove_expletive_sentences`, `enrich_verbal_morphology` | 9 | matched v1 (v2 for enrichment) and `test10m_rater_{impcase_s21501,lemverb_s7000,rmexpl_s14000,enrichvm}_v1`, each in its own rendering |
+
+Each of the last two jobs gives five cells per corpus (orders 1 to 5): 275 and 20 cells. All 59 corpora have a
+compose manifest and a trainer chunk cache for the shared tokenizer on the volume (checked 2026-12-08).
 
 ```bash
-~/.cache/subject-drop/overnight/ngram/go.sh dry      # render YAML, server-side dry run, creates nothing
-~/.cache/subject-drop/overnight/ngram/go.sh go       # one CPU pod per language; needs the commit on GitHub
+~/.cache/subject-drop/overnight/ngram/go.sh dry                 # both waves: render, server-side dry run
+~/.cache/subject-drop/overnight/ngram/go.sh go                  # create both Indexed Jobs (commit must be on GitHub)
+kubectl -n lemn-lab patch job thomas-ngram-en-pdrop2-base-v1 --type=merge -p '{"spec":{"parallelism":12}}'
 ```
 
 Results go to `s3://thomas-subject-drop-artifacts/eval_results/<benchmark>/<table>/cell_id=<cell>.parquet`,
-next to the neural cells. English benchmarks: `null_subj_v2_condition_matched_v1`, `null_subj_test10m_robbi_v1`,
-`null_subj_test10m_robbi_nat_traj_v1`, `null_subj_test10m_rater_base_s18500_v1`, `null_subj_test10m_verbpos_v1`.
-Spanish: `null_subj_v2_es_staging_provisional` (the unaudited staging stimuli; treat as provisional).
+next to the neural cells. A cell whose tables are all on S3 already is left alone and not recomputed; a table
+that exists with different content stops the pod. `OVERWRITE=1` replaces instead.
 
-Spanish needs `manipulations/es/baseline/` to be composed (on 2026-12-08 only `_train/` and `_pool/` were
-there). Until it is, the Spanish pod stops at once with a message; `ALLOW_RAW_ES=1 go.sh go es` uses raw
-`train_90M` instead, which is only the same thing if the identity pass leaves Spanish unchanged as it does English.
+## Cost on the cluster (2026-12-08)
+
+| | English baseline pod | Spanish baseline pod |
+|---|---|---|
+| Whole run after start-up | 12 min 20 s | 11 min 8 s |
+| Tokenizing (two threads) | 3 min 21 s | about 4 min, with the search below |
+| Finding and comparing the trainer's cache | 3 min 15 s; most of it is probably the read of every `meta.json` under `chunked/` (the same scan from another pod ran past 170 s) | none exists yet for Spanish |
+| Models, scoring, uploads | 5 min 43 s | 6 min 50 s (slower node: 106 s for the 5-gram) |
+| Peak resident memory | 7.7 GiB | 8.2 GiB |
+| CPU | 0.86 core mean, 1.0 max in the model phase | 0.98 mean, 1.65 while tokenizing |
+
+Both asked for 2 CPU / 16Gi and read as 10% of memory for the six minutes before the first model. The cache is
+now found by computing the trainer's key (no directory scan), and the wave pods read chunks from the cache and
+do not tokenize. Wave pods ask for **1 CPU / 10Gi, limit = request**: 1.8 GiB above the largest peak seen.
+Expected per pod: about 0.9 core; memory under 2 GiB for the first two minutes or so (start-up and loading),
+then 2 to 7.7 GiB, about a third of the request over the pod's life; 4 to 7 minutes for an end-state pod, 6 to
+10 for a Study 1 pod. Parallelism is the number of pods that can be below the 20% memory line at once, so
+`go.sh` starts the removal wave at 3 and the intervention wave at 1 (4 together), and refuses if pods already
+outside the bands would make the total pass 4. At 3 the 55 removal corpora take about an hour and forty
+minutes; widened to 12 once the first pods are past loading, about half an hour.
+
+Local check of an end-state run from the cache (stand-in corpus): 1 min 46 s, 50 MB of tables per corpus, so
+about 2.8 GB on S3 for the 55 corpora.
 
 ## Cost (laptop, one process, 2026-12-08)
 
@@ -124,13 +165,21 @@ Two things to keep in mind when these are plotted next to neural models:
   frequent pronoun token. SLOR removes that: n-grams 0.55-0.57, neural end states about 0.68-0.70.
 - On the sets sampled from test_10M, a bigram is enough to prefer the overt version in 98% of pairs.
 
+## Cluster check of the baseline cells
+
+- The unit tests (23 at that commit) passed in the pod image (Python 3.11, pandas 3.0.2).
+- English: the pod's chunks were identical to the trainer's cache `e2a5db7ae7fc` (all 128,069). All 100 tables
+  on S3 (3.9M rows) equal the local run: every float within 3e-14, every other column identical, no preference
+  flipped. The parquet files are not byte-identical (pandas 3 against 2.3, last-bit float differences).
+- Spanish: the composed `manipulations/es/baseline/` has the same content hash as raw `train_90M`, and the pod's
+  tables equal the local raw run within 3e-14.
+
 ## Not verified
 
-- The code has not run in the pod image (Python 3.11, pandas 3.0; local tests used Python 3.9, pandas 2.3,
-  same numpy). The pod runs the unit tests first if pytest is in the image.
-- Memory on Linux. The estimate comes from macOS's peak memory footprint.
-- The Spanish corpus the neural baseline will train on does not exist yet, so the Spanish numbers here are from
-  raw `train_90M`, and there is no trainer cache to compare the Spanish chunks with.
-- The Spanish stimuli are the staging set under audit.
-- For English, the comparison with the trainer's chunked cache was done on a sample from the laptop (first
-  2,000, last 2,000 and every 97th chunk, same hashes, same count of 128,069); the pod compares all of them.
+- The wave jobs have not run. The new code paths (chunks from the cache, the direct cache lookup, the skip of
+  cells already on S3, the Indexed pod script) were exercised locally with stand-in data and with read-only
+  calls to S3, not in a pod.
+- Memory of the removal and intervention corpora. The sizes come from the two baseline corpora; a corpus with
+  many more distinct 5-grams (enrichment is the likeliest) would peak higher.
+- How NRP counts a pod that is under the 20% memory line only while it starts.
+- The Spanish stimuli are the staging set under audit, and no Spanish trainer cache existed to compare with.

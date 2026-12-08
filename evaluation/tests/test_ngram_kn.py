@@ -5,6 +5,8 @@ import itertools
 import math
 from collections import Counter, defaultdict
 
+from pathlib import Path
+
 import numpy as np
 import pytest
 
@@ -288,21 +290,114 @@ def test_trainer_cache_lookup_and_comparison(tmp_path):
     datasets = pytest.importorskip("datasets")
     cell = _load_cell_script()
     chunks = _random_chunks(4, n_chunks=30, length=20)
-    root = tmp_path / "chunked"
-    for key, rows, meta in [
-        ("aaaa", chunks, {"corpus_content_hash": "C", "tokenizer_hash": "T", "max_sequence_length": 20, "manipulation": []}),
-        ("bbbb", chunks, {"corpus_content_hash": "C", "tokenizer_hash": "other", "max_sequence_length": 20, "manipulation": []}),
-        ("cccc", chunks, {"corpus_content_hash": "C", "tokenizer_hash": "T", "max_sequence_length": 20, "manipulation": [],
-                          "packing": "cls_sep"}),
-    ]:
-        datasets.Dataset.from_dict({"input_ids": rows.tolist()}).save_to_disk(str(root / key), num_shards=3)
-        (root / key / "meta.json").write_text(json.dumps(meta))
-    found = cell.find_trainer_cache(root, "C", "T", 20)
-    assert found is not None and found.name == "aaaa"
-    assert cell.find_trainer_cache(root, "C", "T", 1000) is None
-    assert cell.find_trainer_cache(root, "other corpus", "T", 20) is None
+    data_root = tmp_path / "data"
+    corpus = data_root / "manipulations" / "en" / "pdrop2_rand50_base"
+    corpus.mkdir(parents=True)
+    # the trainer keys its cache on the path it sees the corpus at, /opt/repo/data/...
+    key = cell.trainer_cache_key("/opt/repo/data/manipulations/en/pdrop2_rand50_base", "C", "T", 20)
+    wrong_tok = cell.trainer_cache_key("/opt/repo/data/manipulations/en/pdrop2_rand50_base", "C", "other", 20)
+    for name, meta in [(key, {"corpus_content_hash": "C", "tokenizer_hash": "T", "max_sequence_length": 20, "manipulation": []}),
+                       (wrong_tok, {"corpus_content_hash": "C", "tokenizer_hash": "other", "max_sequence_length": 20,
+                                    "manipulation": []})]:
+        datasets.Dataset.from_dict({"input_ids": chunks.tolist()}).save_to_disk(str(data_root / "chunked" / name), num_shards=3)
+        (data_root / "chunked" / name / "meta.json").write_text(json.dumps(meta))
+    found = cell.find_trainer_cache(data_root, corpus, "C", "T", 20)
+    assert found is not None and found.name == key
+    assert cell.find_trainer_cache(data_root, corpus, "C", "T", 1000) is None                # other chunk length
+    assert cell.find_trainer_cache(data_root, corpus, "another corpus", "T", 20) is None
+    assert cell.find_trainer_cache(data_root, data_root / "manipulations" / "en" / "baseline", "C", "T", 20) is None
+    # a cache whose meta names other content is not accepted even at the right key
+    (data_root / "chunked" / key / "meta.json").write_text(json.dumps(
+        {"corpus_content_hash": "stale", "tokenizer_hash": "T", "max_sequence_length": 20, "manipulation": []}))
+    assert cell.find_trainer_cache(data_root, corpus, "C", "T", 20) is None
     assert cell.same_as_trainer_cache(chunks, found)
     changed = chunks.copy()
     changed[17, 3] = (changed[17, 3] + 1) % 9
     assert not cell.same_as_trainer_cache(changed, found)
     assert not cell.same_as_trainer_cache(chunks[:-1], found)
+    loaded = cell.load_trainer_chunks(found, 20)
+    assert loaded.dtype == np.int32 and np.array_equal(loaded, chunks)
+    with pytest.raises(SystemExit):
+        cell.load_trainer_chunks(found, 7)
+
+
+def test_trainer_cache_key_is_the_trainers(tmp_path):
+    # the key is recomputed from hashes here; it has to stay equal to model_foundry.cache_keys.compute_cache_key
+    from model_foundry.cache_keys import _corpus_content_hash, compute_cache_key
+    cell = _load_cell_script()
+    corpus, tok = tmp_path / "corpus", tmp_path / "tok"
+    corpus.mkdir()
+    tok.mkdir()
+    (corpus / "a.train").write_text("one line\nanother line\n")
+    (tok / "tokenizer.model").write_bytes(b"not a real model")
+    want = compute_cache_key(str(corpus), str(tok), 1000, [])
+    got = cell.trainer_cache_key(str(corpus), _corpus_content_hash(str(corpus)), cell.sha256_file(tok / "tokenizer.model"), 1000)
+    assert got == want
+
+
+def test_stimulus_rendering_and_benchmarks(tmp_path):
+    cell = _load_cell_script()
+    import ngram_benchmarks as nb                      # scripts/ is on the path once the cell script is loaded
+    assert nb.stimulus_condition("baseline") == "baseline"
+    assert nb.stimulus_condition("pdrop2_rand50_base") == "baseline"
+    assert nb.stimulus_condition("pdrop2_robbianti99_base") == "baseline"
+    assert nb.stimulus_condition("pdrop2_all100_base") == "baseline"
+    assert nb.stimulus_condition("pdrop2_robbi30_enrichvm") == "enrich_verbal_morphology"
+    assert nb.stimulus_condition("impoverish_case") == "impoverish_case"
+    assert len(nb.STUDY2_BASE) == 55 and len(set(nb.STUDY2_BASE)) == 55
+    assert {"pdrop2_rand10_base", "pdrop2_robbi95_base", "pdrop2_robbianti99_base", "pdrop2_all100_base"} <= set(nb.STUDY2_BASE)
+    base = [k for k, _ in nb.benchmarks_for("en", "baseline")]
+    assert [k for k, _ in nb.benchmarks_for("en", "pdrop2_rand50_base")] == base
+    assert {"null_subj_v2_condition_matched_v1", "null_subj_test10m_robbi_v1", "null_subj_test10m_rater_base_s18500_v1",
+            "null_subj_test10m_verbpos_v1"} <= set(base)
+    assert [k for k, _ in nb.benchmarks_for("en", "enrich_verbal_morphology")] == [
+        "null_subj_v2_condition_matched_v2", "null_subj_test10m_rater_enrichvm_v1"]          # the fixed items only
+    assert [k for k, _ in nb.benchmarks_for("en", "impoverish_case")] == [
+        "null_subj_v2_condition_matched_v1", "null_subj_test10m_rater_impcase_s21501_v1"]
+    # every listed root holds the rendering its cells need
+    repo = Path(__file__).resolve().parents[2]
+    for cond in ["baseline", "pdrop2_rand50_base"] + nb.STUDY1:
+        for _, root in nb.benchmarks_for("en", cond):
+            assert list((repo / root / nb.stimulus_condition(cond) / "en").glob("*.csv")), (cond, root)
+
+    class FakeEval:                                     # stands in for scripts/eval_v2_cell.py
+        @staticmethod
+        def _validate_matched_stimuli(root, expected):
+            return {"conditions": {}}, "sha"
+    root = tmp_path / "stim"
+    for rendering in ("baseline", "impoverish_case"):
+        (root / rendering / "en").mkdir(parents=True)
+        (root / rendering / "en" / "x.csv").write_text("a\n")
+    (root / "manifest.json").write_text("{}")
+    paths, _, _ = cell.resolve_stimuli(root, "pdrop2_robbi70_base", "en", FakeEval)
+    assert paths[0].parent == root / "baseline" / "en"
+    paths, _, _ = cell.resolve_stimuli(root, "impoverish_case", "en", FakeEval)
+    assert paths[0].parent == root / "impoverish_case" / "en"
+    with pytest.raises(SystemExit):                     # no rendering for this intervention: not the baseline items
+        cell.resolve_stimuli(root, "lemmatize_verbs", "en", FakeEval)
+
+
+def test_cells_already_on_s3_are_recognised():
+    botocore = pytest.importorskip("botocore")
+    from botocore.exceptions import ClientError
+    cell = _load_cell_script()
+
+    class FakeS3:
+        def __init__(self, keys, broken=False):
+            self.keys, self.broken, self.asked = set(keys), broken, []
+
+        def head_object(self, Bucket, Key):
+            self.asked.append(Key)
+            if self.broken:
+                raise ClientError({"Error": {"Code": "500"}}, "HeadObject")
+            if Key not in self.keys:
+                raise ClientError({"Error": {"Code": "404"}}, "HeadObject")
+            return {}
+
+    name = "ngram_3-en-pdrop2_rand50_base-h0-s0"
+    every = [f"eval_results/{b}/{t}/cell_id={name}.parquet" for b in ("bench_a", "bench_b") for t in cell.TABLES]
+    assert cell.tables_on_s3(FakeS3(every), "bucket", ["bench_a", "bench_b"], name)
+    assert not cell.tables_on_s3(FakeS3(every[:-1]), "bucket", ["bench_a", "bench_b"], name)      # one table missing
+    assert not cell.tables_on_s3(FakeS3([]), "bucket", ["bench_a"], name)
+    with pytest.raises(ClientError):                    # an S3 fault is not "missing"
+        cell.tables_on_s3(FakeS3(every, broken=True), "bucket", ["bench_a"], name)
