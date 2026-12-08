@@ -1,0 +1,64 @@
+{
+  "arch": "gpt2_large",
+  "lang": "es",
+  "sweep_id": "cs1iztnl",
+  "selection_metric": "proxy/min_held_out_perplexity",
+  "top_k": 5,
+  "configs": [
+    {
+      "rank": 1,
+      "sweep_run_id": "2tieqb3v",
+      "min_held_out_perplexity": 44.45674592058335,
+      "learning_rate": 0.0005402139321926688,
+      "warmup_ratio": 0.09757093994032508,
+      "dropout": 0.01018281646115884,
+      "attention_dropout": 0.18752212111586064,
+      "adam_beta2": 0.95,
+      "effective_batch_size": 256
+    },
+    {
+      "rank": 2,
+      "sweep_run_id": "cz5besnz",
+      "min_held_out_perplexity": 44.96516933122891,
+      "learning_rate": 0.0006247577527890877,
+      "warmup_ratio": 0.0946731646510918,
+      "dropout": 0.03959291004830293,
+      "attention_dropout": 0.16638255368899296,
+      "adam_beta2": 0.95,
+      "effective_batch_size": 512
+    },
+    {
+      "rank": 3,
+      "sweep_run_id": "mqvpb09k",
+      "min_held_out_perplexity": 45.286855601005534,
+      "learning_rate": 0.0006747827985683439,
+      "warmup_ratio": 0.09277149266068643,
+      "dropout": 0.05432233011851125,
+      "attention_dropout": 0.17528758213148818,
+      "adam_beta2": 0.99,
+      "effective_batch_size": 512
+    },
+    {
+      "rank": 4,
+      "sweep_run_id": "4h6a5ph8",
+      "min_held_out_perplexity": 45.41067168633508,
+      "learning_rate": 0.0006093577770981031,
+      "warmup_ratio": 0.09422051355794464,
+      "dropout": 0.08752698066120093,
+      "attention_dropout": 0.21165201753168583,
+      "adam_beta2": 0.99,
+      "effective_batch_size": 512
+    },
+    {
+      "rank": 5,
+      "sweep_run_id": "05ftlpjo",
+      "min_held_out_perplexity": 45.55642685465075,
+      "learning_rate": 0.0006488588500246497,
+      "warmup_ratio": 0.08941344376230101,
+      "dropout": 0.04754591701514211,
+      "attention_dropout": 0.15506027214177384,
+      "adam_beta2": 0.99,
+      "effective_batch_size": 512
+    }
+  ]
+}

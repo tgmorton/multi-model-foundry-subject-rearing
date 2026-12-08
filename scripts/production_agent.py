@@ -30,6 +30,18 @@ Optional env:
                            anchors strictly past the step already reached,
                            null train_steps/warmup_steps, and save resume
                            state on the full back-half list.
+    RESUME_POLICY          "wave2" switches the fault-tolerance policy to the
+                           one every run since 2026-10 uses (wave2_agent.py):
+                           the SAME full checkpoint schedule, permanent resume
+                           state on four anchors (epoch 1, epoch 2, midpoint,
+                           final), one rolling resume state about once per
+                           epoch, and resume by default when a replacement pod
+                           finds a resume state (fresh start otherwise). Under
+                           this policy RESUME=0 forces a fresh start and
+                           ROLLING_RESUME_STEPS overrides the rolling interval
+                           (0 = off). Unset = the Study 1 English behaviour
+                           above, unchanged. The policy does not touch the
+                           training computation (schedule, steps, LR horizon).
 
 The checkpoint schedule is computed by the shared helper
 ``model_foundry.checkpoint_schedule`` off the REAL chunk count read from
@@ -287,9 +299,11 @@ def main() -> None:
         scheduler_epochs * opt_steps_per_epoch
     )
 
-    resume_mode = os.environ.get("RESUME", "").strip().lower() in (
-        "1", "true", "yes", "y"
+    wave2_policy = (
+        os.environ.get("RESUME_POLICY", "").strip().lower() == "wave2"
     )
+    resume_mode = (not wave2_policy) and os.environ.get(
+        "RESUME", "").strip().lower() in ("1", "true", "yes", "y")
     if resume_mode:
         # RESUME=1 means "resume if possible, fresh if new, refuse if
         # ambiguous" — so one Job can mix resumable and never-ran slots.
@@ -341,7 +355,34 @@ def main() -> None:
                 print("  [RESUME] no prior run for this slot — falling "
                       "back to a fresh start (full schedule incl. step 0)")
             resume_mode = False
-    if resume_mode:
+    if wave2_policy:
+        # wave2 fault-tolerance policy (see RESUME_POLICY above; mirrors
+        # scripts/wave2_agent.py). Full schedule exactly as a fresh
+        # production run; only WHERE resume state is kept differs.
+        schedule, _production_rss = compute_checkpoint_schedule(
+            num_chunks=num_chunks,
+            phys_batch=phys_batch,
+            grad_accum=grad_accum,
+            epochs=prod_epochs,
+            seq_len=cfg["data"]["max_sequence_length"],
+        )
+        # One definition of the four anchors (scripts/ is sys.path[0]).
+        from wave2_agent import pick_resume_anchors
+        resume_state_steps = pick_resume_anchors(
+            schedule, opt_steps_per_epoch, prod_epochs)
+        cfg["training"]["resume_state_steps"] = resume_state_steps
+        rolling = int(os.environ.get("ROLLING_RESUME_STEPS",
+                                     opt_steps_per_epoch))
+        if rolling > 0:
+            cfg["training"]["rolling_resume_every_steps"] = rolling
+        cfg["training"]["resume_from_checkpoint"] = (
+            os.environ.get("RESUME", "1").strip().lower()
+            not in ("0", "false", "no"))
+        resume_mode = bool(cfg["training"]["resume_from_checkpoint"])
+        print(f"  [RESUME_POLICY=wave2] permanent resume anchors="
+              f"{resume_state_steps} rolling_every={rolling or None} "
+              f"resume_from_checkpoint={resume_mode}")
+    elif resume_mode:
         # RESUME IN PLACE: keep the existing output_dir, resume from its
         # newest full-state checkpoint, and emit a BACK-HALF-ONLY schedule
         # of anchors strictly past where the run left off. train_steps /
