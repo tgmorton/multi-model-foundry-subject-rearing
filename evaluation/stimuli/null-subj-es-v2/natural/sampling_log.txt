@@ -1,0 +1,13 @@
+seed 20261210; candidates 321748; per-cell 200; per-lemma 12
+sites found: {'null_1pl': 7469, 'null_1sg': 15738, 'null_2sg': 2285, 'overt_1pl': 194, 'overt_1sg': 1065, 'overt_2sg': 229}
+reject	220407	no verb after the verb group
+reject	51240	verb is not 1sg, 2sg or 1pl
+reject	14144	a member occurs verbatim in training
+reject	4171	verb form filtered
+reject	3349	verb followed by punctuation
+reject	1364	null site has an overt subject
+reject	42	pronoun is not the verb's subject
+reject	25	too short after the verb group
+reject	22	second subject
+reject	3	pronoun and verb disagree
+reject	1	could not locate the verb in the pair

@@ -1,0 +1,995 @@
+category,condition,item_id,source,lemma,verb,attested,n_words,with_word,without_word
+natural_subject,nat_overt_1sg,1,qed,abrir,abro,overt,8,Yo abro mi ordenador y empiezo a buscar.,Abro mi ordenador y empiezo a buscar.
+natural_subject,nat_overt_1sg,2,leipzig_web,aceptar,acepto,overt,15,"Yo lo acepto porque me lo gané, por bocón y por exagerado me lo gané.","Lo acepto porque me lo gané, por bocón y por exagerado me lo gané."
+natural_subject,nat_overt_1sg,3,opensubtitles,acercar,acerco,overt,8,Yo no me acerco tanto a mis pacientes.,No me acerco tanto a mis pacientes.
+natural_subject,nat_overt_1sg,4,opensubtitles,adorar,adoro,overt,19,Yo adoro el aroma del rabo de buey condimentado con apio... nuez moscada y un poco de vino blanco.,Adoro el aroma del rabo de buey condimentado con apio... nuez moscada y un poco de vino blanco.
+natural_subject,nat_overt_1sg,5,europarl,agradecer,agradezco,overt,15,Yo le agradezco la precisión de su respuesta y quisiera hacer dos breves preguntas complementarias.,Le agradezco la precisión de su respuesta y quisiera hacer dos breves preguntas complementarias.
+natural_subject,nat_overt_1sg,6,opensubtitles,amar,amo,overt,6,"Yo te amo a ti, cariño.","Te amo a ti, cariño."
+natural_subject,nat_overt_1sg,7,opensubtitles,apostar,aposté,overt,7,Yo aposté por la semana que viene.,Aposté por la semana que viene.
+natural_subject,nat_overt_1sg,8,opensubtitles,apoyar,apoyaré,overt,13,Yo los apoyaré en esto... siempre que esté convencido de que son inocentes.,Los apoyaré en esto... siempre que esté convencido de que son inocentes.
+natural_subject,nat_overt_1sg,9,opensubtitles,aprender,aprendí,overt,8,Yo aprendí como ir ganando de a poco.,Aprendí como ir ganando de a poco.
+natural_subject,nat_overt_1sg,10,opensubtitles,arriesgar,arriesgaré,overt,7,Yo arriesgaré la punta de mi lanza,Arriesgaré la punta de mi lanza
+natural_subject,nat_overt_1sg,11,opensubtitles,asistir,asistiré,overt,7,Yo no asistiré inmóvil a mi ruina.,No asistiré inmóvil a mi ruina.
+natural_subject,nat_overt_1sg,12,opensubtitles,beber,bebo,overt,6,Yo bebo chocolatada por la nariz.,Bebo chocolatada por la nariz.
+natural_subject,nat_overt_1sg,13,leipzig_web,buscar,busqué,overt,14,Yo no busqué a la Selección porque tenía un proyecto en un club espectacular.,No busqué a la Selección porque tenía un proyecto en un club espectacular.
+natural_subject,nat_overt_1sg,14,qed,calentar,calenté,overt,5,Yo les calenté para usted.,Les calenté para usted.
+natural_subject,nat_overt_1sg,15,opensubtitles,cansar,canso,overt,6,Yo no me canso de pintar.,No me canso de pintar.
+natural_subject,nat_overt_1sg,16,europarl,censurar,censuro,overt,23,"Yo lo censuro desde aquí y desearía que ustedes, es decir, los que deben responder por ello, lo justificasen ante la ciudadanía europea.","Lo censuro desde aquí y desearía que ustedes, es decir, los que deben responder por ello, lo justificasen ante la ciudadanía europea."
+natural_subject,nat_overt_1sg,17,europarl,centrar,centraré,overt,9,Yo me centraré aquí solamente en el Oriente Medio.,Me centraré aquí solamente en el Oriente Medio.
+natural_subject,nat_overt_1sg,18,opensubtitles,coger,cojo,overt,6,Yo cojo la parte de arriba.,Cojo la parte de arriba.
+natural_subject,nat_overt_1sg,19,europarl,compartir,comparto,overt,24,"Yo comparto esa perspectiva y quisiera, en nombre del Grupo del Partido Liberal, Demócrata y Reformista Europeo, explicar por qué apoyamos plenamente esa evaluación.","Comparto esa perspectiva y quisiera, en nombre del Grupo del Partido Liberal, Demócrata y Reformista Europeo, explicar por qué apoyamos plenamente esa evaluación."
+natural_subject,nat_overt_1sg,20,opensubtitles,comprar,compré,overt,7,Yo la compré por si nos asaltaban.,La compré por si nos asaltaban.
+natural_subject,nat_overt_1sg,21,europarl,comprometer,comprometo,overt,23,"Yo me comprometo a hacer en el futuro todo lo que pueda para ayudar, incluso a nivel particular, a solventar del problema demográfico.","Me comprometo a hacer en el futuro todo lo que pueda para ayudar, incluso a nivel particular, a solventar del problema demográfico."
+natural_subject,nat_overt_1sg,22,europarl,confiar,confío,overt,19,Yo confío en que la administración se ocupará de este asunto y lo resolverá dentro de los próximos meses.,Confío en que la administración se ocupará de este asunto y lo resolverá dentro de los próximos meses.
+natural_subject,nat_overt_1sg,23,europarl,congratular,congratularé,overt,11,Yo me congratularé si los Estados miembros pueden completarla tan rápido.,Me congratularé si los Estados miembros pueden completarla tan rápido.
+natural_subject,nat_overt_1sg,24,opensubtitles,conocer,conozco,overt,9,Yo conozco a Jack Neil desde hace 3 décadas.,Conozco a Jack Neil desde hace 3 décadas.
+natural_subject,nat_overt_1sg,25,opensubtitles,conseguir,consigo,overt,10,"Yo consigo calmarla, y tú la haces llorar otra vez.","Consigo calmarla, y tú la haces llorar otra vez."
+natural_subject,nat_overt_1sg,26,europarl,considerar,considero,overt,11,Yo considero también positiva la cooperación que ha sido posible allí.,Considero también positiva la cooperación que ha sido posible allí.
+natural_subject,nat_overt_1sg,27,europarl,contar,cuento,overt,17,"Yo me cuento entre los promotores de la iniciativa y aquí estoy todavía, como siempre cada viernes.","Me cuento entre los promotores de la iniciativa y aquí estoy todavía, como siempre cada viernes."
+natural_subject,nat_overt_1sg,28,child_narratives,cortar,corté,overt,7,yo me corté aquí con un cuchillo,me corté aquí con un cuchillo
+natural_subject,nat_overt_1sg,29,opensubtitles,crecer,crecí,overt,5,Yo crecí con los lugareños.,Crecí con los lugareños.
+natural_subject,nat_overt_1sg,30,qed,creer,creo,overt,10,Yo creo que en los últimos dos años y medio,Creo que en los últimos dos años y medio
+natural_subject,nat_overt_1sg,31,opensubtitles,creer,creo,overt,21,"Yo creo que es más bien el fin de una era, porque el cine acompaña cada cosa, como un pequeño tambor.","Creo que es más bien el fin de una era, porque el cine acompaña cada cosa, como un pequeño tambor."
+natural_subject,nat_overt_1sg,32,europarl,creer,creo,overt,23,"Yo creo que lo importante de las ideas no es de dónde vengan, sino su bondad intrínseca y, en este caso, el Sr.","Creo que lo importante de las ideas no es de dónde vengan, sino su bondad intrínseca y, en este caso, el Sr."
+natural_subject,nat_overt_1sg,33,opensubtitles,creer,creo,overt,8,Yo creo que nos vamos a morir todas.,Creo que nos vamos a morir todas.
+natural_subject,nat_overt_1sg,34,europarl,creer,creo,overt,22,Yo creo que ya se ha señalado repetidas veces que la Mesa reexaminará las posibles vías para verificar en adelante las asistencias.,Creo que ya se ha señalado repetidas veces que la Mesa reexaminará las posibles vías para verificar en adelante las asistencias.
+natural_subject,nat_overt_1sg,35,opensubtitles,cubrir,cubro,overt,14,"Yo cubro la puerta trasera, tú vigila ese agujero que hay en la pared...","Cubro la puerta trasera, tú vigila ese agujero que hay en la pared..."
+natural_subject,nat_overt_1sg,36,opensubtitles,cumplir,cumplí,overt,5,Yo cumplí todos tus deseos.,Cumplí todos tus deseos.
+natural_subject,nat_overt_1sg,37,opensubtitles,dar,doy,overt,5,Yo le doy de presente,Le doy de presente
+natural_subject,nat_overt_1sg,38,europarl,dar,daré,overt,17,"Yo no daré la aprobación de la gestión, pero eso no quiere decir que la rechace definitivamente.","No daré la aprobación de la gestión, pero eso no quiere decir que la rechace definitivamente."
+natural_subject,nat_overt_1sg,39,opensubtitles,dar,daré,overt,5,Yo te daré $ 150.,Te daré $ 150.
+natural_subject,nat_overt_1sg,40,opensubtitles,dar,di,overt,7,Yo te di todo lo que tenía.,Te di todo lo que tenía.
+natural_subject,nat_overt_1sg,41,childes,dar,daré,overt,5,yo te daré de comer,te daré de comer
+natural_subject,nat_overt_1sg,42,opensubtitles,deber,debo,overt,8,Yo debo ayudarla con la Guerra de Independencia.,Debo ayudarla con la Guerra de Independencia.
+natural_subject,nat_overt_1sg,43,opensubtitles,decidir,decido,overt,7,Yo decido cuando vamos justos de dinero.,Decido cuando vamos justos de dinero.
+natural_subject,nat_overt_1sg,44,opensubtitles,decir,digo,overt,9,Yo digo que ha de ser 3 a 1.,Digo que ha de ser 3 a 1.
+natural_subject,nat_overt_1sg,45,opensubtitles,decir,digo,overt,10,Yo digo que te di el dinero y lo robaste.,Digo que te di el dinero y lo robaste.
+natural_subject,nat_overt_1sg,46,opensubtitles,decir,dije,overt,10,"Yo dije Lanolin, no como la cagada de Aloe Vera.","Dije Lanolin, no como la cagada de Aloe Vera."
+natural_subject,nat_overt_1sg,47,qed,decir,dije,overt,15,Yo dije que este era un triángulo similar y que este era un triángulo similar.,Dije que este era un triángulo similar y que este era un triángulo similar.
+natural_subject,nat_overt_1sg,48,grerli,decir,dije,overt,5,yo le dije que bueno,le dije que bueno
+natural_subject,nat_overt_1sg,49,opensubtitles,defender,defiendo,overt,6,Yo te defiendo en el juicio.,Te defiendo en el juicio.
+natural_subject,nat_overt_1sg,50,qed,dejar,dejo,overt,9,Yo no dejo que nadie mate a mi gente.,No dejo que nadie mate a mi gente.
+natural_subject,nat_overt_1sg,51,europarl,desear,deseo,overt,14,Yo le deseo que tenga y que tengamos todos mucho éxito en esta tarea.,Le deseo que tenga y que tengamos todos mucho éxito en esta tarea.
+natural_subject,nat_overt_1sg,52,opensubtitles,dir,dí,overt,5,Yo le dí bien fuerte.,Le dí bien fuerte.
+natural_subject,nat_overt_1sg,53,opensubtitles,disfrutar,disfruto,overt,7,Yo disfruto escuchar a un volumen razonable...,Disfruto escuchar a un volumen razonable...
+natural_subject,nat_overt_1sg,54,qed,dormir,duermo,overt,5,Yo duermo con tres almohadas:,Duermo con tres almohadas:
+natural_subject,nat_overt_1sg,55,qed,empezar,empecé,overt,8,Yo empecé a trabajar a los 12 años.,Empecé a trabajar a los 12 años.
+natural_subject,nat_overt_1sg,56,opensubtitles,encargar,encargaré,overt,5,Yo me encargaré de éstos.,Me encargaré de éstos.
+natural_subject,nat_overt_1sg,57,opensubtitles,encontrar,encontré,overt,10,Yo encontré el mío en una caja en el ático.,Encontré el mío en una caja en el ático.
+natural_subject,nat_overt_1sg,58,qed,enfrentar,enfrento,overt,18,"Yo me enfrento a muchos problemas, no sólo psicológicos, como veis, sino de otro tipo, todos los días.","Me enfrento a muchos problemas, no sólo psicológicos, como veis, sino de otro tipo, todos los días."
+natural_subject,nat_overt_1sg,59,opensubtitles,enseñar,enseñaré,overt,6,Yo te enseñaré cómo se hace.,Te enseñaré cómo se hace.
+natural_subject,nat_overt_1sg,60,europarl,entender,entiendo,overt,20,Yo entiendo que el Parlamento ha aspirado a una formulación que garantice la integridad personal para todas las partes involucradas.,Entiendo que el Parlamento ha aspirado a una formulación que garantice la integridad personal para todas las partes involucradas.
+natural_subject,nat_overt_1sg,61,qed,enterar,enteré,overt,16,Yo me enteré de esto cuando el avión de la Guardia Costera apareció sobre mi bote.,Me enteré de esto cuando el avión de la Guardia Costera apareció sobre mi bote.
+natural_subject,nat_overt_1sg,62,leipzig_web,entrar,entré,overt,12,"Yo entré porque los niños querían comer, pero realmente no tengo dinero”.","Entré porque los niños querían comer, pero realmente no tengo dinero”."
+natural_subject,nat_overt_1sg,63,opensubtitles,entregar,entregué,overt,10,"Yo no entregué a nada, la policía vino a buscarlo.","No entregué a nada, la policía vino a buscarlo."
+natural_subject,nat_overt_1sg,64,opensubtitles,escribir,escribí,overt,6,Yo escribí la nota de rescate.,Escribí la nota de rescate.
+natural_subject,nat_overt_1sg,65,leipzig_web,escuchar,escucho,overt,23,"Yo escucho mucho buenas intenciones, que después se desvanecen, chocan con la realidad, tal vez porque son imposibles de llevar a la práctica.","Escucho mucho buenas intenciones, que después se desvanecen, chocan con la realidad, tal vez porque son imposibles de llevar a la práctica."
+natural_subject,nat_overt_1sg,66,opensubtitles,esperar,espero,overt,10,Yo espero que tú tengas una larga y feliz vida.,Espero que tú tengas una larga y feliz vida.
+natural_subject,nat_overt_1sg,67,opensubtitles,estar,estoy,overt,9,Yo estoy aquí por las películas de su marido.,Estoy aquí por las películas de su marido.
+natural_subject,nat_overt_1sg,68,europarl,estar,estoy,overt,12,Yo estoy en contra de la desregulación absoluta en contra del mercado.,Estoy en contra de la desregulación absoluta en contra del mercado.
+natural_subject,nat_overt_1sg,69,europarl,estar,estoy,overt,15,Yo estoy encargado de elaborar en nombre de la Comisión de Investigación la opinión correspondiente.,Estoy encargado de elaborar en nombre de la Comisión de Investigación la opinión correspondiente.
+natural_subject,nat_overt_1sg,70,leipzig_web,estar,estuve,overt,14,"Yo estuve cerca de él todo el tiempo”, agregó la aparente dueña del animal.","Estuve cerca de él todo el tiempo”, agregó la aparente dueña del animal."
+natural_subject,nat_overt_1sg,71,opensubtitles,estar,estoy,overt,5,"Yo me estoy recuperando, Jefe...","Me estoy recuperando, Jefe..."
+natural_subject,nat_overt_1sg,72,spoken,fiar,fío,overt,19,Yo me fío más de lo que es la equidad y el conocimiento del juez que no de la...,Me fío más de lo que es la equidad y el conocimiento del juez que no de la...
+natural_subject,nat_overt_1sg,73,qed,formar,formé,overt,18,Yo formé la hipótesis de que los dos podíamos haber... ...logrado nuestros objetivos sin tanta pérdida de vidas.,Formé la hipótesis de que los dos podíamos haber... ...logrado nuestros objetivos sin tanta pérdida de vidas.
+natural_subject,nat_overt_1sg,74,opensubtitles,garantizar,garantizo,overt,9,Yo le garantizo que mando a construir una catedral,Le garantizo que mando a construir una catedral
+natural_subject,nat_overt_1sg,75,opensubtitles,golpear,golpearé,overt,13,Yo le golpearé la cabeza con esto y vosotras esconderéis el dinero aquí.,Le golpearé la cabeza con esto y vosotras esconderéis el dinero aquí.
+natural_subject,nat_overt_1sg,76,opensubtitles,guardar,guardo,overt,6,Yo guardo todo tipo de papeles.,Guardo todo tipo de papeles.
+natural_subject,nat_overt_1sg,77,opensubtitles,haber,he,overt,15,Yo la he filmado y he visto que no se aprende nada... no pasa nada.,La he filmado y he visto que no se aprende nada... no pasa nada.
+natural_subject,nat_overt_1sg,78,leipzig_web,haber,he,overt,24,"Yo lo he probado y la verdad es que tiene un muy buen menú, e incluso comidas rápidas para tomar mate a la tarde.","Lo he probado y la verdad es que tiene un muy buen menú, e incluso comidas rápidas para tomar mate a la tarde."
+natural_subject,nat_overt_1sg,79,europarl,haber,he,overt,18,Yo lo he visto siempre así en la escuela: se puede aprender de los mejores de la clase.,Lo he visto siempre así en la escuela: se puede aprender de los mejores de la clase.
+natural_subject,nat_overt_1sg,80,europarl,haber,he,overt,19,"Yo no he olvidado la cumbre de Saint-Malo, mientras que otros pretenden actuar como si nunca se hubiera producido.","No he olvidado la cumbre de Saint-Malo, mientras que otros pretenden actuar como si nunca se hubiera producido."
+natural_subject,nat_overt_1sg,81,childes,haber,he,overt,8,yo le he puesto el color rojo por,le he puesto el color rojo por
+natural_subject,nat_overt_1sg,82,leipzig_web,hablar,hablo,overt,7,Yo no hablo yo escribo vocablos muertos.,No hablo yo escribo vocablos muertos.
+natural_subject,nat_overt_1sg,83,opensubtitles,hacer,hago,overt,22,Yo hago las cosas a mi manera y te estoy pidiendo un favor a cambio de un favor que tú me debes.,Hago las cosas a mi manera y te estoy pidiendo un favor a cambio de un favor que tú me debes.
+natural_subject,nat_overt_1sg,84,opensubtitles,hacer,haré,overt,9,Yo haré tu biopsia y después vendré a observarte.,Haré tu biopsia y después vendré a observarte.
+natural_subject,nat_overt_1sg,85,opensubtitles,hacer,haré,overt,6,Yo lo haré en mi tiempo.,Lo haré en mi tiempo.
+natural_subject,nat_overt_1sg,86,opensubtitles,hacer,haré,overt,6,Yo me haré cargo de todo.,Me haré cargo de todo.
+natural_subject,nat_overt_1sg,87,leipzig_web,hacer,hago,overt,18,Yo no hago más que transcribir y describir lo que me van relatando cada uno de los actores.,No hago más que transcribir y describir lo que me van relatando cada uno de los actores.
+natural_subject,nat_overt_1sg,88,europarl,ignorar,ignoro,overt,17,"Yo no ignoro el reloj, y me preocupa mucho que se utilice mi tolerancia de forma excesiva.","No ignoro el reloj, y me preocupa mucho que se utilice mi tolerancia de forma excesiva."
+natural_subject,nat_overt_1sg,89,qed,imaginar,imagino,overt,7,Yo me imagino que al principio decían:,Me imagino que al principio decían:
+natural_subject,nat_overt_1sg,90,qed,insistir,insistí,overt,5,Yo insistí hace un año,Insistí hace un año
+natural_subject,nat_overt_1sg,91,qed,intentar,intenté,overt,7,Yo lo intenté cuando no estuviste aquí,Lo intenté cuando no estuviste aquí
+natural_subject,nat_overt_1sg,92,opensubtitles,invitar,invito,overt,5,Yo invito la próxima vuelta.,Invito la próxima vuelta.
+natural_subject,nat_overt_1sg,93,europarl,ir,fui,overt,17,Yo fui ponente hace dos meses de un informe de propia iniciativa apoyando la política de transparencia.,Fui ponente hace dos meses de un informe de propia iniciativa apoyando la política de transparencia.
+natural_subject,nat_overt_1sg,94,opensubtitles,ir,iré,overt,13,Yo iré a tu dormitorio de vez en cuando cuando menos lo esperes.,Iré a tu dormitorio de vez en cuando cuando menos lo esperes.
+natural_subject,nat_overt_1sg,95,opensubtitles,ir,iré,overt,5,Yo iré ocultándome bajo tierra.,Iré ocultándome bajo tierra.
+natural_subject,nat_overt_1sg,96,leipzig_web,ir,fui,overt,14,Yo me fui en noviembre de mi casa y en julio firmamos el divorcio”.,Me fui en noviembre de mi casa y en julio firmamos el divorcio”.
+natural_subject,nat_overt_1sg,97,qed,ir,voy,overt,14,"Yo voy a ser una presidenta con falda pero, eso sí, ¡con muchos pantalones!","Voy a ser una presidenta con falda pero, eso sí, ¡con muchos pantalones!"
+natural_subject,nat_overt_1sg,98,opensubtitles,jugar,jugué,overt,5,Yo le jugué al 6.,Le jugué al 6.
+natural_subject,nat_overt_1sg,99,opensubtitles,leer,leo,overt,20,yo leo mucho. algunos piensan que soy muy intelectual pero creo que es una manera fabulosa de pasar el tiempo.,leo mucho. algunos piensan que soy muy intelectual pero creo que es una manera fabulosa de pasar el tiempo.
+natural_subject,nat_overt_1sg,100,childes,llamar,llamo,overt,12,yo me llamo Busiluz y soy muy guapito y tengo otra carita,me llamo Busiluz y soy muy guapito y tengo otra carita
+natural_subject,nat_overt_1sg,101,leipzig_web,llegar,llegué,overt,10,Yo llegué a encontrar una quincena acá en el tacho.,Llegué a encontrar una quincena acá en el tacho.
+natural_subject,nat_overt_1sg,102,opensubtitles,llevar,llevaré,overt,9,Yo te llevaré a lugares... donde nunca estuviste antes.,Te llevaré a lugares... donde nunca estuviste antes.
+natural_subject,nat_overt_1sg,103,qed,luchar,luché,overt,20,"Yo no luché tan fuerte como Jace; por alguna razón aleatoria, mi cuerpo respondió mejor a la quimioterapia que él.","No luché tan fuerte como Jace; por alguna razón aleatoria, mi cuerpo respondió mejor a la quimioterapia que él."
+natural_subject,nat_overt_1sg,104,opensubtitles,mantener,mantengo,overt,11,"Yo mantengo mis promesas,de cualquier forma ya peleamos con los jabalíes","Mantengo mis promesas,de cualquier forma ya peleamos con los jabalíes"
+natural_subject,nat_overt_1sg,105,opensubtitles,matar,maté,overt,12,Yo maté a mi hermano porque amaba a mi madre y hermana.,Maté a mi hermano porque amaba a mi madre y hermana.
+natural_subject,nat_overt_1sg,106,europarl,mencionar,mencioné,overt,11,Yo mencioné esta cuestión en una pregunta planteada a la Comisión.,Mencioné esta cuestión en una pregunta planteada a la Comisión.
+natural_subject,nat_overt_1sg,107,opensubtitles,meter,metí,overt,5,Yo me metí en esto.,Me metí en esto.
+natural_subject,nat_overt_1sg,108,europarl,mirar,miro,overt,9,Yo miro todas las noches el Fatuzzo's European Show.,Miro todas las noches el Fatuzzo's European Show.
+natural_subject,nat_overt_1sg,109,leipzig_web,morir,moriré,overt,14,"Yo moriré en el Saprissa, me trajeron para ser campeón y ahora soy bicampeón.","Moriré en el Saprissa, me trajeron para ser campeón y ahora soy bicampeón."
+natural_subject,nat_overt_1sg,110,opensubtitles,mostrar,muestro,overt,5,Yo le muestro la casa.,Le muestro la casa.
+natural_subject,nat_overt_1sg,111,opensubtitles,necesitar,necesito,overt,5,"Yo no necesito ir, Dana.","No necesito ir, Dana."
+natural_subject,nat_overt_1sg,112,opensubtitles,obtener,obtengo,overt,6,Yo obtengo lo mismo que todos.,Obtengo lo mismo que todos.
+natural_subject,nat_overt_1sg,113,opensubtitles,ocupar,ocuparé,overt,5,Yo me ocuparé de Yoshi.,Me ocuparé de Yoshi.
+natural_subject,nat_overt_1sg,114,opensubtitles,odiar,odio,overt,5,Yo me odio a menudo.,Me odio a menudo.
+natural_subject,nat_overt_1sg,115,opensubtitles,oir,oí,overt,5,Yo oí el segundo clic,Oí el segundo clic
+natural_subject,nat_overt_1sg,116,childes,oír,oigo,overt,8,yo la oigo pero no la veo eh,la oigo pero no la veo eh
+natural_subject,nat_overt_1sg,117,opensubtitles,pagar,pago,overt,5,Yo me pago lo mío.,Me pago lo mío.
+natural_subject,nat_overt_1sg,118,europarl,participar,participaré,overt,5,Yo no participaré en ello.,No participaré en ello.
+natural_subject,nat_overt_1sg,119,europarl,pasar,pasé,overt,16,"Yo pasé algunos años desventurados trabajando como funcionario subalterno en el programa TACIS, hace un tiempo.","Pasé algunos años desventurados trabajando como funcionario subalterno en el programa TACIS, hace un tiempo."
+natural_subject,nat_overt_1sg,120,europarl,pedir,pido,overt,6,Yo no pido una respuesta ahora.,No pido una respuesta ahora.
+natural_subject,nat_overt_1sg,121,opensubtitles,pelear,peleo,overt,5,Yo no peleo por él.,No peleo por él.
+natural_subject,nat_overt_1sg,122,opensubtitles,pensar,pienso,overt,11,Yo pienso que Olga fue enviada al Brasil por dos razones:,Pienso que Olga fue enviada al Brasil por dos razones:
+natural_subject,nat_overt_1sg,123,leipzig_web,pensar,pienso,overt,19,Yo pienso que este loco lo hizo por una apuesta o porque sabía que en ese avión había algo”.,Pienso que este loco lo hizo por una apuesta o porque sabía que en ese avión había algo”.
+natural_subject,nat_overt_1sg,124,qed,pensar,pienso,overt,8,Yo pienso que nunca hemos penetrado tan profundamente,Pienso que nunca hemos penetrado tan profundamente
+natural_subject,nat_overt_1sg,125,qed,pensar,pienso,overt,25,Yo pienso que probablemente una buena parte de mi amor por la música fue el solo hecho de oir a mi padre en el trasfondo.,Pienso que probablemente una buena parte de mi amor por la música fue el solo hecho de oir a mi padre en el trasfondo.
+natural_subject,nat_overt_1sg,126,grerli,pensar,pienso,overt,5,yo pienso que no eh,pienso que no eh
+natural_subject,nat_overt_1sg,127,opensubtitles,perder,perdí,overt,6,Yo perdí a alguien muy querido.,Perdí a alguien muy querido.
+natural_subject,nat_overt_1sg,128,opensubtitles,poder,puedo,overt,13,"Yo no puedo ver ninguna cosa, y, presumiblemente, los pájaros no pueden tampoco.","No puedo ver ninguna cosa, y, presumiblemente, los pájaros no pueden tampoco."
+natural_subject,nat_overt_1sg,129,opensubtitles,poder,puedo,overt,5,Yo puedo con el Sr.,Puedo con el Sr.
+natural_subject,nat_overt_1sg,130,opensubtitles,poder,puedo,overt,5,Yo puedo hacer esto solo.,Puedo hacer esto solo.
+natural_subject,nat_overt_1sg,131,qed,poder,puedo,overt,19,"Yo puedo venir aquí y puedo hacer undo a lo último que he hecho, que es cambiar esta transparencia.","Puedo venir aquí y puedo hacer undo a lo último que he hecho, que es cambiar esta transparencia."
+natural_subject,nat_overt_1sg,132,childes,poder,puedo,overt,10,yo no puedo que me he hecho de los mayores,no puedo que me he hecho de los mayores
+natural_subject,nat_overt_1sg,133,opensubtitles,poner,pongo,overt,7,Yo no me pongo los zapatos negro.,No me pongo los zapatos negro.
+natural_subject,nat_overt_1sg,134,europarl,preferir,prefiero,overt,8,Yo prefiero centrarme siempre en el plan positivo.,Prefiero centrarme siempre en el plan positivo.
+natural_subject,nat_overt_1sg,135,europarl,preguntar,pregunto,overt,14,Yo me pregunto si algún día llegaremos a aprobar una directiva de esas características.,Me pregunto si algún día llegaremos a aprobar una directiva de esas características.
+natural_subject,nat_overt_1sg,136,opensubtitles,prestar,presté,overt,6,Yo no le presté ese dinero.,No le presté ese dinero.
+natural_subject,nat_overt_1sg,137,europarl,proceder,procedo,overt,18,"Yo procedo de una zona de Portugal en la que difícilmente, muy difícilmente, tenemos una cabeza por hectárea.","Procedo de una zona de Portugal en la que difícilmente, muy difícilmente, tenemos una cabeza por hectárea."
+natural_subject,nat_overt_1sg,138,opensubtitles,prometer,prometo,overt,10,Yo les prometo aquí y ahora que vamos a ganar.,Les prometo aquí y ahora que vamos a ganar.
+natural_subject,nat_overt_1sg,139,europarl,proponer,propongo,overt,16,Yo me propongo resaltarlo y criticarlo explícitamente y quiero repetirlo también una vez más ahora aquí.,Me propongo resaltarlo y criticarlo explícitamente y quiero repetirlo también una vez más ahora aquí.
+natural_subject,nat_overt_1sg,140,europarl,provenir,provengo,overt,20,Yo provengo de un Estado miembro --Austria-- en que la Directiva relativa a los servicios todavía no se ha transpuesto.,Provengo de un Estado miembro --Austria-- en que la Directiva relativa a los servicios todavía no se ha transpuesto.
+natural_subject,nat_overt_1sg,141,opensubtitles,quedar,quedo,overt,12,Yo no me quedo ni un minuto más en esta casa maldita.,No me quedo ni un minuto más en esta casa maldita.
+natural_subject,nat_overt_1sg,142,opensubtitles,querer,quiero,overt,6,Yo no quiero ir con ellos!,No quiero ir con ellos!
+natural_subject,nat_overt_1sg,143,opensubtitles,querer,quiero,overt,7,Yo quiero grabar eso para el futuro.,Quiero grabar eso para el futuro.
+natural_subject,nat_overt_1sg,144,opensubtitles,querer,quiero,overt,13,Yo quiero verlas porque recuerdo que hubo unas muertes inexplicables en la Swachter.,Quiero verlas porque recuerdo que hubo unas muertes inexplicables en la Swachter.
+natural_subject,nat_overt_1sg,145,childes,querer,quiero,overt,8,yo no quiero animales dentro de la casa,no quiero animales dentro de la casa
+natural_subject,nat_overt_1sg,146,childes,querer,quiero,overt,13,yo quiero ir con mi amiga con mi amiga con mi amiga vaquita,quiero ir con mi amiga con mi amiga con mi amiga vaquita
+natural_subject,nat_overt_1sg,147,opensubtitles,quitar,quito,overt,9,"Yo te la quito sólo una vez, querido primo.","Te la quito sólo una vez, querido primo."
+natural_subject,nat_overt_1sg,148,opensubtitles,recoger,recogeré,overt,5,Yo te recogeré esta tarde.,Te recogeré esta tarde.
+natural_subject,nat_overt_1sg,149,childes,recordar,recuerdo,overt,10,yo recuerdo algo de eso pero no recuerdo nada más,recuerdo algo de eso pero no recuerdo nada más
+natural_subject,nat_overt_1sg,150,opensubtitles,referir,refiero,overt,22,Yo me refiero a una empresa de EE.UU. que se implanta allí y coopera con un régimen que mató a 200.000 personas.,Me refiero a una empresa de EE.UU. que se implanta allí y coopera con un régimen que mató a 200.000 personas.
+natural_subject,nat_overt_1sg,151,opensubtitles,regresar,regresé,overt,7,Yo regresé porque me enamoré de ti.,Regresé porque me enamoré de ti.
+natural_subject,nat_overt_1sg,152,europarl,representar,represento,overt,14,Yo represento a 4 200 000 personas de la región británica de East Midlands.,Represento a 4 200 000 personas de la región británica de East Midlands.
+natural_subject,nat_overt_1sg,153,qed,responder,respondo,overt,10,"Yo respondo ""debo estar bien, porque mi corazón sigue latiendo"".","Respondo ""debo estar bien, porque mi corazón sigue latiendo""."
+natural_subject,nat_overt_1sg,154,opensubtitles,retirar,retiraré,overt,8,Yo me retiraré cuando sea de tu edad...,Me retiraré cuando sea de tu edad...
+natural_subject,nat_overt_1sg,155,europarl,rugir,ruego,overt,24,Yo le ruego muy especialmente al señor Ponente que lo tenga en cuenta y que apoye la posición de la Comisión de la Mujer.,Le ruego muy especialmente al señor Ponente que lo tenga en cuenta y que apoye la posición de la Comisión de la Mujer.
+natural_subject,nat_overt_1sg,156,europarl,saber,sé,overt,14,Yo no sé qué es lo que ha querido decir exactamente usted con eso.,No sé qué es lo que ha querido decir exactamente usted con eso.
+natural_subject,nat_overt_1sg,157,opensubtitles,saber,sé,overt,6,Yo sé por qué lo hago.,Sé por qué lo hago.
+natural_subject,nat_overt_1sg,158,qed,saber,sé,overt,5,Yo sé que no soy,Sé que no soy
+natural_subject,nat_overt_1sg,159,leipzig_web,saber,sé,overt,21,"Yo sé que nuestro ritmo de vida en una sociedad de consumo, nos vuelve apáticos e insensibles, pero algo debemos hacer.","Sé que nuestro ritmo de vida en una sociedad de consumo, nos vuelve apáticos e insensibles, pero algo debemos hacer."
+natural_subject,nat_overt_1sg,160,childes,saber,sé,overt,5,yo sé que tú sabes,sé que tú sabes
+natural_subject,nat_overt_1sg,161,opensubtitles,salir,salgo,overt,7,"Yo salgo contigo, si prometes ser suave.","Salgo contigo, si prometes ser suave."
+natural_subject,nat_overt_1sg,162,qed,seguir,sigo,overt,24,"Yo sigo los datos del mercado de Chicago, de los derivados y vi que en septiembre pasado, entre TODAS las clases de activos existentes,","Sigo los datos del mercado de Chicago, de los derivados y vi que en septiembre pasado, entre TODAS las clases de activos existentes,"
+natural_subject,nat_overt_1sg,163,opensubtitles,sentar,sentaré,overt,7,Yo me sentaré aquí y ella allá.,Me sentaré aquí y ella allá.
+natural_subject,nat_overt_1sg,164,qed,sentir,siento,overt,17,Yo siento que pasé los últimos 5 años haciendo un Master en Decoración de Interiores de Hospitales.,Siento que pasé los últimos 5 años haciendo un Master en Decoración de Interiores de Hospitales.
+natural_subject,nat_overt_1sg,165,opensubtitles,sentir,siento,overt,6,Yo siento tanta falta de eso.,Siento tanta falta de eso.
+natural_subject,nat_overt_1sg,166,qed,ser,soy,overt,7,Yo no soy ninguna de estas cosas.,No soy ninguna de estas cosas.
+natural_subject,nat_overt_1sg,167,opensubtitles,ser,soy,overt,9,"Yo soy de Bosnia, he estado en la guerra.","Soy de Bosnia, he estado en la guerra."
+natural_subject,nat_overt_1sg,168,europarl,ser,soy,overt,15,"Yo soy partidario del enfoque regional, pero su definición ha sido hasta ahora demasiado débil.","Soy partidario del enfoque regional, pero su definición ha sido hasta ahora demasiado débil."
+natural_subject,nat_overt_1sg,169,leipzig_web,ser,soy,overt,17,Yo soy producto de la escuela pública y he trabajado con honor al servicio de la ciudadanía.,Soy producto de la escuela pública y he trabajado con honor al servicio de la ciudadanía.
+natural_subject,nat_overt_1sg,170,opensubtitles,ser,soy,overt,10,"Yo soy un combatiente de ideas, contra el poder soviético.","Soy un combatiente de ideas, contra el poder soviético."
+natural_subject,nat_overt_1sg,171,opensubtitles,servir,sirvo,overt,7,"Yo no sirvo para amores secretos, Camila.","No sirvo para amores secretos, Camila."
+natural_subject,nat_overt_1sg,172,opensubtitles,soportar,soportaré,overt,6,Yo no soportaré eso de nuevo.,No soportaré eso de nuevo.
+natural_subject,nat_overt_1sg,173,europarl,sostener,sostengo,overt,5,Yo sostengo que lo es.,Sostengo que lo es.
+natural_subject,nat_overt_1sg,174,leipzig_web,sufrir,sufrí,overt,14,"Yo sufrí después anorexia, que fue un periodo medio negro del cual salí, afortunadamente.","Sufrí después anorexia, que fue un periodo medio negro del cual salí, afortunadamente."
+natural_subject,nat_overt_1sg,175,europarl,sugerir,sugiero,overt,12,Yo le sugiero que dirija una nota por escrito a la Mesa.,Le sugiero que dirija una nota por escrito a la Mesa.
+natural_subject,nat_overt_1sg,176,qed,suponer,supongo,overt,9,Yo supongo que... te veré por ahí o algo.,Supongo que... te veré por ahí o algo.
+natural_subject,nat_overt_1sg,177,europarl,suscribir,suscribo,overt,10,"Yo la suscribo como sea, porque algo tiene que cambiar.","La suscribo como sea, porque algo tiene que cambiar."
+natural_subject,nat_overt_1sg,178,opensubtitles,temer,temo,overt,12,"Yo no temo a ningún fuego, para ti cortejaré a la mujer","No temo a ningún fuego, para ti cortejaré a la mujer"
+natural_subject,nat_overt_1sg,179,opensubtitles,tener,tengo,overt,15,Yo no tengo nada personal en contra de usted Mis órdenes son llevarlo de regreso.,No tengo nada personal en contra de usted Mis órdenes son llevarlo de regreso.
+natural_subject,nat_overt_1sg,180,opensubtitles,tener,tengo,overt,20,Yo no tengo nada y si lo tuviera yo no lo gastaría en Rudolph el apestoso reno de nariz roja.,No tengo nada y si lo tuviera yo no lo gastaría en Rudolph el apestoso reno de nariz roja.
+natural_subject,nat_overt_1sg,181,opensubtitles,tener,tengo,overt,6,Yo no tengo una moral sombría.,No tengo una moral sombría.
+natural_subject,nat_overt_1sg,182,opensubtitles,tener,tengo,overt,6,yo no tengo el brazo infectado.,no tengo el brazo infectado.
+natural_subject,nat_overt_1sg,183,childes,tener,tuve,overt,8,yo tuve muchos mnervios porque estaba muy nervioso,tuve muchos mnervios porque estaba muy nervioso
+natural_subject,nat_overt_1sg,184,qed,tocar,toqué,overt,5,Yo toqué la nota equivocada.,Toqué la nota equivocada.
+natural_subject,nat_overt_1sg,185,qed,tomar,tomaré,overt,10,"Yo tomaré su mano, lo sacaré afuera y Ud. disparará.","Tomaré su mano, lo sacaré afuera y Ud. disparará."
+natural_subject,nat_overt_1sg,186,opensubtitles,trabajar,trabajo,overt,6,Yo trabajo entre los dos polos.,Trabajo entre los dos polos.
+natural_subject,nat_overt_1sg,187,opensubtitles,traer,trago,overt,7,Yo no lo trago a ese italiano.,No lo trago a ese italiano.
+natural_subject,nat_overt_1sg,188,opensubtitles,tratar,trato,overt,9,Yo trato con la realidad no con sueños doctor.,Trato con la realidad no con sueños doctor.
+natural_subject,nat_overt_1sg,189,opensubtitles,unir,uní,overt,6,Yo me uní a ellos encantado;,Me uní a ellos encantado;
+natural_subject,nat_overt_1sg,190,opensubtitles,usar,usé,overt,9,Yo usé sus nombres en aquellos... solo por conveniencia.,Usé sus nombres en aquellos... solo por conveniencia.
+natural_subject,nat_overt_1sg,191,opensubtitles,vender,vendí,overt,6,Yo vendí la maleta y ropa,Vendí la maleta y ropa
+natural_subject,nat_overt_1sg,192,opensubtitles,venir,vine,overt,6,Yo vine a dar una clase.,Vine a dar una clase.
+natural_subject,nat_overt_1sg,193,leipzig_web,ver,veo,overt,9,Yo lo veo como el deporte de los deportes.,Lo veo como el deporte de los deportes.
+natural_subject,nat_overt_1sg,194,opensubtitles,ver,veo,overt,10,Yo veo que se requiere un cierto tipo de hombre.,Veo que se requiere un cierto tipo de hombre.
+natural_subject,nat_overt_1sg,195,qed,ver,veo,overt,5,Yo veo un cara chistosa!,Veo un cara chistosa!
+natural_subject,nat_overt_1sg,196,childes,ver,veo,overt,6,yo no veo camas ahí abajo,no veo camas ahí abajo
+natural_subject,nat_overt_1sg,197,childes,ver,veo,overt,6,yo no veo ningún otro tobogán,no veo ningún otro tobogán
+natural_subject,nat_overt_1sg,198,europarl,viajar,viajo,overt,19,Yo viajo mucho en avión y he advertido que la mayoría de las compañías aéreas no respetan dicha norma.,Viajo mucho en avión y he advertido que la mayoría de las compañías aéreas no respetan dicha norma.
+natural_subject,nat_overt_1sg,199,opensubtitles,vivir,viví,overt,9,Yo viví como Jacob y él vivió como yo.,Viví como Jacob y él vivió como yo.
+natural_subject,nat_overt_1sg,200,opensubtitles,volver,vuelvo,overt,10,"Yo no vuelvo allí, y no hay más que hablar.","No vuelvo allí, y no hay más que hablar."
+natural_subject,nat_null_1sg,1,opensubtitles,abrir,abrí,null,7,Yo abrí los ojos y ahí estaba ella.,Abrí los ojos y ahí estaba ella.
+natural_subject,nat_null_1sg,2,opensubtitles,aceptar,acepto,null,11,"Yo acepto eso de la ""opción"" porque tengo cosas que hacer hoy.","Acepto eso de la ""opción"" porque tengo cosas que hacer hoy."
+natural_subject,nat_null_1sg,3,leipzig_web,acercar,acerqué,null,22,"Yo me acerqué y nos dimos un fuerte abrazo y, entre palabra y palabra, me decía: “Qué alegría verte, eres como mi hijo”.","Me acerqué y nos dimos un fuerte abrazo y, entre palabra y palabra, me decía: “Qué alegría verte, eres como mi hijo”."
+natural_subject,nat_null_1sg,4,opensubtitles,adorar,adoro,null,11,"Yo adoro a todos los que están allá Billy, excepto a Ling.","Adoro a todos los que están allá Billy, excepto a Ling."
+natural_subject,nat_null_1sg,5,opensubtitles,agradecer,agradezco,null,6,Yo les agradezco el voto de confianza.,Les agradezco el voto de confianza.
+natural_subject,nat_null_1sg,6,opensubtitles,amar,amo,null,5,Yo no amo a nadie tanto.,No amo a nadie tanto.
+natural_subject,nat_null_1sg,7,opensubtitles,apostar,apuesto,null,9,"Yo me apuesto a que si lo leyese, me encantaría.","Me apuesto a que si lo leyese, me encantaría."
+natural_subject,nat_null_1sg,8,europarl,apoyar,apoyaré,null,14,Yo apoyaré firmemente la aplicación del Sexto Programa de Acción en materia de Medio Ambiente.,Apoyaré firmemente la aplicación del Sexto Programa de Acción en materia de Medio Ambiente.
+natural_subject,nat_null_1sg,9,qed,aprender,aprendí,null,22,"Yo aprendí sobre Dios, y la religion, una teoría dice que el mundo fue creado por una criatura divina, dentro de 7 días.","Aprendí sobre Dios, y la religion, una teoría dice que el mundo fue creado por una criatura divina, dentro de 7 días."
+natural_subject,nat_null_1sg,10,opensubtitles,arriesgar,arriesgo,null,9,Yo me arriesgo a vender las joyas de mi esposa.,Me arriesgo a vender las joyas de mi esposa.
+natural_subject,nat_null_1sg,11,opensubtitles,asistir,asistiré,null,5,Yo asistiré al evento esta noche.,Asistiré al evento esta noche.
+natural_subject,nat_null_1sg,12,qed,beber,bebo,null,6,Yo me bebo un litro al día.,Me bebo un litro al día.
+natural_subject,nat_null_1sg,13,opensubtitles,buscar,busco,null,9,Yo busco a una chica que haga que algo ocurra,Busco a una chica que haga que algo ocurra
+natural_subject,nat_null_1sg,14,opensubtitles,calentar,calentaré,null,10,Yo lo calentaré un poco y luego veremos qué puede hacer.,Lo calentaré un poco y luego veremos qué puede hacer.
+natural_subject,nat_null_1sg,15,opensubtitles,cansar,cansé,null,6,Yo me cansé de quitársela para repararla.,Me cansé de quitársela para repararla.
+natural_subject,nat_null_1sg,16,opensubtitles,censurar,censuro,null,5,Yo no censuro a Ace Wilfong.,No censuro a Ace Wilfong.
+natural_subject,nat_null_1sg,17,qed,centrar,centré,null,23,Yo me centré en reducir la brecha entre el conocimiento revolucionario que tenemos sobre tratamientos efectivos y su utilización en el día a día.,Me centré en reducir la brecha entre el conocimiento revolucionario que tenemos sobre tratamientos efectivos y su utilización en el día a día.
+natural_subject,nat_null_1sg,18,opensubtitles,coger,cogeré,null,5,Yo le cogeré cuando acabe contigo,Le cogeré cuando acabe contigo
+natural_subject,nat_null_1sg,19,europarl,compartir,comparto,null,21,"Yo comparto en buena medida todo lo que se ha dicho, pero tenemos que arreglarnos con lo que tenemos por el momento.","Comparto en buena medida todo lo que se ha dicho, pero tenemos que arreglarnos con lo que tenemos por el momento."
+natural_subject,nat_null_1sg,20,opensubtitles,comprar,compré,null,7,Yo los compré para Daphne en la farmacia.,Los compré para Daphne en la farmacia.
+natural_subject,nat_null_1sg,21,leipzig_web,comprometer,comprometo,null,15,"Yo me comprometo a traer a Puigdemont a España y que rinda cuentas ante la Justicia"".","Me comprometo a traer a Puigdemont a España y que rinda cuentas ante la Justicia""."
+natural_subject,nat_null_1sg,22,europarl,confiar,confío,null,13,Yo confío en que el sentido común prevalecerá en el momento de la votación.,Confío en que el sentido común prevalecerá en el momento de la votación.
+natural_subject,nat_null_1sg,23,europarl,congratular,congratulo,null,20,"Yo me congratulo de recibirle hoy entre nosotros, señor Presidente, y ahora le invito a que se dirija a nuestra Asamblea.","Me congratulo de recibirle hoy entre nosotros, señor Presidente, y ahora le invito a que se dirija a nuestra Asamblea."
+natural_subject,nat_null_1sg,24,opensubtitles,conocer,conocí,null,7,Yo les conocí en la EPA de Brooklyn.,Les conocí en la EPA de Brooklyn.
+natural_subject,nat_null_1sg,25,opensubtitles,conseguir,conseguí,null,9,"Yo conseguí la cita, ¡sólo que no estoy en ella!","Conseguí la cita, ¡sólo que no estoy en ella!"
+natural_subject,nat_null_1sg,26,europarl,considerar,considero,null,23,Yo considero que estos prerrequisitos nos ayudarán a aprovechar al máximo los planes de ecoetiquetado y que contribuirán a la sostenibilidad de las pesquerías.,Considero que estos prerrequisitos nos ayudarán a aprovechar al máximo los planes de ecoetiquetado y que contribuirán a la sostenibilidad de las pesquerías.
+natural_subject,nat_null_1sg,27,childes,contar,contaré,null,6,yo contaré tres y tu casa desrribaré,contaré tres y tu casa desrribaré
+natural_subject,nat_null_1sg,28,opensubtitles,cortar,corté,null,7,Yo me corté mientras la ayudaba a mudarse.,Me corté mientras la ayudaba a mudarse.
+natural_subject,nat_null_1sg,29,opensubtitles,crecer,crecí,null,6,Yo crecí como cualquier otro adolecente puberto.,Crecí como cualquier otro adolecente puberto.
+natural_subject,nat_null_1sg,30,europarl,creer,creo,null,15,Yo creo que aquí también nos mostramos bastante capaces de satisfacer las expectativas de ambas partes.,Creo que aquí también nos mostramos bastante capaces de satisfacer las expectativas de ambas partes.
+natural_subject,nat_null_1sg,31,opensubtitles,creer,creo,null,5,Yo creo que deberías quedarte aquí.,Creo que deberías quedarte aquí.
+natural_subject,nat_null_1sg,32,europarl,creer,creo,null,9,Yo creo que estas alternativas se excluyen por si mismas.,Creo que estas alternativas se excluyen por si mismas.
+natural_subject,nat_null_1sg,33,europarl,creer,creo,null,8,Yo creo que hemos llegado a un punto crítico.,Creo que hemos llegado a un punto crítico.
+natural_subject,nat_null_1sg,34,opensubtitles,creer,creo,null,14,"Yo creo que ya he visto lo suficiente, 6 horas de Postración dénnos la fortaleza...","Creo que ya he visto lo suficiente, 6 horas de Postración dénnos la fortaleza..."
+natural_subject,nat_null_1sg,35,opensubtitles,cubrir,cubriré,null,7,Yo lo cubriré mientras su programa esté desactivado.,Lo cubriré mientras su programa esté desactivado.
+natural_subject,nat_null_1sg,36,opensubtitles,cumplir,cumpliré,null,5,Yo cumpliré tus ordenes con gusto.,Cumpliré tus ordenes con gusto.
+natural_subject,nat_null_1sg,37,europarl,dar,doy,null,5,Yo doy las gracias al Presidente.,Doy las gracias al Presidente.
+natural_subject,nat_null_1sg,38,opensubtitles,dar,daré,null,6,Yo le daré los detalles por teléfono.,Le daré los detalles por teléfono.
+natural_subject,nat_null_1sg,39,opensubtitles,dar,doy,null,10,Yo le doy un dólar si me dice cuándo debo hacerlo.,Le doy un dólar si me dice cuándo debo hacerlo.
+natural_subject,nat_null_1sg,40,opensubtitles,dar,di,null,7,Yo me di cuenta de que no bebía.,Me di cuenta de que no bebía.
+natural_subject,nat_null_1sg,41,opensubtitles,dar,di,null,14,Yo me di cuenta en casa.... ...y no iba a regresar con un solo zapato.,Me di cuenta en casa.... ...y no iba a regresar con un solo zapato.
+natural_subject,nat_null_1sg,42,opensubtitles,deber,debo,null,6,Yo debo estar con ella o moriré.,Debo estar con ella o moriré.
+natural_subject,nat_null_1sg,43,opensubtitles,decidir,decidí,null,21,"Yo decidí ocultar mí identidad, fue un consejo que me dio el profesor Agasa, y cuando Ran me preguntó como me llamaba.","Decidí ocultar mí identidad, fue un consejo que me dio el profesor Agasa, y cuando Ran me preguntó como me llamaba."
+natural_subject,nat_null_1sg,44,opensubtitles,decir,digo,null,13,Yo digo que el capitán Morgan es un traidor y está con el rey.,Digo que el capitán Morgan es un traidor y está con el rey.
+natural_subject,nat_null_1sg,45,opensubtitles,decir,dije,null,19,"Yo le dije que sale por esa puerta, está de regreso en la casa de frutos secos en un mes.","Le dije que sale por esa puerta, está de regreso en la casa de frutos secos en un mes."
+natural_subject,nat_null_1sg,46,qed,decir,diré,null,11,Yo le diré a su padre que se olvide de esa boda.,Le diré a su padre que se olvide de esa boda.
+natural_subject,nat_null_1sg,47,europarl,decir,digo,null,6,Yo se lo digo con mucha claridad.,Se lo digo con mucha claridad.
+natural_subject,nat_null_1sg,48,opensubtitles,decir,diré,null,5,Yo te diré que haría ella.,Te diré que haría ella.
+natural_subject,nat_null_1sg,49,europarl,defender,defenderé,null,12,"Yo defenderé su posición donde sea, en cualquier plataforma o foro de Europa.","Defenderé su posición donde sea, en cualquier plataforma o foro de Europa."
+natural_subject,nat_null_1sg,50,opensubtitles,dejar,dejé,null,15,Yo le dejé que me c¡viera las tetas en la fiesta de Navidad el año pasado.,Le dejé que me c¡viera las tetas en la fiesta de Navidad el año pasado.
+natural_subject,nat_null_1sg,51,europarl,desear,deseo,null,10,Yo deseo hacer hincapié - y entiendo la preocupación del Sr.,Deseo hacer hincapié - y entiendo la preocupación del Sr.
+natural_subject,nat_null_1sg,52,opensubtitles,dir,dí,null,10,Yo le dí a Truman la opción de una vida normal.,Le dí a Truman la opción de una vida normal.
+natural_subject,nat_null_1sg,53,qed,disfrutar,disfruté,null,11,"Yo disfruté comiendo y como que se me acercaban y me preguntaban,","Disfruté comiendo y como que se me acercaban y me preguntaban,"
+natural_subject,nat_null_1sg,54,opensubtitles,dormir,dormí,null,20,Yo no dormí la noche anterior por culpa de un perro y acabo de comerme un sarrabulho del infierno con Pierre.,No dormí la noche anterior por culpa de un perro y acabo de comerme un sarrabulho del infierno con Pierre.
+natural_subject,nat_null_1sg,55,opensubtitles,empezar,empecé,null,7,Yo empecé con tres patos hace tres años.,Empecé con tres patos hace tres años.
+natural_subject,nat_null_1sg,56,opensubtitles,encargar,encargaré,null,11,"Yo me encargaré del correo, de escribir, limpiar, la oficina, lavandería, ¡todo!","Me encargaré del correo, de escribir, limpiar, la oficina, lavandería, ¡todo!"
+natural_subject,nat_null_1sg,57,opensubtitles,encontrar,encontré,null,8,Yo lo encontré en la caja fuerte de Markham.,Lo encontré en la caja fuerte de Markham.
+natural_subject,nat_null_1sg,58,opensubtitles,enfrentar,enfrentaré,null,7,Yo no me enfrentaré al pelotón de fusilamiento.,No me enfrentaré al pelotón de fusilamiento.
+natural_subject,nat_null_1sg,59,opensubtitles,enseñar,enseñaré,null,5,Yo le enseñaré lo que quiero.,Le enseñaré lo que quiero.
+natural_subject,nat_null_1sg,60,europarl,entender,entiendo,null,19,"Yo no entiendo por qué siempre se coloca al transporte ferroviario, que respeta el medio ambiente, en situación de desventaja.","No entiendo por qué siempre se coloca al transporte ferroviario, que respeta el medio ambiente, en situación de desventaja."
+natural_subject,nat_null_1sg,61,opensubtitles,enterar,enteré,null,25,Yo me enteré de que Vivian tiene una especie de problema médico y si le ocurre algo malo quiere que yo me haga cargo de Jimy,Me enteré de que Vivian tiene una especie de problema médico y si le ocurre algo malo quiere que yo me haga cargo de Jimy
+natural_subject,nat_null_1sg,62,europarl,entrar,entraré,null,12,"Yo no entraré en más detalles sobre estos temas, muy familiares para todos.","No entraré en más detalles sobre estos temas, muy familiares para todos."
+natural_subject,nat_null_1sg,63,opensubtitles,entregar,entregaré,null,9,Yo la entregaré al primer coche de policía que vea.,La entregaré al primer coche de policía que vea.
+natural_subject,nat_null_1sg,64,qed,escribir,escribí,null,16,"Yo escribí más de 300 cuentos cortos en esa pequeña laptop, y quería que me los publicaran.","Escribí más de 300 cuentos cortos en esa pequeña laptop, y quería que me los publicaran."
+natural_subject,nat_null_1sg,65,opensubtitles,escuchar,escuché,null,5,Yo lo escuché en el radio.,Lo escuché en el radio.
+natural_subject,nat_null_1sg,66,opensubtitles,esperar,espero,null,12,Yo espero que tenga presente que Vd. y yo tenemos gustos bastante distintos.,Espero que tenga presente que Vd. y yo tenemos gustos bastante distintos.
+natural_subject,nat_null_1sg,67,opensubtitles,estar,estaré,null,7,Yo estaré con usted tan pronto come pueda.,Estaré con usted tan pronto come pueda.
+natural_subject,nat_null_1sg,68,opensubtitles,estar,estoy,null,8,Yo estoy contento de que volviste a la habitación.,Estoy contento de que volviste a la habitación.
+natural_subject,nat_null_1sg,69,europarl,estar,estoy,null,17,Yo estoy convencido de que esta es la mejor forma de alcanzar los resultados que exigen nuestros ciudadanos.,Estoy convencido de que esta es la mejor forma de alcanzar los resultados que exigen nuestros ciudadanos.
+natural_subject,nat_null_1sg,70,europarl,estar,estoy,null,14,Yo estoy orgulloso de encontrarme aquí y defender el derecho de la mujer a elegir.,Estoy orgulloso de encontrarme aquí y defender el derecho de la mujer a elegir.
+natural_subject,nat_null_1sg,71,europarl,estar,estoy,null,15,"Yo estoy seguro de que abordará este asunto con la capacidad que le distingue, señora Ministra.","Estoy seguro de que abordará este asunto con la capacidad que le distingue, señora Ministra."
+natural_subject,nat_null_1sg,72,opensubtitles,fiar,fío,null,5,Yo no me fío de ellos.,No me fío de ellos.
+natural_subject,nat_null_1sg,73,qed,formar,formé,null,5,Yo me formé y fui escritora.,Me formé y fui escritora.
+natural_subject,nat_null_1sg,74,opensubtitles,garantizar,garantizo,null,10,"Yo le garantizo que se trata de una persona intachable, estimadísima.","Le garantizo que se trata de una persona intachable, estimadísima."
+natural_subject,nat_null_1sg,75,qed,golpear,golpeé,null,7,Yo me golpeé la cabeza con una piedra.,Me golpeé la cabeza con una piedra.
+natural_subject,nat_null_1sg,76,opensubtitles,guardar,guardo,null,8,"Yo lo guardo aquí por las bombas, ya sabes.","Lo guardo aquí por las bombas, ya sabes."
+natural_subject,nat_null_1sg,77,opensubtitles,haber,he,null,7,Yo he analizado los variantes de fase espaciales.,He analizado los variantes de fase espaciales.
+natural_subject,nat_null_1sg,78,opensubtitles,haber,he,null,5,Yo he comprado refresco de naranja.,He comprado refresco de naranja.
+natural_subject,nat_null_1sg,79,opensubtitles,haber,he,null,6,Yo he dicho todo lo que se.,He dicho todo lo que se.
+natural_subject,nat_null_1sg,80,opensubtitles,haber,he,null,7,Yo he pasado la noche con mi novia.,He pasado la noche con mi novia.
+natural_subject,nat_null_1sg,81,opensubtitles,haber,he,null,9,Yo lo he visto desde que entró por primera vez.,Lo he visto desde que entró por primera vez.
+natural_subject,nat_null_1sg,82,europarl,hablar,hablo,null,13,Yo hablo ahora como uno de los autores de la declaración escrita n.º 93.,Hablo ahora como uno de los autores de la declaración escrita n.º 93.
+natural_subject,nat_null_1sg,83,europarl,hacer,haré,null,12,Yo haré todo lo posible para ofrecer la información que buenamente pueda ofrecer.,Haré todo lo posible para ofrecer la información que buenamente pueda ofrecer.
+natural_subject,nat_null_1sg,84,opensubtitles,hacer,hice,null,5,Yo hice una cosa muy mala.,Hice una cosa muy mala.
+natural_subject,nat_null_1sg,85,opensubtitles,hacer,hago,null,6,Yo lo hago en todas las películas.,Lo hago en todas las películas.
+natural_subject,nat_null_1sg,86,opensubtitles,hacer,hice,null,6,Yo lo hice para salvar el barco.,Lo hice para salvar el barco.
+natural_subject,nat_null_1sg,87,opensubtitles,hacer,hice,null,13,Yo me hice pasar por poli porque creía que uno de ellos las encubría.,Me hice pasar por poli porque creía que uno de ellos las encubría.
+natural_subject,nat_null_1sg,88,europarl,ignorar,ignoro,null,21,Yo ignoro cuáles son las razones por las cuales no se ha tenido en consideración una petición que ha hecho un parlamentario.,Ignoro cuáles son las razones por las cuales no se ha tenido en consideración una petición que ha hecho un parlamentario.
+natural_subject,nat_null_1sg,89,opensubtitles,imaginar,imaginé,null,7,Yo no imaginé que acabaría en tu cama.,No imaginé que acabaría en tu cama.
+natural_subject,nat_null_1sg,90,europarl,insistir,insisto,null,19,"Yo insisto en este punto, y no tiene nada que ver con juicios de valor totalmente fuera de lugar, Señoría.","Insisto en este punto, y no tiene nada que ver con juicios de valor totalmente fuera de lugar, Señoría."
+natural_subject,nat_null_1sg,91,opensubtitles,intentar,intentaré,null,6,Yo intentaré mantenerles alejados con las bengalas.,Intentaré mantenerles alejados con las bengalas.
+natural_subject,nat_null_1sg,92,europarl,invitar,invito,null,8,Yo invito a todos a votar estos tres informes.,Invito a todos a votar estos tres informes.
+natural_subject,nat_null_1sg,93,opensubtitles,ir,fui,null,15,"Yo fui a la veterinaria a comprarte un nuevo pez, y... vi a este bonito amigo.","Fui a la veterinaria a comprarte un nuevo pez, y... vi a este bonito amigo."
+natural_subject,nat_null_1sg,94,europarl,ir,voy,null,12,"Yo lo voy a hacer así, citando las siguientes palabras suyas en inglés:","Lo voy a hacer así, citando las siguientes palabras suyas en inglés:"
+natural_subject,nat_null_1sg,95,opensubtitles,ir,voy,null,7,Yo me voy a comprar un hot dog.,Me voy a comprar un hot dog.
+natural_subject,nat_null_1sg,96,opensubtitles,ir,voy,null,5,Yo voy a buscar a mamá.,Voy a buscar a mamá.
+natural_subject,nat_null_1sg,97,opensubtitles,ir,voy,null,7,Yo voy a negociar la salida de esto.,Voy a negociar la salida de esto.
+natural_subject,nat_null_1sg,98,opensubtitles,jugar,jugué,null,16,Yo jugué con dos de los mejores entrenadores de todos los tiempos Miller Huggins y Joe McCarthy.,Jugué con dos de los mejores entrenadores de todos los tiempos Miller Huggins y Joe McCarthy.
+natural_subject,nat_null_1sg,99,qed,leer,leí,null,22,Yo leí este fin de semana un texto de Tadao Ando... en el que dice que ya no se encuentran en la casa...,Leí este fin de semana un texto de Tadao Ando... en el que dice que ya no se encuentran en la casa...
+natural_subject,nat_null_1sg,100,opensubtitles,llamar,llamaré,null,10,"Yo lo llamaré enseguida, insistiré en vernos mañana por la noche.","Lo llamaré enseguida, insistiré en vernos mañana por la noche."
+natural_subject,nat_null_1sg,101,opensubtitles,llegar,llegaré,null,7,"Yo llegaré en una hora, no te retrases.","Llegaré en una hora, no te retrases."
+natural_subject,nat_null_1sg,102,opensubtitles,llevar,llevo,null,7,"Yo llevo tiempo sin que me llamen ""chica"".","Llevo tiempo sin que me llamen ""chica""."
+natural_subject,nat_null_1sg,103,opensubtitles,luchar,lucharé,null,6,Yo lucharé por lo que es justo,Lucharé por lo que es justo
+natural_subject,nat_null_1sg,104,europarl,mantener,mantendré,null,6,Yo les mantendré informados sobre este asunto.,Les mantendré informados sobre este asunto.
+natural_subject,nat_null_1sg,105,opensubtitles,matar,mataré,null,8,Yo te mataré a ti y a tu familia.,Te mataré a ti y a tu familia.
+natural_subject,nat_null_1sg,106,europarl,mencionar,mencionaré,null,8,Yo mencionaré una cifra: 400 000 millones de euros.,Mencionaré una cifra: 400 000 millones de euros.
+natural_subject,nat_null_1sg,107,qed,meter,metí,null,7,Yo me metí de lleno en su historia.,Me metí de lleno en su historia.
+natural_subject,nat_null_1sg,108,opensubtitles,mirar,miro,null,10,"Yo miro alrededor, se está comiendo una porción del maldito Gary.","Miro alrededor, se está comiendo una porción del maldito Gary."
+natural_subject,nat_null_1sg,109,opensubtitles,morir,muero,null,6,"yo me muero por acaaa!"" y luego..","me muero por acaaa!"" y luego.."
+natural_subject,nat_null_1sg,110,opensubtitles,mostrar,mostré,null,10,Yo se lo mostré a mi profesor de gráficas y enloqueció.,Se lo mostré a mi profesor de gráficas y enloqueció.
+natural_subject,nat_null_1sg,111,opensubtitles,necesitar,necesito,null,10,Yo necesito estimular el crecimiento de nuevas sinapsis en el tálamo.,Necesito estimular el crecimiento de nuevas sinapsis en el tálamo.
+natural_subject,nat_null_1sg,112,qed,obtener,obtengo,null,18,Yo no obtengo ninguna satisfacción personal porque no siento como si un yo separado las hubiese producido. &gt;&gt;Mujer Num1:,No obtengo ninguna satisfacción personal porque no siento como si un yo separado las hubiese producido. &gt;&gt;Mujer Num1:
+natural_subject,nat_null_1sg,113,opensubtitles,ocupar,ocupo,null,5,Yo no me ocupo de menudencias.,No me ocupo de menudencias.
+natural_subject,nat_null_1sg,114,opensubtitles,odiar,odio,null,11,Yo odio que sea tan difícil... y que me puedas herir tanto.,Odio que sea tan difícil... y que me puedas herir tanto.
+natural_subject,nat_null_1sg,115,opensubtitles,oir,oí,null,6,Yo la oí cuando hablaba por teléfono.,La oí cuando hablaba por teléfono.
+natural_subject,nat_null_1sg,116,opensubtitles,oír,oigo,null,13,Yo no oigo el tintinear de las monedas ni el crujir de los billetes.,No oigo el tintinear de las monedas ni el crujir de los billetes.
+natural_subject,nat_null_1sg,117,opensubtitles,pagar,pagué,null,12,Yo pagué por una rosquilla colosal y voy a recibir una rosquilla colosal.,Pagué por una rosquilla colosal y voy a recibir una rosquilla colosal.
+natural_subject,nat_null_1sg,118,europarl,participar,participaré,null,10,Yo no participaré en la votación sobre los elementos en cuestión.,No participaré en la votación sobre los elementos en cuestión.
+natural_subject,nat_null_1sg,119,europarl,pasar,paso,null,21,"Yo paso ahora a un segundo punto: los gastos jurídicos, que son muy importantes tanto para los consumidores como para las aseguradoras.","Paso ahora a un segundo punto: los gastos jurídicos, que son muy importantes tanto para los consumidores como para las aseguradoras."
+natural_subject,nat_null_1sg,120,europarl,pedir,pido,null,12,Yo les pido encarecidamente que lo hagan y les apoyaré en esta actividad.,Les pido encarecidamente que lo hagan y les apoyaré en esta actividad.
+natural_subject,nat_null_1sg,121,opensubtitles,pelear,pelearé,null,7,Yo no pelearé por una de tus tonterías.,No pelearé por una de tus tonterías.
+natural_subject,nat_null_1sg,122,opensubtitles,pensar,pienso,null,9,"Yo no pienso compartir mis jeans con esa sirvienta disecada"".","No pienso compartir mis jeans con esa sirvienta disecada""."
+natural_subject,nat_null_1sg,123,opensubtitles,pensar,pensé,null,5,"Yo pensé mucho en eso, Terry.","Pensé mucho en eso, Terry."
+natural_subject,nat_null_1sg,124,opensubtitles,pensar,pensé,null,10,Yo pensé que quizá podría ayudarles a integrarse en la sociedad.,Pensé que quizá podría ayudarles a integrarse en la sociedad.
+natural_subject,nat_null_1sg,125,qed,pensar,pensé,null,9,"Yo pensé que tu fiesta debía tener tema, como antes.","Pensé que tu fiesta debía tener tema, como antes."
+natural_subject,nat_null_1sg,126,europarl,pensar,pienso,null,18,"Yo pienso que debo tomar la palabra, sobre todo cuando la discusión se celebra en la hermosa lengua sueca.","Pienso que debo tomar la palabra, sobre todo cuando la discusión se celebra en la hermosa lengua sueca."
+natural_subject,nat_null_1sg,127,opensubtitles,perder,perdí,null,7,Yo perdí a alguien muy cercano a mi.,Perdí a alguien muy cercano a mi.
+natural_subject,nat_null_1sg,128,europarl,poder,puedo,null,9,Yo les puedo asegurar que no se están perdiendo nada.,Les puedo asegurar que no se están perdiendo nada.
+natural_subject,nat_null_1sg,129,opensubtitles,poder,pude,null,7,"Yo no pude probar esto, pero vos si.","No pude probar esto, pero vos si."
+natural_subject,nat_null_1sg,130,opensubtitles,poder,puedo,null,5,Yo no puedo abandonar su alma.,No puedo abandonar su alma.
+natural_subject,nat_null_1sg,131,opensubtitles,poder,puedo,null,7,Yo no puedo decir cuánto siento haberme entrometido.,No puedo decir cuánto siento haberme entrometido.
+natural_subject,nat_null_1sg,132,opensubtitles,poder,puedo,null,8,yo no puedo soltarte apártate veremos que puedo hacer,no puedo soltarte apártate veremos que puedo hacer
+natural_subject,nat_null_1sg,133,opensubtitles,poner,pongo,null,8,"Yo no pongo en duda lo que viste, Mulder.","No pongo en duda lo que viste, Mulder."
+natural_subject,nat_null_1sg,134,opensubtitles,preferir,prefiero,null,5,Yo prefiero su mundo al mio.,Prefiero su mundo al mio.
+natural_subject,nat_null_1sg,135,opensubtitles,preguntar,pregunto,null,21,Yo me pregunto si se acordará de un juego que solíamos hacer en el que pretendíamos no acordarnos el uno del otro.,Me pregunto si se acordará de un juego que solíamos hacer en el que pretendíamos no acordarnos el uno del otro.
+natural_subject,nat_null_1sg,136,europarl,prestar,prestaré,null,20,"Yo prestaré mucha atención a las conclusiones del Consejo Europeo en dicha revisión, así como a la resolución de esta Cámara.","Prestaré mucha atención a las conclusiones del Consejo Europeo en dicha revisión, así como a la resolución de esta Cámara."
+natural_subject,nat_null_1sg,137,europarl,proceder,procedo,null,11,Yo procedo ahora a la designación por sorteo de los seis escrutadores.,Procedo ahora a la designación por sorteo de los seis escrutadores.
+natural_subject,nat_null_1sg,138,opensubtitles,prometer,prometí,null,15,Yo prometí a los chicos de la residencia de estudiantes que ayudaría a limpiar la refri.,Prometí a los chicos de la residencia de estudiantes que ayudaría a limpiar la refri.
+natural_subject,nat_null_1sg,139,europarl,proponer,propongo,null,12,Yo propongo aclararlo recurriendo a algunas cifras relativas a los tiempos de intervención.,Propongo aclararlo recurriendo a algunas cifras relativas a los tiempos de intervención.
+natural_subject,nat_null_1sg,140,europarl,provenir,provengo,null,19,Yo provengo de un país en el que durante más de 45 años se intentó dominar verbalmente a la economía.,Provengo de un país en el que durante más de 45 años se intentó dominar verbalmente a la economía.
+natural_subject,nat_null_1sg,141,opensubtitles,quedar,quedé,null,8,Yo me quedé con la tarjeta de la empresa.,Me quedé con la tarjeta de la empresa.
+natural_subject,nat_null_1sg,142,opensubtitles,querer,quiero,null,6,Yo los quiero aquí en 10 minutos.,Los quiero aquí en 10 minutos.
+natural_subject,nat_null_1sg,143,opensubtitles,querer,quiero,null,8,Yo no quiero que Costa pueda encontrar ninguna prueba.,No quiero que Costa pueda encontrar ninguna prueba.
+natural_subject,nat_null_1sg,144,europarl,querer,quiero,null,19,Yo quiero agradecer al Comisario Lamy la sensibilidad que siempre ha mostrado hacia el Parlamento Europeo y su cooperación constante.,Quiero agradecer al Comisario Lamy la sensibilidad que siempre ha mostrado hacia el Parlamento Europeo y su cooperación constante.
+natural_subject,nat_null_1sg,145,qed,querer,quiero,null,15,"Yo quiero decir, es sobre escoger batallas suficientemente grandes que importen pero suficientemente pequeñas para ganar.","Quiero decir, es sobre escoger batallas suficientemente grandes que importen pero suficientemente pequeñas para ganar."
+natural_subject,nat_null_1sg,146,europarl,querer,quiero,null,5,Yo quiero mencionar algunos puntos esenciales.,Quiero mencionar algunos puntos esenciales.
+natural_subject,nat_null_1sg,147,childes,quitar,quito,null,19,yo quito de aquí la casita y te pones ahí venga y así cada cada uno pintáis en un libro,quito de aquí la casita y te pones ahí venga y así cada cada uno pintáis en un libro
+natural_subject,nat_null_1sg,148,opensubtitles,recoger,recogeré,null,5,Yo te recogeré a la 7h00,Te recogeré a la 7h00
+natural_subject,nat_null_1sg,149,opensubtitles,recordar,recordaré,null,17,Yo recordaré todo lo que escucho... recordaré todo lo que veo... y se lo diré a mi amiga.,Recordaré todo lo que escucho... recordaré todo lo que veo... y se lo diré a mi amiga.
+natural_subject,nat_null_1sg,150,opensubtitles,referir,refiero,null,8,"Yo no me refiero a Philippe, sino al anterior.","No me refiero a Philippe, sino al anterior."
+natural_subject,nat_null_1sg,151,europarl,regresar,regresaré,null,6,Yo regresaré a este tema más adelante.,Regresaré a este tema más adelante.
+natural_subject,nat_null_1sg,152,opensubtitles,representar,represento,null,7,Yo represento a dos hombres contra un hospital.,Represento a dos hombres contra un hospital.
+natural_subject,nat_null_1sg,153,leipzig_web,responder,respondí,null,10,"Yo le respondí: “Diego, por favor, te puedo pedir una foto”.","Le respondí: “Diego, por favor, te puedo pedir una foto”."
+natural_subject,nat_null_1sg,154,opensubtitles,retirar,retiré,null,13,Yo retiré el caso civil del incendio químico de los Reinhardt hace dos meses.,Retiré el caso civil del incendio químico de los Reinhardt hace dos meses.
+natural_subject,nat_null_1sg,155,europarl,rugir,ruego,null,8,Yo le ruego nos dé una respuesta en breve.,Le ruego nos dé una respuesta en breve.
+natural_subject,nat_null_1sg,156,opensubtitles,saber,sé,null,9,Yo no sé si es lo mejor que puedo hacer.,No sé si es lo mejor que puedo hacer.
+natural_subject,nat_null_1sg,157,europarl,saber,sé,null,22,"Yo no sé si esa es la sociedad civil en la que piensa, pero me da cierto miedo porque, como decía el Sr.","No sé si esa es la sociedad civil en la que piensa, pero me da cierto miedo porque, como decía el Sr."
+natural_subject,nat_null_1sg,158,europarl,saber,sé,null,16,Yo sé que el Comisario Patten ya ha hablado del debate de extraordinaria franqueza que se celebró.,Sé que el Comisario Patten ya ha hablado del debate de extraordinaria franqueza que se celebró.
+natural_subject,nat_null_1sg,159,europarl,saber,sé,null,11,Yo sé que la Comisión tiene ahora la vista puesta en ellos.,Sé que la Comisión tiene ahora la vista puesta en ellos.
+natural_subject,nat_null_1sg,160,opensubtitles,saber,sé,null,7,Yo sé que me librará de la ardilla.,Sé que me librará de la ardilla.
+natural_subject,nat_null_1sg,161,opensubtitles,salir,salí,null,14,Yo salí para ir a casa y cuando vi a los soldados me escondí aquí.,Salí para ir a casa y cuando vi a los soldados me escondí aquí.
+natural_subject,nat_null_1sg,162,opensubtitles,seguir,sigo,null,14,Yo sigo esperando que Dennis aparezca y diga a todos que ha sido un error.,Sigo esperando que Dennis aparezca y diga a todos que ha sido un error.
+natural_subject,nat_null_1sg,163,opensubtitles,sentar,senté,null,15,Yo me senté a su lado en el coche e hizo lo que tenía que hacer.,Me senté a su lado en el coche e hizo lo que tenía que hacer.
+natural_subject,nat_null_1sg,164,opensubtitles,sentir,siento,null,9,Yo siento mucho no haber podido ir a vuestra boda.,Siento mucho no haber podido ir a vuestra boda.
+natural_subject,nat_null_1sg,165,europarl,sentir,siento,null,18,Yo siento que en los documentos que tengo aquí no coincidan su nombre y el número de su escaño.,Siento que en los documentos que tengo aquí no coincidan su nombre y el número de su escaño.
+natural_subject,nat_null_1sg,166,qed,ser,soy,null,14,"Yo soy Britlin Losee, y este es un video que me gustaría hacer para Ud.","Soy Britlin Losee, y este es un video que me gustaría hacer para Ud."
+natural_subject,nat_null_1sg,167,opensubtitles,ser,soy,null,9,"Yo soy amigo suyo, no va a hacer horas extra","Soy amigo suyo, no va a hacer horas extra"
+natural_subject,nat_null_1sg,168,europarl,ser,soy,null,21,"Yo soy consciente también de que, por lo que se refiere al derecho de iniciativa de la Comisión, estoy pisando terreno peligroso.","Soy consciente también de que, por lo que se refiere al derecho de iniciativa de la Comisión, estoy pisando terreno peligroso."
+natural_subject,nat_null_1sg,169,opensubtitles,ser,soy,null,12,"Yo soy el Capitán Bruci, con una gran verga para joderos a todos.","Soy el Capitán Bruci, con una gran verga para joderos a todos."
+natural_subject,nat_null_1sg,170,europarl,ser,soy,null,17,Yo soy muy partidaria de una política agrícola común que asegure condiciones iguales para todos los Estados miembros.,Soy muy partidaria de una política agrícola común que asegure condiciones iguales para todos los Estados miembros.
+natural_subject,nat_null_1sg,171,opensubtitles,servir,serví,null,9,Yo le serví una noche y me pidió para salir.,Le serví una noche y me pidió para salir.
+natural_subject,nat_null_1sg,172,opensubtitles,soportar,soporto,null,9,Yo no soporto la idea que un grupo de franceses...,No soporto la idea que un grupo de franceses...
+natural_subject,nat_null_1sg,173,leipzig_web,sostener,sostengo,null,18,Yo sostengo que Felipe del Sagrado Corazón de Jesús Calderón Hinojosa es narco y acabará en la cárcel también.,Sostengo que Felipe del Sagrado Corazón de Jesús Calderón Hinojosa es narco y acabará en la cárcel también.
+natural_subject,nat_null_1sg,174,opensubtitles,sufrir,sufro,null,8,yo sufro porque yo permití morir a un amigo.,sufro porque yo permití morir a un amigo.
+natural_subject,nat_null_1sg,175,opensubtitles,sugerir,sugiero,null,14,"Yo te sugiero que cambies este video por un lote completo de ""Queer As Folk""","Te sugiero que cambies este video por un lote completo de ""Queer As Folk"""
+natural_subject,nat_null_1sg,176,opensubtitles,suponer,supongo,null,10,Yo supongo que nunca hay veda para los entrenadores de fútbol.,Supongo que nunca hay veda para los entrenadores de fútbol.
+natural_subject,nat_null_1sg,177,europarl,suscribir,suscribo,null,20,"Yo suscribo plenamente lo que preconiza el informe sobre medidas encaminadas a proteger, rehabilitar y promover debidamente las pequeñas comunidades tradicionales.","Suscribo plenamente lo que preconiza el informe sobre medidas encaminadas a proteger, rehabilitar y promover debidamente las pequeñas comunidades tradicionales."
+natural_subject,nat_null_1sg,178,qed,temer,temo,null,6,Yo me temo que nos estamos cansando...,Me temo que nos estamos cansando...
+natural_subject,nat_null_1sg,179,opensubtitles,tener,tengo,null,15,Yo tengo la horrible sensación de que esto es la calma que precede a la tormenta.,Tengo la horrible sensación de que esto es la calma que precede a la tormenta.
+natural_subject,nat_null_1sg,180,opensubtitles,tener,tengo,null,5,Yo tengo que ir a vestirme.,Tengo que ir a vestirme.
+natural_subject,nat_null_1sg,181,opensubtitles,tener,tengo,null,14,"Yo tengo una audición para un trío de cuerdas, y estos músicos son muy serios.","Tengo una audición para un trío de cuerdas, y estos músicos son muy serios."
+natural_subject,nat_null_1sg,182,opensubtitles,tener,tengo,null,6,"Yo tengo una teoría, si quiere oírla.","Tengo una teoría, si quiere oírla."
+natural_subject,nat_null_1sg,183,childes,tener,tengo,null,10,yo tengo un cuento por ahí de poner pegatinas con animales,tengo un cuento por ahí de poner pegatinas con animales
+natural_subject,nat_null_1sg,184,qed,tocar,tocaré,null,10,Yo tocaré una campana para marcar cuando empezar y cuando terminar.,Tocaré una campana para marcar cuando empezar y cuando terminar.
+natural_subject,nat_null_1sg,185,qed,tomar,tomé,null,24,"Yo tomé todos esos emails, y los junté en algo llamado Iragami (Angrigami), que era una plantilla de origami hecha con esos mensajes de ira.","Tomé todos esos emails, y los junté en algo llamado Iragami (Angrigami), que era una plantilla de origami hecha con esos mensajes de ira."
+natural_subject,nat_null_1sg,186,opensubtitles,trabajar,trabajo,null,10,"Yo no trabajo en un banco, yo solo vivo mi vida","No trabajo en un banco, yo solo vivo mi vida"
+natural_subject,nat_null_1sg,187,opensubtitles,traer,traigo,null,5,Yo traigo una orden de registro.,Traigo una orden de registro.
+natural_subject,nat_null_1sg,188,qed,tratar,trato,null,8,Yo trato de imaginarme su papel en Reynholm Industries.,Trato de imaginarme su papel en Reynholm Industries.
+natural_subject,nat_null_1sg,189,opensubtitles,unir,uní,null,14,Yo me uní al Agente Mulder en los Expedientes-X por mi trasfondo en ciencias médicas.,Me uní al Agente Mulder en los Expedientes-X por mi trasfondo en ciencias médicas.
+natural_subject,nat_null_1sg,190,opensubtitles,usar,uso,null,6,Yo lo uso sólo para ocasiones especiales.,Lo uso sólo para ocasiones especiales.
+natural_subject,nat_null_1sg,191,opensubtitles,vender,vendo,null,6,Yo lo vendo a todo el mundo.,Lo vendo a todo el mundo.
+natural_subject,nat_null_1sg,192,opensubtitles,venir,vengo,null,19,Yo vengo para intentar ayudarte a que te controles... y tú te sientas ahí con el dedo en tu gorra.,Vengo para intentar ayudarte a que te controles... y tú te sientas ahí con el dedo en tu gorra.
+natural_subject,nat_null_1sg,193,qed,ver,veo,null,6,Yo veo el azul de los cielos,Veo el azul de los cielos
+natural_subject,nat_null_1sg,194,opensubtitles,ver,veo,null,5,Yo veo un marco y un...,Veo un marco y un...
+natural_subject,nat_null_1sg,195,opensubtitles,ver,vi,null,7,Yo vi la manera en que te miraba.,Vi la manera en que te miraba.
+natural_subject,nat_null_1sg,196,europarl,ver,vi,null,14,"Yo vi miles de mujeres, la mayoría de ellas con burkas y la cara cubierta.","Vi miles de mujeres, la mayoría de ellas con burkas y la cara cubierta."
+natural_subject,nat_null_1sg,197,childes,ver,veo,null,6,yo veo que llevas unos patines puestos,veo que llevas unos patines puestos
+natural_subject,nat_null_1sg,198,opensubtitles,viajar,viajé,null,8,"Yo viajé un poco por ahí, luego terminé aquí.","Viajé un poco por ahí, luego terminé aquí."
+natural_subject,nat_null_1sg,199,opensubtitles,vivir,vivo,null,5,"Yo vivo con mi hermano, Michael.","Vivo con mi hermano, Michael."
+natural_subject,nat_null_1sg,200,europarl,volver,vuelvo,null,24,"Yo vuelvo a insistir en que, por lo que a mi respecta, ni la Comisión ni al Parlamento Europeo están interesados en imponer multas económicas.","Vuelvo a insistir en que, por lo que a mi respecta, ni la Comisión ni al Parlamento Europeo están interesados en imponer multas económicas."
+natural_subject,nat_overt_2sg,1,opensubtitles,abandonar,abandonaste,overt,9,Tú no me abandonaste y yo no te abandonaré.,No me abandonaste y yo no te abandonaré.
+natural_subject,nat_overt_2sg,2,childes,acordar,acuerdas,overt,7,tú te acuerdas de qué película era,te acuerdas de qué película era
+natural_subject,nat_overt_2sg,3,childes,coger,coges,overt,10,tú le coges el dedo y se lo vas llevando,le coges el dedo y se lo vas llevando
+natural_subject,nat_overt_2sg,4,opensubtitles,conocer,conoces,overt,8,"Tú conoces a papá, sabes como es testarudo.","Conoces a papá, sabes como es testarudo."
+natural_subject,nat_overt_2sg,5,opensubtitles,conocer,conoces,overt,7,Tú conoces el bien y el mal.,Conoces el bien y el mal.
+natural_subject,nat_overt_2sg,6,opensubtitles,conocer,conoces,overt,6,Tú no conoces a mi padre.,No conoces a mi padre.
+natural_subject,nat_overt_2sg,7,childes,creer,crees,overt,12,tú crees que a un padre se le debe faltar el respeto,crees que a un padre se le debe faltar el respeto
+natural_subject,nat_overt_2sg,8,childes,creer,crees,overt,6,tú crees que eso está bien,crees que eso está bien
+natural_subject,nat_overt_2sg,9,childes,creer,crees,overt,11,tú crees que se pueden montar los animales en los columpios,crees que se pueden montar los animales en los columpios
+natural_subject,nat_overt_2sg,10,opensubtitles,dar,das,overt,24,"Tú das esos pasos pequeños, familiares, y tratas de ser honesto, no para vivir com si nada ha cambiado sino para poder seguir viviendo.","Das esos pasos pequeños, familiares, y tratas de ser honesto, no para vivir com si nada ha cambiado sino para poder seguir viviendo."
+natural_subject,nat_overt_2sg,11,opensubtitles,dar,das,overt,8,"Tú le das esto, yo le daré esto.","Le das esto, yo le daré esto."
+natural_subject,nat_overt_2sg,12,childes,dar,das,overt,7,tú se lo das que lo huela,se lo das que lo huela
+natural_subject,nat_overt_2sg,13,opensubtitles,deber,debes,overt,5,Tú debes estar muy triste.,Debes estar muy triste.
+natural_subject,nat_overt_2sg,14,opensubtitles,deber,debes,overt,6,Tú debes sentirlo y debes responder.,Debes sentirlo y debes responder.
+natural_subject,nat_overt_2sg,15,opensubtitles,deber,debes,overt,5,Tú debes ser Jack Hunter.,Debes ser Jack Hunter.
+natural_subject,nat_overt_2sg,16,qed,deber,debes,overt,23,"Tú debes ser maravillosa, muestra que tú te emocionas al cumplir las mitzvot y verás cómo tu hijo será exactamente igual a tí","Debes ser maravillosa, muestra que tú te emocionas al cumplir las mitzvot y verás cómo tu hijo será exactamente igual a tí"
+natural_subject,nat_overt_2sg,17,opensubtitles,deberiar,deberías,overt,5,"Tú deberías ir primero, anciano.","Deberías ir primero, anciano."
+natural_subject,nat_overt_2sg,18,opensubtitles,decir,dices,overt,9,"Tú dices ""por favor"", pero yo no estoy satisfecha.","Dices ""por favor"", pero yo no estoy satisfecha."
+natural_subject,nat_overt_2sg,19,opensubtitles,decir,dices,overt,7,Tú dices eso porque tienes el título,Dices eso porque tienes el título
+natural_subject,nat_overt_2sg,20,opensubtitles,erar,eras,overt,9,"Tú eras un sirviente, y él es el patrón.","Eras un sirviente, y él es el patrón."
+natural_subject,nat_overt_2sg,21,opensubtitles,erar,eras,overt,7,Tú no eras más que una niña.,No eras más que una niña.
+natural_subject,nat_overt_2sg,22,opensubtitles,estabar,estabas,overt,8,Tú estabas aún haciendo las gráficas en ciencias.,Estabas aún haciendo las gráficas en ciencias.
+natural_subject,nat_overt_2sg,23,opensubtitles,estabar,estabas,overt,8,Tú estabas en la exhibición ecuestre ese día.,Estabas en la exhibición ecuestre ese día.
+natural_subject,nat_overt_2sg,24,opensubtitles,estar,estás,overt,7,Tú estás a salvo mientras él viva.,Estás a salvo mientras él viva.
+natural_subject,nat_overt_2sg,25,opensubtitles,estar,estás,overt,7,Tú estás en el puesto del jefe.,Estás en el puesto del jefe.
+natural_subject,nat_overt_2sg,26,opensubtitles,estar,estás,overt,5,Tú estás en mi clase.,Estás en mi clase.
+natural_subject,nat_overt_2sg,27,opensubtitles,estar,estás,overt,6,Tú estás mas allá que eso...,Estás mas allá que eso...
+natural_subject,nat_overt_2sg,28,qed,estar,estás,overt,5,Tú estás siempre alrededor sirviéndonos,Estás siempre alrededor sirviéndonos
+natural_subject,nat_overt_2sg,29,opensubtitles,estar,estás,overt,7,Tú no estás en medio de nada.,No estás en medio de nada.
+natural_subject,nat_overt_2sg,30,qed,estar,estás,overt,7,Tú no estás haciendo nada en absoluto,No estás haciendo nada en absoluto
+natural_subject,nat_overt_2sg,31,opensubtitles,estar,estás,overt,6,Tú no estás loco estás poseído!,No estás loco estás poseído!
+natural_subject,nat_overt_2sg,32,opensubtitles,estar,estás,overt,12,"Tú te estás jugando el culo, pero yo también lo estoy haciendo.","Te estás jugando el culo, pero yo también lo estoy haciendo."
+natural_subject,nat_overt_2sg,33,childes,estar,estás,overt,5,tú estás estudiando y cállate,estás estudiando y cállate
+natural_subject,nat_overt_2sg,34,opensubtitles,estarar,estarás,overt,5,Tú estarás en el teléfono.,Estarás en el teléfono.
+natural_subject,nat_overt_2sg,35,opensubtitles,estarar,estarás,overt,5,Tú estarás respondiendo el teléfono.,Estarás respondiendo el teléfono.
+natural_subject,nat_overt_2sg,36,qed,haber,has,overt,6,Tú has dejado a tu padre.,Has dejado a tu padre.
+natural_subject,nat_overt_2sg,37,opensubtitles,haber,has,overt,8,Tú has dicho que son inferiores a ti.,Has dicho que son inferiores a ti.
+natural_subject,nat_overt_2sg,38,opensubtitles,haber,has,overt,7,Tú has extinguido el fuego del maestro!,Has extinguido el fuego del maestro!
+natural_subject,nat_overt_2sg,39,opensubtitles,haber,has,overt,5,Tú has hecho el juicio.,Has hecho el juicio.
+natural_subject,nat_overt_2sg,40,opensubtitles,haber,has,overt,5,Tú has nacido para garchar.,Has nacido para garchar.
+natural_subject,nat_overt_2sg,41,qed,haber,has,overt,12,Tú has sido el único estúpido por no usar tu propia cuenta.,Has sido el único estúpido por no usar tu propia cuenta.
+natural_subject,nat_overt_2sg,42,opensubtitles,haber,has,overt,6,"Tú las has pagado, ¡y cómo!","Las has pagado, ¡y cómo!"
+natural_subject,nat_overt_2sg,43,childes,haber,has,overt,5,tú has comido hoy huevo,has comido hoy huevo
+natural_subject,nat_overt_2sg,44,childes,haber,has,overt,7,tú has estado en la playa no,has estado en la playa no
+natural_subject,nat_overt_2sg,45,childes,haber,has,overt,8,tú has ido alguna vez a la playa,has ido alguna vez a la playa
+natural_subject,nat_overt_2sg,46,childes,haber,has,overt,6,tú has roto una lámpara tú,has roto una lámpara tú
+natural_subject,nat_overt_2sg,47,childes,haber,has,overt,8,tú te has fijado que cae por aquí,te has fijado que cae por aquí
+natural_subject,nat_overt_2sg,48,opensubtitles,habriar,habrías,overt,7,Tú habrías atracado ese quiosco de ahí.,Habrías atracado ese quiosco de ahí.
+natural_subject,nat_overt_2sg,49,opensubtitles,hacer,haces,overt,11,Tú me haces vampiro y yo te doy a la Cazadora.,Me haces vampiro y yo te doy a la Cazadora.
+natural_subject,nat_overt_2sg,50,opensubtitles,hacer,hiciste,overt,6,Tú se lo hiciste a ellos.,Se lo hiciste a ellos.
+natural_subject,nat_overt_2sg,51,opensubtitles,ir,fuiste,overt,19,"Tú fuiste a tu camioneta a por tu rifle, pero cuando volvimos ya era tarde, él la había disparado.","Fuiste a tu camioneta a por tu rifle, pero cuando volvimos ya era tarde, él la había disparado."
+natural_subject,nat_overt_2sg,52,opensubtitles,ir,fuiste,overt,8,Tú fuiste la primera persona después de Hayley...,Fuiste la primera persona después de Hayley...
+natural_subject,nat_overt_2sg,53,qed,ir,vas,overt,8,Tú te vas a quedar a dormir aquí.,Te vas a quedar a dormir aquí.
+natural_subject,nat_overt_2sg,54,opensubtitles,ir,vas,overt,7,Tú vas a estar bien de nuevo.,Vas a estar bien de nuevo.
+natural_subject,nat_overt_2sg,55,qed,ir,vas,overt,8,Tú vas en este cuerpo y vas representando:,Vas en este cuerpo y vas representando:
+natural_subject,nat_overt_2sg,56,childes,ir,fuiste,overt,7,tú fuiste a ver una película verdad,fuiste a ver una película verdad
+natural_subject,nat_overt_2sg,57,child_narratives,ir,vas,overt,15,tú la vas a visitar ves ves si yo hablo bajito tú tampoco me oyes,la vas a visitar ves ves si yo hablo bajito tú tampoco me oyes
+natural_subject,nat_overt_2sg,58,childes,ir,vas,overt,6,tú lo vas a decir venga,lo vas a decir venga
+natural_subject,nat_overt_2sg,59,childes,ir,vas,overt,6,tú me vas a comprar chicles,me vas a comprar chicles
+natural_subject,nat_overt_2sg,60,grerli,ir,vas,overt,6,tú te vas por otra caminín,te vas por otra caminín
+natural_subject,nat_overt_2sg,61,childes,ir,vas,overt,6,tú vas a tirar un dado,vas a tirar un dado
+natural_subject,nat_overt_2sg,62,child_narratives,ir,vas,overt,6,tú vas al cine a veces,vas al cine a veces
+natural_subject,nat_overt_2sg,63,opensubtitles,irar,irás,overt,6,Tú irás allí lo antes posible,Irás allí lo antes posible
+natural_subject,nat_overt_2sg,64,opensubtitles,merecer,mereces,overt,9,Tú mereces mucho más que lo tengo para darte.,Mereces mucho más que lo tengo para darte.
+natural_subject,nat_overt_2sg,65,opensubtitles,necesitar,necesitas,overt,6,"Tú no necesitas a nadie, Hooker.","No necesitas a nadie, Hooker."
+natural_subject,nat_overt_2sg,66,opensubtitles,obtener,obtendrás,overt,6,Tú obtendrás el 10 por ciento.,Obtendrás el 10 por ciento.
+natural_subject,nat_overt_2sg,67,opensubtitles,poder,puedes,overt,5,Tú lo puedes ver así.,Lo puedes ver así.
+natural_subject,nat_overt_2sg,68,opensubtitles,poder,puedes,overt,8,Tú no puedes liquidar ni una hamburguesa entera.,No puedes liquidar ni una hamburguesa entera.
+natural_subject,nat_overt_2sg,69,qed,poder,puedes,overt,8,"Tú puedes encontrar que estás solo, como todo.","Puedes encontrar que estás solo, como todo."
+natural_subject,nat_overt_2sg,70,qed,poder,puedes,overt,5,Tú puedes escoger ese futuro.,Puedes escoger ese futuro.
+natural_subject,nat_overt_2sg,71,qed,poder,puedes,overt,12,Tú puedes ser mi peor enemigo o mi mejor fuente de apoyo.,Puedes ser mi peor enemigo o mi mejor fuente de apoyo.
+natural_subject,nat_overt_2sg,72,childes,poder,puedes,overt,5,tú puedes llevar el coche,puedes llevar el coche
+natural_subject,nat_overt_2sg,73,opensubtitles,podriar,podrías,overt,5,Tú podrías llevártelo al partido.,Podrías llevártelo al partido.
+natural_subject,nat_overt_2sg,74,opensubtitles,podriar,podrías,overt,6,"Tú podrías quedarte aquí, ya sabes.","Podrías quedarte aquí, ya sabes."
+natural_subject,nat_overt_2sg,75,childes,poner,pones,overt,7,tú pones los pies en mi silla,pones los pies en mi silla
+natural_subject,nat_overt_2sg,76,childes,poner,pones,overt,7,tú te pones en fila en clase,te pones en fila en clase
+natural_subject,nat_overt_2sg,77,opensubtitles,quedar,quedaste,overt,6,Tú te quedaste con el estéreo.,Te quedaste con el estéreo.
+natural_subject,nat_overt_2sg,78,childes,quedar,quedas,overt,5,tú te quedas a verla,te quedas a verla
+natural_subject,nat_overt_2sg,79,opensubtitles,quedarar,quedarás,overt,5,"Tú te quedarás ahora, cordero.","Te quedarás ahora, cordero."
+natural_subject,nat_overt_2sg,80,opensubtitles,quedarar,quedarás,overt,11,Tú te quedarás en el vestíbulo y nos harás una señal...,Te quedarás en el vestíbulo y nos harás una señal...
+natural_subject,nat_overt_2sg,81,opensubtitles,querer,quieres,overt,8,Tú no me quieres en la parte delantera.,No me quieres en la parte delantera.
+natural_subject,nat_overt_2sg,82,opensubtitles,querer,quieres,overt,5,"Tú no quieres conocerme, Pace.","No quieres conocerme, Pace."
+natural_subject,nat_overt_2sg,83,qed,querer,quieres,overt,16,"Tú no quieres enfrentar nuestros problemas, simplemente porque tú no tienes coraje para enfrentar a Marcos","No quieres enfrentar nuestros problemas, simplemente porque tú no tienes coraje para enfrentar a Marcos"
+natural_subject,nat_overt_2sg,84,opensubtitles,querer,quieres,overt,6,Tú no quieres tener este hijo.,No quieres tener este hijo.
+natural_subject,nat_overt_2sg,85,opensubtitles,querer,quieres,overt,24,"Tú quieres encontrar a Courtney Love, que está con su grupo ensayando varias semanas en un estudio de Hollywood, preparando la gira de Hole.","Quieres encontrar a Courtney Love, que está con su grupo ensayando varias semanas en un estudio de Hollywood, preparando la gira de Hole."
+natural_subject,nat_overt_2sg,86,opensubtitles,querer,quieres,overt,5,Tú quieres morir de verdad.,Quieres morir de verdad.
+natural_subject,nat_overt_2sg,87,opensubtitles,querer,quieres,overt,5,Tú quieres yo que mire.,Quieres yo que mire.
+natural_subject,nat_overt_2sg,88,opensubtitles,querer,quisiste,overt,5,Tú quisiste matarlo a él.,Quisiste matarlo a él.
+natural_subject,nat_overt_2sg,89,childes,querer,quieres,overt,7,tú no les quieres echar la comida,no les quieres echar la comida
+natural_subject,nat_overt_2sg,90,childes,querer,quieres,overt,6,tú quieres ir a_ver a Santi,quieres ir a_ver a Santi
+natural_subject,nat_overt_2sg,91,childes,querer,quieres,overt,6,tú quieres que compremos una esponja,quieres que compremos una esponja
+natural_subject,nat_overt_2sg,92,childes,querer,quieres,overt,8,tú quieres que yo te cuente el cuento,quieres que yo te cuente el cuento
+natural_subject,nat_overt_2sg,93,opensubtitles,saber,sabes,overt,12,Tú no lo sabes porque no eres más que una pijita suburbana.,No lo sabes porque no eres más que una pijita suburbana.
+natural_subject,nat_overt_2sg,94,opensubtitles,saber,sabes,overt,9,Tú no sabes cuál es mi nombre en realidad.,No sabes cuál es mi nombre en realidad.
+natural_subject,nat_overt_2sg,95,opensubtitles,saber,sabes,overt,6,Tú no sabes nada de París.,No sabes nada de París.
+natural_subject,nat_overt_2sg,96,opensubtitles,saber,sabes,overt,6,Tú no sabes qué es sufrir.,No sabes qué es sufrir.
+natural_subject,nat_overt_2sg,97,opensubtitles,saber,sabes,overt,6,Tú sabes cómo es la agricultura...,Sabes cómo es la agricultura...
+natural_subject,nat_overt_2sg,98,opensubtitles,saber,sabes,overt,8,"Tú sabes en qué trabajo, no hagas eso.","Sabes en qué trabajo, no hagas eso."
+natural_subject,nat_overt_2sg,99,opensubtitles,saber,sabes,overt,6,Tú sabes que no tienes auto.,Sabes que no tienes auto.
+natural_subject,nat_overt_2sg,100,qed,saber,sabes,overt,6,Tú sabes que te amo tanto...,Sabes que te amo tanto...
+natural_subject,nat_overt_2sg,101,childes,saber,sabes,overt,6,tú sabes decir había una vez,sabes decir había una vez
+natural_subject,nat_overt_2sg,102,childes,saber,sabes,overt,8,tú sabes dónde está la fiesta de disfraces,sabes dónde está la fiesta de disfraces
+natural_subject,nat_overt_2sg,103,childes,saber,sabes,overt,8,tú sabes lo que es el Tívoli verdad,sabes lo que es el Tívoli verdad
+natural_subject,nat_overt_2sg,104,childes,saber,sabes,overt,9,tú sabes mirar lo que pone ahí o no,sabes mirar lo que pone ahí o no
+natural_subject,nat_overt_2sg,105,opensubtitles,seguir,sigues,overt,5,Tú sigues en el campo.,Sigues en el campo.
+natural_subject,nat_overt_2sg,106,childes,seguir,sigues,overt,5,tú te sigues llamando cómo,te sigues llamando cómo
+natural_subject,nat_overt_2sg,107,opensubtitles,ser,eres,overt,5,Tú eres de los primeros.,Eres de los primeros.
+natural_subject,nat_overt_2sg,108,opensubtitles,ser,eres,overt,7,Tú eres el que moja los pantalones.,Eres el que moja los pantalones.
+natural_subject,nat_overt_2sg,109,opensubtitles,ser,eres,overt,6,Tú eres la amiga de George.,Eres la amiga de George.
+natural_subject,nat_overt_2sg,110,opensubtitles,ser,eres,overt,7,Tú eres la hija de Seigen Izumono.,Eres la hija de Seigen Izumono.
+natural_subject,nat_overt_2sg,111,opensubtitles,ser,eres,overt,8,Tú eres la única mujer en esta mesa.,Eres la única mujer en esta mesa.
+natural_subject,nat_overt_2sg,112,opensubtitles,ser,eres,overt,6,Tú eres más guapa que ella.,Eres más guapa que ella.
+natural_subject,nat_overt_2sg,113,opensubtitles,ser,eres,overt,10,"Tú eres nuestro propio poeta, en el verdadero estilo Moghul.","Eres nuestro propio poeta, en el verdadero estilo Moghul."
+natural_subject,nat_overt_2sg,114,opensubtitles,ser,eres,overt,10,Tú eres quien dijo que le diéramos pelea al alcalde.,Eres quien dijo que le diéramos pelea al alcalde.
+natural_subject,nat_overt_2sg,115,opensubtitles,ser,eres,overt,5,Tú eres un buen alumno.,Eres un buen alumno.
+natural_subject,nat_overt_2sg,116,opensubtitles,ser,eres,overt,21,"Tú eres una lección de historia para mí, Sejano que demuestra que sobre todo la humanidad necesita el sentido del olfato.","Eres una lección de historia para mí, Sejano que demuestra que sobre todo la humanidad necesita el sentido del olfato."
+natural_subject,nat_overt_2sg,117,opensubtitles,ser,eres,overt,5,Tú no eres mi mascota.,No eres mi mascota.
+natural_subject,nat_overt_2sg,118,childes,ser,eres,overt,11,tú eres la que me dices a mí que me duermo,eres la que me dices a mí que me duermo
+natural_subject,nat_overt_2sg,119,opensubtitles,tener,tienes,overt,8,Tú no tienes a nadie aparte de mí.,No tienes a nadie aparte de mí.
+natural_subject,nat_overt_2sg,120,opensubtitles,tener,tienes,overt,9,Tú no tienes nada que ver con ese asunto.,No tienes nada que ver con ese asunto.
+natural_subject,nat_overt_2sg,121,opensubtitles,tener,tienes,overt,7,"Tú no tienes padres, tienes que escucharme.","No tienes padres, tienes que escucharme."
+natural_subject,nat_overt_2sg,122,opensubtitles,tener,tienes,overt,9,Tú tienes el dinero y yo no tengo nada.,Tienes el dinero y yo no tengo nada.
+natural_subject,nat_overt_2sg,123,opensubtitles,tener,tienes,overt,6,Tú tienes la moción de Roberts.,Tienes la moción de Roberts.
+natural_subject,nat_overt_2sg,124,opensubtitles,tener,tienes,overt,7,Tú tienes lo necesario para ser científico.,Tienes lo necesario para ser científico.
+natural_subject,nat_overt_2sg,125,opensubtitles,tener,tienes,overt,10,Tú tienes los bienes y yo a este chico calenturiento...,Tienes los bienes y yo a este chico calenturiento...
+natural_subject,nat_overt_2sg,126,opensubtitles,tener,tienes,overt,7,Tú tienes más trucos que el Batimóvil.,Tienes más trucos que el Batimóvil.
+natural_subject,nat_overt_2sg,127,opensubtitles,tener,tienes,overt,6,"Tú tienes un buen disparo, Rafin.","Tienes un buen disparo, Rafin."
+natural_subject,nat_overt_2sg,128,leipzig_web,tener,tienes,overt,10,Tú tienes un servicio y yo ya lo he pagado.,Tienes un servicio y yo ya lo he pagado.
+natural_subject,nat_overt_2sg,129,opensubtitles,tener,tienes,overt,6,Tú tienes una familia que defender.,Tienes una familia que defender.
+natural_subject,nat_overt_2sg,130,childes,tener,tienes,overt,9,tú tienes un gorro y no te mojas claro,tienes un gorro y no te mojas claro
+natural_subject,nat_overt_2sg,131,opensubtitles,teniar,tenias,overt,6,Tú tenias un hierro de marcar.,Tenias un hierro de marcar.
+natural_subject,nat_overt_2sg,132,grerli,tomar,tomas,overt,12,tú te tomas todo el tiempo que quieras para pensar y después,te tomas todo el tiempo que quieras para pensar y después
+natural_subject,nat_overt_2sg,133,opensubtitles,trabajar,trabajas,overt,8,"Tú no trabajas y técnicamente, no eres soltera.","No trabajas y técnicamente, no eres soltera."
+natural_subject,nat_overt_2sg,134,opensubtitles,utilizar,utilizas,overt,9,Tú utilizas tu poderosa voz para obligarle a recogerla.,Utilizas tu poderosa voz para obligarle a recogerla.
+natural_subject,nat_overt_2sg,135,opensubtitles,venir,vienes,overt,8,Tú vienes a casa ahora mismo o no.,Vienes a casa ahora mismo o no.
+natural_subject,nat_overt_2sg,136,opensubtitles,ver,ves,overt,11,"Tú ves las cosas a tu manera, pero no es eso.","Ves las cosas a tu manera, pero no es eso."
+natural_subject,nat_null_2sg,1,opensubtitles,abandonar,abandonaste,null,6,Tú me abandonaste cuando más te necesitaba.,Me abandonaste cuando más te necesitaba.
+natural_subject,nat_null_2sg,2,childes,acordar,acuerdas,null,6,tú te acuerdas de éste o no,te acuerdas de éste o no
+natural_subject,nat_null_2sg,3,opensubtitles,coger,coges,null,6,Tú le coges y nosotros nos vamos.,Le coges y nosotros nos vamos.
+natural_subject,nat_null_2sg,4,opensubtitles,conocer,conoces,null,5,Tú no conoces a mi marido.,No conoces a mi marido.
+natural_subject,nat_null_2sg,5,opensubtitles,conocer,conoces,null,7,tú conoces la reputación de los hombres latinos.,conoces la reputación de los hombres latinos.
+natural_subject,nat_null_2sg,6,qed,conocer,conoces,null,5,tú los conoces y probablemente son,los conoces y probablemente son
+natural_subject,nat_null_2sg,7,opensubtitles,creer,crees,null,14,Tú no crees que deberias darle otra oportunidad puede que todo esto sea un malentendido,No crees que deberias darle otra oportunidad puede que todo esto sea un malentendido
+natural_subject,nat_null_2sg,8,opensubtitles,creer,crees,null,5,Tú te crees la gran cosa.,Te crees la gran cosa.
+natural_subject,nat_null_2sg,9,qed,creer,crees,null,20,Tú te crees muy sabelotodo esto no es de mayorías pues por si no lo sabías te digo de todos modos,Te crees muy sabelotodo esto no es de mayorías pues por si no lo sabías te digo de todos modos
+natural_subject,nat_null_2sg,10,opensubtitles,dar,das,null,7,Tú le das mala fama a las mujeres.,Le das mala fama a las mujeres.
+natural_subject,nat_null_2sg,11,qed,dar,das,null,7,Tú me das cuerda y luego la cortas,Me das cuerda y luego la cortas
+natural_subject,nat_null_2sg,12,opensubtitles,dar,das,null,20,Tú te das cuenta de que han pasado alrededor de dos semanas y no ha hecho ningún esfuerzo por estar juntos,Te das cuenta de que han pasado alrededor de dos semanas y no ha hecho ningún esfuerzo por estar juntos
+natural_subject,nat_null_2sg,13,opensubtitles,deber,debes,null,9,Tú debes creerme cuando digo que nunca quise hacerte daño.,Debes creerme cuando digo que nunca quise hacerte daño.
+natural_subject,nat_null_2sg,14,opensubtitles,deber,debes,null,10,"Tú debes haber accionado sin querer, los controles del medio ambiente.","Debes haber accionado sin querer, los controles del medio ambiente."
+natural_subject,nat_null_2sg,15,opensubtitles,deber,debes,null,6,Tú debes tener mierda en la cabeza.,Debes tener mierda en la cabeza.
+natural_subject,nat_null_2sg,16,opensubtitles,deber,debes,null,5,"Tú debes tener tu propio ""harén"".","Debes tener tu propio ""harén""."
+natural_subject,nat_null_2sg,17,opensubtitles,deberiar,deberías,null,7,"Tú se lo deberías preguntar a Mimi, supongo.","Se lo deberías preguntar a Mimi, supongo."
+natural_subject,nat_null_2sg,18,opensubtitles,decir,dices,null,5,Tú dices que la situación empeora.,Dices que la situación empeora.
+natural_subject,nat_null_2sg,19,leipzig_web,decir,dices,null,8,Tú dices: pero si ya no cabe más gente.,Dices: pero si ya no cabe más gente.
+natural_subject,nat_null_2sg,20,opensubtitles,erar,eras,null,5,Tú no eras nadie para ella.,No eras nadie para ella.
+natural_subject,nat_null_2sg,21,opensubtitles,erar,eras,null,5,Tú no eras una buena chica.,No eras una buena chica.
+natural_subject,nat_null_2sg,22,qed,estabar,estabas,null,8,Tú estabas buscando una forma de cambiar tu vida.,Estabas buscando una forma de cambiar tu vida.
+natural_subject,nat_null_2sg,23,opensubtitles,estabar,estabas,null,11,Tú estabas pensando que con velas y vino... compensarías el haberme ignorado.,Estabas pensando que con velas y vino... compensarías el haberme ignorado.
+natural_subject,nat_null_2sg,24,qed,estar,estás,null,10,Tú estás a punto de sumergirse una de la más alta,Estás a punto de sumergirse una de la más alta
+natural_subject,nat_null_2sg,25,opensubtitles,estar,estás,null,10,Tú estás celosa porque tienes que joder con esos cerdos turcos.,Estás celosa porque tienes que joder con esos cerdos turcos.
+natural_subject,nat_null_2sg,26,opensubtitles,estar,estás,null,11,"Tú estás en casa porque gasté $1 0,000 para traerte a casa.","Estás en casa porque gasté $1 0,000 para traerte a casa."
+natural_subject,nat_null_2sg,27,opensubtitles,estar,estás,null,5,Tú estás jugando con apuestas malas.,Estás jugando con apuestas malas.
+natural_subject,nat_null_2sg,28,opensubtitles,estar,estás,null,5,Tú estás mas duro que Chandler.,Estás mas duro que Chandler.
+natural_subject,nat_null_2sg,29,opensubtitles,estar,estás,null,6,"Tú estás matando a tu papá, Larry.","Estás matando a tu papá, Larry."
+natural_subject,nat_null_2sg,30,opensubtitles,estar,estás,null,7,Tú estás obligado a rodar de cierta manera.,Estás obligado a rodar de cierta manera.
+natural_subject,nat_null_2sg,31,opensubtitles,estar,estás,null,7,Tú no estás autorizado para otorgar favores especiales.,No estás autorizado para otorgar favores especiales.
+natural_subject,nat_null_2sg,32,opensubtitles,estar,estás,null,7,Tú no estás con Tom por el dinero.,No estás con Tom por el dinero.
+natural_subject,nat_null_2sg,33,qed,estar,estás,null,6,"Tú no estás solo, no lo estás","No estás solo, no lo estás"
+natural_subject,nat_null_2sg,34,opensubtitles,estarar,estarás,null,8,Tú estarás muerto antes de que lleguemos al pueblo.,Estarás muerto antes de que lleguemos al pueblo.
+natural_subject,nat_null_2sg,35,qed,estarar,estarás,null,15,"Tú no estarás constantemente demandando que las cosas sean de esta manera o de aquella y,","No estarás constantemente demandando que las cosas sean de esta manera o de aquella y,"
+natural_subject,nat_null_2sg,36,opensubtitles,haber,has,null,9,Tú has cambiado bastante desde que tratas con esos idiotas.,Has cambiado bastante desde que tratas con esos idiotas.
+natural_subject,nat_null_2sg,37,opensubtitles,haber,has,null,6,Tú has ganado tu íltimo dólar conmigo.,Has ganado tu íltimo dólar conmigo.
+natural_subject,nat_null_2sg,38,opensubtitles,haber,has,null,6,Tú has golpeado alguna vez una bola...,Has golpeado alguna vez una bola...
+natural_subject,nat_null_2sg,39,opensubtitles,haber,has,null,11,Tú has pasado por este lugar con un peine de dientes finos.,Has pasado por este lugar con un peine de dientes finos.
+natural_subject,nat_null_2sg,40,opensubtitles,haber,has,null,7,Tú has pasado por una temporada muy dura.,Has pasado por una temporada muy dura.
+natural_subject,nat_null_2sg,41,opensubtitles,haber,has,null,7,Tú les has jodido la vida a todos.,Les has jodido la vida a todos.
+natural_subject,nat_null_2sg,42,opensubtitles,haber,has,null,10,Tú no has entendido nada sobre el Mar de la Descomposición.,No has entendido nada sobre el Mar de la Descomposición.
+natural_subject,nat_null_2sg,43,opensubtitles,haber,has,null,5,Tú no te has podido olvidar.,No te has podido olvidar.
+natural_subject,nat_null_2sg,44,opensubtitles,haber,has,null,6,Tú te has divertido y yo también...,Te has divertido y yo también...
+natural_subject,nat_null_2sg,45,opensubtitles,haber,has,null,5,"Tú te lo has ganado, Teena.","Te lo has ganado, Teena."
+natural_subject,nat_null_2sg,46,childes,haber,has,null,7,tú has cogido uno y te quedan dos,has cogido uno y te quedan dos
+natural_subject,nat_null_2sg,47,childes,haber,has,null,5,tú no me has dado nada,no me has dado nada
+natural_subject,nat_null_2sg,48,opensubtitles,habriar,habrías,null,12,"Tú no habrías creído la verdad, obviamente ...y necesitaba con desesperación tu ayuda.","No habrías creído la verdad, obviamente ...y necesitaba con desesperación tu ayuda."
+natural_subject,nat_null_2sg,49,opensubtitles,hacer,haces,null,5,"Tú haces bien tu trabajo, guardiana.","Haces bien tu trabajo, guardiana."
+natural_subject,nat_null_2sg,50,opensubtitles,hacer,haces,null,5,Tú haces el amor muy bien.,Haces el amor muy bien.
+natural_subject,nat_null_2sg,51,opensubtitles,ir,fuiste,null,7,Tú fuiste a buscar y viniste a mí.,Fuiste a buscar y viniste a mí.
+natural_subject,nat_null_2sg,52,opensubtitles,ir,fuiste,null,10,Tú fuiste el peor de los vagos para en el departamento.,Fuiste el peor de los vagos para en el departamento.
+natural_subject,nat_null_2sg,53,qed,ir,vas,null,14,"Tú no te vas a ningún sitio 815 01:21:35,280 --&gt; 01:21:36,800 No me quiero quedar.","No te vas a ningún sitio 815 01:21:35,280 --&gt; 01:21:36,800 No me quiero quedar."
+natural_subject,nat_null_2sg,54,opensubtitles,ir,vas,null,8,Tú no te vas a reír por mucho tiempo.,No te vas a reír por mucho tiempo.
+natural_subject,nat_null_2sg,55,opensubtitles,ir,vas,null,11,Tú no vas a ir a ningún lado hasta que no cenes.,No vas a ir a ningún lado hasta que no cenes.
+natural_subject,nat_null_2sg,56,opensubtitles,ir,vas,null,7,"Tú no vas a querer saberlo, pero creeme.","No vas a querer saberlo, pero creeme."
+natural_subject,nat_null_2sg,57,childes,ir,vas,null,6,tú lo vas a cerrar ahí también,lo vas a cerrar ahí también
+natural_subject,nat_null_2sg,58,childes,ir,vas,null,5,tú me lo vas a regalar,me lo vas a regalar
+natural_subject,nat_null_2sg,59,childes,ir,vas,null,15,tú vas a abrocharme la cremallera de la falda para que no se me vea descocada,vas a abrocharme la cremallera de la falda para que no se me vea descocada
+natural_subject,nat_null_2sg,60,childes,ir,vas,null,5,tú vas a chupar el pañal,vas a chupar el pañal
+natural_subject,nat_null_2sg,61,childes,ir,vas,null,10,tú vas a ir a la piscina sí o no María,vas a ir a la piscina sí o no María
+natural_subject,nat_null_2sg,62,childes,ir,vas,null,6,tú vas atropellando todas las cosas eh,vas atropellando todas las cosas eh
+natural_subject,nat_null_2sg,63,opensubtitles,irar,irás,null,8,Tú te irás a casa sin nada de aquí.,Te irás a casa sin nada de aquí.
+natural_subject,nat_null_2sg,64,opensubtitles,merecer,mereces,null,10,Tú te mereces trabajar en una de las empresas mas prestigiosas.,Te mereces trabajar en una de las empresas mas prestigiosas.
+natural_subject,nat_null_2sg,65,opensubtitles,necesitar,necesitas,null,5,Tú no necesitas cambiar el look,No necesitas cambiar el look
+natural_subject,nat_null_2sg,66,qed,obtener,obtienes,null,8,Tú obtienes la pistola y la rematas con balas.,Obtienes la pistola y la rematas con balas.
+natural_subject,nat_null_2sg,67,opensubtitles,poder,puedes,null,8,Tú puedes comer tus zanahorias cuando regreses a casa.,Puedes comer tus zanahorias cuando regreses a casa.
+natural_subject,nat_null_2sg,68,qed,poder,puedes,null,9,Tú puedes describurlo en las licencias de derechos de autor.,Puedes describurlo en las licencias de derechos de autor.
+natural_subject,nat_null_2sg,69,qed,poder,puedes,null,21,"Tú puedes pedir prestado mi ídolo desde que soy un niño pero, Milton (Berle), digo esto desde lo profundo de mi corazón:","Puedes pedir prestado mi ídolo desde que soy un niño pero, Milton (Berle), digo esto desde lo profundo de mi corazón:"
+natural_subject,nat_null_2sg,70,opensubtitles,poder,puedes,null,5,Tú puedes tener lo que quieras.,Puedes tener lo que quieras.
+natural_subject,nat_null_2sg,71,leipzig_web,poder,puedes,null,13,"Tú puedes tener momentos mejores o peores, pero es mantenido en el tiempo», añadió.","Puedes tener momentos mejores o peores, pero es mantenido en el tiempo», añadió."
+natural_subject,nat_null_2sg,72,childes,poder,puedes,null,5,tú no puedes salir de ahí,no puedes salir de ahí
+natural_subject,nat_null_2sg,73,opensubtitles,podriar,podrías,null,7,"Tú podrías haberlo llamado, decirle que te ibas.","Podrías haberlo llamado, decirle que te ibas."
+natural_subject,nat_null_2sg,74,opensubtitles,podriar,podrías,null,10,Tú podrías ir más allá de tu fantasías en tu vida,Podrías ir más allá de tu fantasías en tu vida
+natural_subject,nat_null_2sg,75,childes,poner,pones,null,7,tú lo pones con un coche de verdad,lo pones con un coche de verdad
+natural_subject,nat_null_2sg,76,childes,poner,pones,null,6,tú pones a dormir a los niños,pones a dormir a los niños
+natural_subject,nat_null_2sg,77,opensubtitles,quedar,quedas,null,12,Tú te quedas con poco dinero ahora o ganas mucho a largo plazo.,Te quedas con poco dinero ahora o ganas mucho a largo plazo.
+natural_subject,nat_null_2sg,78,opensubtitles,quedar,quedas,null,5,Tú te quedas conmigo esta noche.,Te quedas conmigo esta noche.
+natural_subject,nat_null_2sg,79,opensubtitles,quedarar,quedarás,null,10,Tú te quedarás en casa mientras yo trabajo en la Iglesia.,Te quedarás en casa mientras yo trabajo en la Iglesia.
+natural_subject,nat_null_2sg,80,childes,quedarar,quedaras,null,5,tú no te quedaras ninguna vez,no te quedaras ninguna vez
+natural_subject,nat_null_2sg,81,qed,querer,quieres,null,11,Tú no quieres atrapar aire en tu muestra cuando avanzamos sin problemas.,No quieres atrapar aire en tu muestra cuando avanzamos sin problemas.
+natural_subject,nat_null_2sg,82,opensubtitles,querer,quieres,null,6,Tú no quieres ni a los niños.,No quieres ni a los niños.
+natural_subject,nat_null_2sg,83,qed,querer,quieres,null,21,"Tú quieres también saber su identidad y su número, pero acaba de una forma brutal y se te amenaza con agredirte físicamente.","Quieres también saber su identidad y su número, pero acaba de una forma brutal y se te amenaza con agredirte físicamente."
+natural_subject,nat_null_2sg,84,qed,querer,quieres,null,12,"Tú quieres ver una película. jugar, jugar un partido de baloncesto con su","Quieres ver una película. jugar, jugar un partido de baloncesto con su"
+natural_subject,nat_null_2sg,85,childes,querer,quieres,null,9,tú los quieres meter a los tres ahí o qué,los quieres meter a los tres ahí o qué
+natural_subject,nat_null_2sg,86,childes,querer,quieres,null,6,tú no quieres darme darme un poquito,no quieres darme darme un poquito
+natural_subject,nat_null_2sg,87,childes,querer,quieres,null,8,tú no quieres que come todo el durito también,no quieres que come todo el durito también
+natural_subject,nat_null_2sg,88,childes,querer,quieres,null,6,tú no quieres ya jugar con esto,no quieres ya jugar con esto
+natural_subject,nat_null_2sg,89,childes,querer,quieres,null,5,tú quieres jugar con la pelota,quieres jugar con la pelota
+natural_subject,nat_null_2sg,90,childes,querer,quieres,null,5,tú quieres mucho a tu hermanito,quieres mucho a tu hermanito
+natural_subject,nat_null_2sg,91,childes,querer,quieres,null,7,tú quieres un lápiz para leer o no,quieres un lápiz para leer o no
+natural_subject,nat_null_2sg,92,childes,querer,quieres,null,8,tú quieres un poquito de lo mío o no,quieres un poquito de lo mío o no
+natural_subject,nat_null_2sg,93,opensubtitles,saber,sabes,null,10,"Tú no lo sabes pero somos viejos amigos, en cierta forma.","No lo sabes pero somos viejos amigos, en cierta forma."
+natural_subject,nat_null_2sg,94,qed,saber,sabes,null,6,Tú no sabes como es mi padre.,No sabes como es mi padre.
+natural_subject,nat_null_2sg,95,opensubtitles,saber,sabes,null,9,Tú no sabes lo mucho que Phoebe se ha volcado.,No sabes lo mucho que Phoebe se ha volcado.
+natural_subject,nat_null_2sg,96,opensubtitles,saber,sabes,null,5,Tú no sabes nada del asunto.,No sabes nada del asunto.
+natural_subject,nat_null_2sg,97,opensubtitles,saber,sabes,null,10,Tú no sabes que todo tiene que ser como él diga.,No sabes que todo tiene que ser como él diga.
+natural_subject,nat_null_2sg,98,opensubtitles,saber,sabes,null,11,Tú sabes exactamente lo que soy porque también está dentro de ti.,Sabes exactamente lo que soy porque también está dentro de ti.
+natural_subject,nat_null_2sg,99,opensubtitles,saber,sabes,null,12,"Tú sabes que la revolución ha crecido, pero no eres quién para culparme.","Sabes que la revolución ha crecido, pero no eres quién para culparme."
+natural_subject,nat_null_2sg,100,childes,saber,sabes,null,7,tú no lo sabes cuando es tu santo,no lo sabes cuando es tu santo
+natural_subject,nat_null_2sg,101,childes,saber,sabes,null,6,tú no sabes cómo termina la película,no sabes cómo termina la película
+natural_subject,nat_null_2sg,102,childes,saber,sabes,null,7,tú sabes lo que es el aro sí,sabes lo que es el aro sí
+natural_subject,nat_null_2sg,103,childes,saber,sabes,null,5,tú sabes lo que es eso,sabes lo que es eso
+natural_subject,nat_null_2sg,104,opensubtitles,saber,sabes,null,6,tú sabes que puedes recurrir a mí.,sabes que puedes recurrir a mí.
+natural_subject,nat_null_2sg,105,opensubtitles,seguir,sigues,null,7,Tú les sigues haciendo favores a los hacendados.,Les sigues haciendo favores a los hacendados.
+natural_subject,nat_null_2sg,106,opensubtitles,seguir,sigues,null,7,Tú sigues escondiendo esa parte de tu memoria...,Sigues escondiendo esa parte de tu memoria...
+natural_subject,nat_null_2sg,107,opensubtitles,ser,eres,null,8,Tú eres como un niño perdido en una película...,Eres como un niño perdido en una película...
+natural_subject,nat_null_2sg,108,opensubtitles,ser,eres,null,5,Tú eres del gusto de público.,Eres del gusto de público.
+natural_subject,nat_null_2sg,109,leipzig_web,ser,eres,null,20,"Tú eres el amor de mi vida en el cielo y tu hija, el amor de mi vida en la tierra”.","Eres el amor de mi vida en el cielo y tu hija, el amor de mi vida en la tierra”."
+natural_subject,nat_null_2sg,110,opensubtitles,ser,eres,null,14,"Tú eres igual a tu abuelo, tenía una gran pila de basura en el ático.","Eres igual a tu abuelo, tenía una gran pila de basura en el ático."
+natural_subject,nat_null_2sg,111,qed,ser,eres,null,11,"Tú eres increíble, la sabiduría, el dulce, eres hermosa entonces le dirá:","Eres increíble, la sabiduría, el dulce, eres hermosa entonces le dirá:"
+natural_subject,nat_null_2sg,112,opensubtitles,ser,eres,null,6,"Tú eres muy generosa, pero no acepto.","Eres muy generosa, pero no acepto."
+natural_subject,nat_null_2sg,113,opensubtitles,ser,eres,null,6,"Tú eres solo una gran loca, Chica!","Eres solo una gran loca, Chica!"
+natural_subject,nat_null_2sg,114,opensubtitles,ser,eres,null,9,Tú eres un peligro para ti mismo y para mí.,Eres un peligro para ti mismo y para mí.
+natural_subject,nat_null_2sg,115,opensubtitles,ser,eres,null,6,"Tú eres un rompecabezas para mí, Jarod.","Eres un rompecabezas para mí, Jarod."
+natural_subject,nat_null_2sg,116,opensubtitles,ser,eres,null,5,"Tú eres una buena actriz, muchacha.","Eres una buena actriz, muchacha."
+natural_subject,nat_null_2sg,117,opensubtitles,ser,eres,null,6,Tú no eres de este planeta atrasado.,No eres de este planeta atrasado.
+natural_subject,nat_null_2sg,118,opensubtitles,ser,eres,null,5,Tú no eres más que mierda.,No eres más que mierda.
+natural_subject,nat_null_2sg,119,opensubtitles,tener,tienes,null,11,Tú no tienes más que ir a hacer calceta a tu rincón.,No tienes más que ir a hacer calceta a tu rincón.
+natural_subject,nat_null_2sg,120,opensubtitles,tener,tienes,null,5,Tú no tienes por qué verlo.,No tienes por qué verlo.
+natural_subject,nat_null_2sg,121,opensubtitles,tener,tienes,null,6,Tú tienes 5 minutos para el cambio.,Tienes 5 minutos para el cambio.
+natural_subject,nat_null_2sg,122,opensubtitles,tener,tienes,null,5,Tú tienes la mas tierna narizita,Tienes la mas tierna narizita
+natural_subject,nat_null_2sg,123,opensubtitles,tener,tienes,null,5,Tú tienes muy bien tu casa.,Tienes muy bien tu casa.
+natural_subject,nat_null_2sg,124,opensubtitles,tener,tienes,null,9,Tú tienes que irte antes de que sea demasiado tarde.,Tienes que irte antes de que sea demasiado tarde.
+natural_subject,nat_null_2sg,125,opensubtitles,tener,tienes,null,13,Tú tienes que poner al menos una bala en la cabeza para estar seguro.,Tienes que poner al menos una bala en la cabeza para estar seguro.
+natural_subject,nat_null_2sg,126,opensubtitles,tener,tienes,null,5,Tú tienes que tirarme Ia llave.,Tienes que tirarme Ia llave.
+natural_subject,nat_null_2sg,127,opensubtitles,tener,tienes,null,5,"Tú tienes razón, lo siento, cariño.","Tienes razón, lo siento, cariño."
+natural_subject,nat_null_2sg,128,leipzig_web,tener,tienes,null,16,"Tú tienes toda la vitalidad y fuerza interior, por eso es muy difícil que te puedan vencer.","Tienes toda la vitalidad y fuerza interior, por eso es muy difícil que te puedan vencer."
+natural_subject,nat_null_2sg,129,childes,tener,tienes,null,6,tú tienes que decir las palabras mágicas,tienes que decir las palabras mágicas
+natural_subject,nat_null_2sg,130,child_narratives,tener,tienes,null,8,tú tienes que terminar de contar la historia bien,tienes que terminar de contar la historia bien
+natural_subject,nat_null_2sg,131,opensubtitles,teniar,tenías,null,6,Tú tenías que haber usado sus servicios,Tenías que haber usado sus servicios
+natural_subject,nat_null_2sg,132,opensubtitles,tomar,tomas,null,5,Tú me tomas por una puta.,Me tomas por una puta.
+natural_subject,nat_null_2sg,133,opensubtitles,trabajar,trabajas,null,5,tú trabajas para mí se equivoca.,trabajas para mí se equivoca.
+natural_subject,nat_null_2sg,134,leipzig_web,utilizar,utilizarás,null,8,Tú utilizarás ahora esta última pierna para bajar primero.,Utilizarás ahora esta última pierna para bajar primero.
+natural_subject,nat_null_2sg,135,qed,venir,vienes,null,7,Tú te vienes a vivir conmigo a España.,Te vienes a vivir conmigo a España.
+natural_subject,nat_null_2sg,136,childes,ver,ves,null,5,tú no ves que lo tengo,no ves que lo tengo
+natural_subject,nat_overt_1pl,1,europarl,aceptar,aceptamos,overt,10,"Nosotros la aceptamos gustosos; de hecho, ya mantenemos buenos contactos.","La aceptamos gustosos; de hecho, ya mantenemos buenos contactos."
+natural_subject,nat_overt_1pl,2,europarl,afirmar,afirmamos,overt,22,Nosotros afirmamos abiertamente que la situación actual de los tipos reducidos del IVA en el seno de la Unión no es satisfactoria.,Afirmamos abiertamente que la situación actual de los tipos reducidos del IVA en el seno de la Unión no es satisfactoria.
+natural_subject,nat_overt_1pl,3,europarl,apoyar,apoyamos,overt,7,Nosotros apoyamos la aprobación de su informe.,Apoyamos la aprobación de su informe.
+natural_subject,nat_overt_1pl,4,europarl,apoyar,apoyamos,overt,19,"Nosotros apoyamos tanto el fomento de la cooperación regional como los programas de intercambio de científicos, investigadores e ingenieros.","Apoyamos tanto el fomento de la cooperación regional como los programas de intercambio de científicos, investigadores e ingenieros."
+natural_subject,nat_overt_1pl,5,europarl,apoyar,apoyamos,overt,13,Nosotros la apoyamos y esperamos que obtenga una amplia mayoría en el Parlamento.,La apoyamos y esperamos que obtenga una amplia mayoría en el Parlamento.
+natural_subject,nat_overt_1pl,6,europarl,apoyar,apoyaremos,overt,19,"Nosotros la apoyaremos en esta acción, sin la que quizás tengamos la moneda única, pero ya no tendremos Europa.","La apoyaremos en esta acción, sin la que quizás tengamos la moneda única, pero ya no tendremos Europa."
+natural_subject,nat_overt_1pl,7,europarl,apoyar,apoyamos,overt,23,"Nosotros no apoyamos la enmienda 8 porque debemos sopesar todas las opciones en vez de comprometernos expresamente con un impuesto ""de tipo Tobin"".","No apoyamos la enmienda 8 porque debemos sopesar todas las opciones en vez de comprometernos expresamente con un impuesto ""de tipo Tobin""."
+natural_subject,nat_overt_1pl,8,europarl,apoyar,apoyaremos,overt,9,Nosotros no apoyaremos esto y seguiremos denunciando verdades incómodas.,No apoyaremos esto y seguiremos denunciando verdades incómodas.
+natural_subject,nat_overt_1pl,9,leipzig_web,buscar,buscamos,overt,12,Nosotros buscamos que todo lo que vendamos en Argentina se fabrique localmente.,Buscamos que todo lo que vendamos en Argentina se fabrique localmente.
+natural_subject,nat_overt_1pl,10,opensubtitles,caminar,caminamos,overt,6,Nosotros no caminamos aquí a ciegas.,No caminamos aquí a ciegas.
+natural_subject,nat_overt_1pl,11,leipzig_web,comenzar,comenzamos,overt,19,Nosotros comenzamos en Archipiélago de Chiloé porque es un sector que está priorizado por la Coordinadora de Seguridad Pública”,Comenzamos en Archipiélago de Chiloé porque es un sector que está priorizado por la Coordinadora de Seguridad Pública”
+natural_subject,nat_overt_1pl,12,europarl,compartir,compartimos,overt,19,"Nosotros compartimos todo lo que acaban de manifestar los oradores anteriores, cualquiera sean los grupos a los que pertenezcan.","Compartimos todo lo que acaban de manifestar los oradores anteriores, cualquiera sean los grupos a los que pertenezcan."
+natural_subject,nat_overt_1pl,13,europarl,confiar,confiamos,overt,24,"Nosotros confiamos la garantía de la paz en ese país a aquellos que, con la descolonización, provocaron inmundas masacres, peores que con el colonialismo.","Confiamos la garantía de la paz en ese país a aquellos que, con la descolonización, provocaron inmundas masacres, peores que con el colonialismo."
+natural_subject,nat_overt_1pl,14,europarl,congratular,congratulamos,overt,22,Nosotros nos congratulamos sinceramente de los progresos conseguidos en relación con el tema del mercado de valores y de los servicios financieros.,Nos congratulamos sinceramente de los progresos conseguidos en relación con el tema del mercado de valores y de los servicios financieros.
+natural_subject,nat_overt_1pl,15,europarl,considerar,consideramos,overt,10,Nosotros consideramos importante que haya partidos políticos de ámbito europeo.,Consideramos importante que haya partidos políticos de ámbito europeo.
+natural_subject,nat_overt_1pl,16,europarl,considerar,consideramos,overt,18,Nosotros consideramos que el tratamiento policial y las disposiciones jurídicas aplicables a los inmigrantes ilegales no son suficientes.,Consideramos que el tratamiento policial y las disposiciones jurídicas aplicables a los inmigrantes ilegales no son suficientes.
+natural_subject,nat_overt_1pl,17,europarl,contar,contamos,overt,7,Nosotros contamos con un amplio margen discrecional.,Contamos con un amplio margen discrecional.
+natural_subject,nat_overt_1pl,18,europarl,creer,creemos,overt,19,"Nosotros creemos que la gobernanza económica, que el gobierno económico de la Unión tiene que tener tres sólidas bases.","Creemos que la gobernanza económica, que el gobierno económico de la Unión tiene que tener tres sólidas bases."
+natural_subject,nat_overt_1pl,19,europarl,creer,creemos,overt,15,Nosotros no creemos que la incorporación de Turquía sea realista ni oportuna por muchas razones.,No creemos que la incorporación de Turquía sea realista ni oportuna por muchas razones.
+natural_subject,nat_overt_1pl,20,qed,cubrir,cubriremos,overt,7,Nosotros cubriremos un poco de la probabilidad.,Cubriremos un poco de la probabilidad.
+natural_subject,nat_overt_1pl,21,europarl,dar,damos,overt,14,Nosotros damos nuestra respuesta afirmativa a las regulaciones de Niza relativas a la cogestión.,Damos nuestra respuesta afirmativa a las regulaciones de Niza relativas a la cogestión.
+natural_subject,nat_overt_1pl,22,leipzig_web,dar,dimos,overt,9,"Nosotros les dimos la información con apertura”, declaró Villegas.","Les dimos la información con apertura”, declaró Villegas."
+natural_subject,nat_overt_1pl,23,europarl,deber,debemos,overt,7,Nosotros debemos asumir nuestras responsabilidades como políticos.,Debemos asumir nuestras responsabilidades como políticos.
+natural_subject,nat_overt_1pl,24,opensubtitles,deber,debemos,overt,6,Nosotros debemos conseguir sacar el agua.,Debemos conseguir sacar el agua.
+natural_subject,nat_overt_1pl,25,opensubtitles,deber,debemos,overt,6,"Nosotros debemos mantener viva esa esperanza.""","Debemos mantener viva esa esperanza."""
+natural_subject,nat_overt_1pl,26,europarl,deber,debemos,overt,11,Nosotros debemos mantenernos alertas y la Comisión debe mostrarse muy activa.,Debemos mantenernos alertas y la Comisión debe mostrarse muy activa.
+natural_subject,nat_overt_1pl,27,europarl,deber,debemos,overt,19,Nosotros debemos saber por separado qué incidencia tienen la pensión del trabajador y los impuestos en el coste laboral.,Debemos saber por separado qué incidencia tienen la pensión del trabajador y los impuestos en el coste laboral.
+natural_subject,nat_overt_1pl,28,europarl,deber,debemos,overt,12,Nosotros debemos simplemente «bendecir» -aunque sea una palabra muy clásica- sus actuaciones.,Debemos simplemente «bendecir» -aunque sea una palabra muy clásica- sus actuaciones.
+natural_subject,nat_overt_1pl,29,opensubtitles,decidir,decidimos,overt,5,Nosotros decidimos sobre la ecología.,Decidimos sobre la ecología.
+natural_subject,nat_overt_1pl,30,leipzig_web,decir,decimos,overt,13,"Nosotros decimos lo que nosotros sentimos, que cada uno lo interprete como quiere.","Decimos lo que nosotros sentimos, que cada uno lo interprete como quiere."
+natural_subject,nat_overt_1pl,31,qed,decir,decimos,overt,21,"Nosotros decimos que esto es igual a ""e"" elevado a ""r"", así que ""p"" multiplicado por esto es igual a ""p"".","Decimos que esto es igual a ""e"" elevado a ""r"", así que ""p"" multiplicado por esto es igual a ""p""."
+natural_subject,nat_overt_1pl,32,opensubtitles,decir,decimos,overt,9,Nosotros decimos que la sonda buscar a este isótopo.,Decimos que la sonda buscar a este isótopo.
+natural_subject,nat_overt_1pl,33,leipzig_web,defender,defendemos,overt,16,"Nosotros defendemos una Comunidad Valenciana con una identidad propia, que tenemos lazos comunes con Cataluña, sí.","Defendemos una Comunidad Valenciana con una identidad propia, que tenemos lazos comunes con Cataluña, sí."
+natural_subject,nat_overt_1pl,34,qed,defender,defendemos,overt,9,Nosotros te defendemos dotti si te cagan a palo,Te defendemos dotti si te cagan a palo
+natural_subject,nat_overt_1pl,35,opensubtitles,dejar,dejamos,overt,16,"Nosotros lo dejamos manejar una de las compañías brevemente, pero no anduvo muy bien en eso.","Lo dejamos manejar una de las compañías brevemente, pero no anduvo muy bien en eso."
+natural_subject,nat_overt_1pl,36,europarl,desear,deseamos,overt,14,"Nosotros deseamos que Europa funcione mejor, pero creemos que no es este el camino.","Deseamos que Europa funcione mejor, pero creemos que no es este el camino."
+natural_subject,nat_overt_1pl,37,europarl,desear,deseamos,overt,9,Nosotros no deseamos tan solo construir una Europa segura.,No deseamos tan solo construir una Europa segura.
+natural_subject,nat_overt_1pl,38,qed,empezar,empezamos,overt,14,"Nosotros empezamos a estudiar los fenómenos eléctricos en estas células, en las menos vistosas.","Empezamos a estudiar los fenómenos eléctricos en estas células, en las menos vistosas."
+natural_subject,nat_overt_1pl,39,leipzig_web,entender,entendemos,overt,14,"Nosotros entendemos que cuando tú estás viviendo un evento, no quieres consumir un contenido.","Entendemos que cuando tú estás viviendo un evento, no quieres consumir un contenido."
+natural_subject,nat_overt_1pl,40,europarl,entender,entendemos,overt,17,Nosotros entendemos que el Consejo y la Comisión han de supervisar cuidadosamente el desarrollo de la privatización.,Entendemos que el Consejo y la Comisión han de supervisar cuidadosamente el desarrollo de la privatización.
+natural_subject,nat_overt_1pl,41,opensubtitles,entender,entendíamos,overt,10,Nosotros no entendíamos de política pero estábamos contra el nazismo.,No entendíamos de política pero estábamos contra el nazismo.
+natural_subject,nat_overt_1pl,42,opensubtitles,erar,eramos,overt,8,Nosotros eramos los que íbamos con la corriente,Eramos los que íbamos con la corriente
+natural_subject,nat_overt_1pl,43,europarl,esperar,esperamos,overt,19,Nosotros esperamos de entrada que los implicados todavía consigan ponerse de acuerdo a lo largo del día de mañana.,Esperamos de entrada que los implicados todavía consigan ponerse de acuerdo a lo largo del día de mañana.
+natural_subject,nat_overt_1pl,44,europarl,esperar,esperamos,overt,24,Nosotros esperamos que en los acuerdos de nueva generación se refuerce todavía más el elemento de la cooperación con los países que lo deseen.,Esperamos que en los acuerdos de nueva generación se refuerce todavía más el elemento de la cooperación con los países que lo deseen.
+natural_subject,nat_overt_1pl,45,europarl,esperar,esperamos,overt,23,"Nosotros esperamos un Libro Blanco sobre la cooperación, al objeto de evidenciar los cambios y permitir una comparación entre las experiencias más peculiares.","Esperamos un Libro Blanco sobre la cooperación, al objeto de evidenciar los cambios y permitir una comparación entre las experiencias más peculiares."
+natural_subject,nat_overt_1pl,46,europarl,estar,estamos,overt,11,Nosotros estamos analizando cómo los terceros países podrían acoger antiguos detenidos.,Estamos analizando cómo los terceros países podrían acoger antiguos detenidos.
+natural_subject,nat_overt_1pl,47,leipzig_web,estar,estamos,overt,19,"Nosotros estamos contentos de poder hacerlo, de poder llevarlo a cabo porque es un evento importante para el municipio”.","Estamos contentos de poder hacerlo, de poder llevarlo a cabo porque es un evento importante para el municipio”."
+natural_subject,nat_overt_1pl,48,europarl,estar,estamos,overt,11,Nosotros estamos de acuerdo con algunos aspectos importantes de su informe.,Estamos de acuerdo con algunos aspectos importantes de su informe.
+natural_subject,nat_overt_1pl,49,leipzig_web,estar,estamos,overt,15,"Nosotros estamos haciendo investigación, pero son las administraciones las que tienen que dar el paso».","Estamos haciendo investigación, pero son las administraciones las que tienen que dar el paso»."
+natural_subject,nat_overt_1pl,50,opensubtitles,estar,estamos,overt,10,"Nosotros estamos por una propiedad mejor repartida, o equitativamente repartida.","Estamos por una propiedad mejor repartida, o equitativamente repartida."
+natural_subject,nat_overt_1pl,51,europarl,estar,estamos,overt,23,"Nosotros estamos proponiendo, entre otras cosas, que los consumidores tengan derecho a indemnización si no se presta un servicio con la calidad acordada.","Estamos proponiendo, entre otras cosas, que los consumidores tengan derecho a indemnización si no se presta un servicio con la calidad acordada."
+natural_subject,nat_overt_1pl,52,opensubtitles,estar,estamos,overt,11,Nosotros estamos queriendo sustentabilidad... pero practicando insustentabilidad para las próximas generaciones.,Estamos queriendo sustentabilidad... pero practicando insustentabilidad para las próximas generaciones.
+natural_subject,nat_overt_1pl,53,qed,estar,estamos,overt,6,Nosotros estamos sentados en un armario.,Estamos sentados en un armario.
+natural_subject,nat_overt_1pl,54,leipzig_web,estar,estamos,overt,18,Nosotros estamos trabajando para el semáforo en verde y ya tenemos 171 más el previsible de Coalición Canaria.,Estamos trabajando para el semáforo en verde y ya tenemos 171 más el previsible de Coalición Canaria.
+natural_subject,nat_overt_1pl,55,qed,estar,estamos,overt,9,Nosotros estamos va a crear un 1000 hipotético muestras.,Estamos va a crear un 1000 hipotético muestras.
+natural_subject,nat_overt_1pl,56,qed,estar,estamos,overt,12,Nosotros estamos va a examinar estas cuestiones en el siguientes algunas conferencias.,Estamos va a examinar estas cuestiones en el siguientes algunas conferencias.
+natural_subject,nat_overt_1pl,57,europarl,estar,estamos,overt,6,Nosotros le estamos prestando nuestro apoyo.,Le estamos prestando nuestro apoyo.
+natural_subject,nat_overt_1pl,58,qed,estaríar,estaríamos,overt,12,Nosotros no estaríamos hablando si no fuera por los grupos de mastermind.,No estaríamos hablando si no fuera por los grupos de mastermind.
+natural_subject,nat_overt_1pl,59,europarl,haber,hemos,overt,15,Nosotros hemos establecido la misma referencia en el ámbito del material multiplicador forestal y vegetal.,Hemos establecido la misma referencia en el ámbito del material multiplicador forestal y vegetal.
+natural_subject,nat_overt_1pl,60,leipzig_web,haber,hemos,overt,18,Nosotros hemos seleccionado los cinco mejores coches de segunda mano que puedes encontrar para circular por la ciudad.,Hemos seleccionado los cinco mejores coches de segunda mano que puedes encontrar para circular por la ciudad.
+natural_subject,nat_overt_1pl,61,europarl,haber,hemos,overt,13,Nosotros hemos tomado ahora la decisión de declarar la Paz con la Naturaleza.,Hemos tomado ahora la decisión de declarar la Paz con la Naturaleza.
+natural_subject,nat_overt_1pl,62,opensubtitles,haber,hemos,overt,5,Nosotros hemos trabajado en ello.,Hemos trabajado en ello.
+natural_subject,nat_overt_1pl,63,europarl,haber,hemos,overt,10,Nosotros hemos tratado este asunto muy mal en el Parlamento.,Hemos tratado este asunto muy mal en el Parlamento.
+natural_subject,nat_overt_1pl,64,europarl,haber,hemos,overt,23,Nosotros hemos votado a favor del informe sobre el estado de previsiones de ingresos y gastos del Parlamento Europeo para el ejercicio 2007.,Hemos votado a favor del informe sobre el estado de previsiones de ingresos y gastos del Parlamento Europeo para el ejercicio 2007.
+natural_subject,nat_overt_1pl,65,qed,haber,hemos,overt,8,Nosotros los hemos afrontado en clave de desafíos.,Los hemos afrontado en clave de desafíos.
+natural_subject,nat_overt_1pl,66,europarl,haber,hemos,overt,5,Nosotros no hemos conseguido nada.,No hemos conseguido nada.
+natural_subject,nat_overt_1pl,67,europarl,haber,hemos,overt,5,Nosotros no hemos hecho eso.,No hemos hecho eso.
+natural_subject,nat_overt_1pl,68,europarl,haber,hemos,overt,22,Nosotros no la hemos vuelto a presentar pero el Grupo de los Verdes/Alianza Libre Europea sí lo ha hecho con cuarenta firmas.,No la hemos vuelto a presentar pero el Grupo de los Verdes/Alianza Libre Europea sí lo ha hecho con cuarenta firmas.
+natural_subject,nat_overt_1pl,69,leipzig_web,haber,hemos,overt,21,"Nosotros nos hemos adaptado a la situación, estocando máquinas y periféricos para poder dar servicio y cubrir necesidades de nuestros clientes.","Nos hemos adaptado a la situación, estocando máquinas y periféricos para poder dar servicio y cubrir necesidades de nuestros clientes."
+natural_subject,nat_overt_1pl,70,leipzig_web,hacer,hacíamos,overt,18,"Nosotros hacíamos solo casillas y este es el paso que sentimos que debíamos dar para seguir creciendo”, dijo.","Hacíamos solo casillas y este es el paso que sentimos que debíamos dar para seguir creciendo”, dijo."
+natural_subject,nat_overt_1pl,71,europarl,hacer,hacemos,overt,10,"Nosotros lo hacemos en varios ámbitos y, repito, el Sr.","Lo hacemos en varios ámbitos y, repito, el Sr."
+natural_subject,nat_overt_1pl,72,opensubtitles,hacer,hacíamos,overt,6,Nosotros lo hacíamos todos los días.,Lo hacíamos todos los días.
+natural_subject,nat_overt_1pl,73,opensubtitles,hacer,hacíamos,overt,7,Nosotros no hacíamos prisioneros y ellos tampoco.,No hacíamos prisioneros y ellos tampoco.
+natural_subject,nat_overt_1pl,74,opensubtitles,hacer,haremos,overt,5,Nosotros no lo haremos nunca.,No lo haremos nunca.
+natural_subject,nat_overt_1pl,75,europarl,insistir,insistimos,overt,20,Nosotros insistimos en que la Unión requiere una reforma de fondo antes de la adhesión del primer nuevo Estado miembro.,Insistimos en que la Unión requiere una reforma de fondo antes de la adhesión del primer nuevo Estado miembro.
+natural_subject,nat_overt_1pl,76,europarl,instar,instamos,overt,15,Nosotros instamos a todas las partes implicadas a que regresen a la mesa de negociaciones.,Instamos a todas las partes implicadas a que regresen a la mesa de negociaciones.
+natural_subject,nat_overt_1pl,77,europarl,introducir,introducimos,overt,11,Nosotros introducimos esta modificación como un simple considerando - enmienda 2-.,Introducimos esta modificación como un simple considerando - enmienda 2-.
+natural_subject,nat_overt_1pl,78,leipzig_web,ir,fuimos,overt,11,"Nosotros nos fuimos por la orilla para llegar a Tamaulipas», explicó.","Nos fuimos por la orilla para llegar a Tamaulipas», explicó."
+natural_subject,nat_overt_1pl,79,opensubtitles,llamar,llamaremos,overt,6,Nosotros llamaremos el próximo uno Ella.,Llamaremos el próximo uno Ella.
+natural_subject,nat_overt_1pl,80,opensubtitles,llamar,llamamos,overt,7,"Nosotros lo Llamamos ""Dragón eléctrico de Venus"".","Lo Llamamos ""Dragón eléctrico de Venus""."
+natural_subject,nat_overt_1pl,81,qed,llegar,llegamos,overt,10,Nosotros llegamos a Krochmalna 92 y nos recibió Janusz Korczak.,Llegamos a Krochmalna 92 y nos recibió Janusz Korczak.
+natural_subject,nat_overt_1pl,82,leipzig_web,lograr,logramos,overt,23,"Nosotros logramos gestionarlo, recuperarlo y hoy tenemos la puesta en marcha de los 200 lotes con servicio, algo que ya se está haciendo”.","Logramos gestionarlo, recuperarlo y hoy tenemos la puesta en marcha de los 200 lotes con servicio, algo que ya se está haciendo”."
+natural_subject,nat_overt_1pl,83,europarl,luchar,luchamos,overt,15,Nosotros luchamos junto con los trabajadores a nivel nacional y europeo por una política semejante.,Luchamos junto con los trabajadores a nivel nacional y europeo por una política semejante.
+natural_subject,nat_overt_1pl,84,europarl,manifestar,manifestamos,overt,22,"Nosotros manifestamos nuestra condena, y es preciso revisar de arriba abajo el planteamiento de la Unión Europea respecto de la crisis energética.","Manifestamos nuestra condena, y es preciso revisar de arriba abajo el planteamiento de la Unión Europea respecto de la crisis energética."
+natural_subject,nat_overt_1pl,85,qed,necesitar,necesitamos,overt,6,"Nosotros necesitamos hablar con usted, dr.","Necesitamos hablar con usted, dr."
+natural_subject,nat_overt_1pl,86,qed,necesitar,necesitamos,overt,9,Nosotros necesitamos la primera declaración para que podamos compararlas.,Necesitamos la primera declaración para que podamos compararlas.
+natural_subject,nat_overt_1pl,87,opensubtitles,necesitar,necesitamos,overt,10,Nosotros necesitamos tener la mayor cantidad de agentes posible allí..,Necesitamos tener la mayor cantidad de agentes posible allí..
+natural_subject,nat_overt_1pl,88,opensubtitles,necesitar,necesitamos,overt,8,Nosotros no lo necesitamos para resolver el problema.,No lo necesitamos para resolver el problema.
+natural_subject,nat_overt_1pl,89,europarl,negar,negamos,overt,19,Nosotros negamos que así se proteja un dato personal y nos tememos que se encubre un posible intercambio turbio.,Negamos que así se proteja un dato personal y nos tememos que se encubre un posible intercambio turbio.
+natural_subject,nat_overt_1pl,90,leipzig_web,pagar,pagamos,overt,12,"Nosotros le pagamos a él, porque este es dinero de los contribuyentes.","Le pagamos a él, porque este es dinero de los contribuyentes."
+natural_subject,nat_overt_1pl,91,leipzig_web,pasar,pasamos,overt,14,"Nosotros pasamos por debajo y el agua del río estaba sucia, como una cloaca.","Pasamos por debajo y el agua del río estaba sucia, como una cloaca."
+natural_subject,nat_overt_1pl,92,europarl,pedir,pedimos,overt,21,"Nosotros pedimos que el derecho se ajuste a la situación de la gente, es decir, que los derechos fundamentales sean respetados.","Pedimos que el derecho se ajuste a la situación de la gente, es decir, que los derechos fundamentales sean respetados."
+natural_subject,nat_overt_1pl,93,europarl,pensar,pensamos,overt,20,"Nosotros pensamos que Kosovo es un problema distinto, razón por la cual ni siquiera se ha abordado en este informe.","Pensamos que Kosovo es un problema distinto, razón por la cual ni siquiera se ha abordado en este informe."
+natural_subject,nat_overt_1pl,94,europarl,pensar,pensamos,overt,9,Nosotros pensamos que están ocupados principalmente por la inmigración.,Pensamos que están ocupados principalmente por la inmigración.
+natural_subject,nat_overt_1pl,95,europarl,pensar,pensamos,overt,20,"Nosotros pensamos que tenemos que ser más realistas, y no subestimar las diferencias profundas que hay entre Turquía y Europa.","Pensamos que tenemos que ser más realistas, y no subestimar las diferencias profundas que hay entre Turquía y Europa."
+natural_subject,nat_overt_1pl,96,europarl,poder,podemos,overt,12,Nosotros le podemos dar ahora un empujón para que esto suceda realmente.,Le podemos dar ahora un empujón para que esto suceda realmente.
+natural_subject,nat_overt_1pl,97,europarl,poder,podemos,overt,20,Nosotros no podemos hacer correr el riesgo de hacer morir jóvenes de 20 años para que el comercio internacional prospere.,No podemos hacer correr el riesgo de hacer morir jóvenes de 20 años para que el comercio internacional prospere.
+natural_subject,nat_overt_1pl,98,europarl,poder,podemos,overt,21,"Nosotros no podemos rebajarnos al nivel de los criminales a los que castigamos, y menos en nuestra calidad de mandatarios públicos.","No podemos rebajarnos al nivel de los criminales a los que castigamos, y menos en nuestra calidad de mandatarios públicos."
+natural_subject,nat_overt_1pl,99,opensubtitles,poder,podemos,overt,5,Nosotros no podemos ser independientes.,No podemos ser independientes.
+natural_subject,nat_overt_1pl,100,opensubtitles,poder,podemos,overt,5,"Nosotros no podemos soportarlo, hijo.","No podemos soportarlo, hijo."
+natural_subject,nat_overt_1pl,101,opensubtitles,poder,podemos,overt,6,Nosotros podemos construir un pequeño templo,Podemos construir un pequeño templo
+natural_subject,nat_overt_1pl,102,qed,poder,podemos,overt,19,Nosotros podemos imaginar el lugar de los puntos neurales que representan a su abuela con respecto a su abuelo.,Podemos imaginar el lugar de los puntos neurales que representan a su abuela con respecto a su abuelo.
+natural_subject,nat_overt_1pl,103,opensubtitles,poder,podemos,overt,6,Nosotros podemos tener 50-50 en partes.,Podemos tener 50-50 en partes.
+natural_subject,nat_overt_1pl,104,opensubtitles,poder,podemos,overt,6,"nosotros no podemos contra el, chicos.","no podemos contra el, chicos."
+natural_subject,nat_overt_1pl,105,qed,poner,ponemos,overt,13,Nosotros no ponemos mucho incremento a los productos que ofrecemos en el local.,No ponemos mucho incremento a los productos que ofrecemos en el local.
+natural_subject,nat_overt_1pl,106,opensubtitles,poner,ponemos,overt,11,Nosotros ponemos el reloj aquí en el momento exacto de alineación.,Ponemos el reloj aquí en el momento exacto de alineación.
+natural_subject,nat_overt_1pl,107,opensubtitles,poseer,poseemos,overt,6,Nosotros no poseemos a nuestras mujeres.,No poseemos a nuestras mujeres.
+natural_subject,nat_overt_1pl,108,europarl,procurar,procuramos,overt,22,"Nosotros procuramos agilizar nuestro procedimiento, pero una verificación más meticulosa a veces también requiere, lamentablemente, más tiempo del que desde luego desearíamos.","Procuramos agilizar nuestro procedimiento, pero una verificación más meticulosa a veces también requiere, lamentablemente, más tiempo del que desde luego desearíamos."
+natural_subject,nat_overt_1pl,109,europarl,proponer,proponemos,overt,24,Nosotros proponemos las siguiente redacción: «Manifiesta su deseo de una cooperación más estrecha con los Estados Unidos en el terreno de la no proliferación».,Proponemos las siguiente redacción: «Manifiesta su deseo de una cooperación más estrecha con los Estados Unidos en el terreno de la no proliferación».
+natural_subject,nat_overt_1pl,110,europarl,proponer,proponemos,overt,7,Nosotros proponemos por lo menos 160.000 kilómetros.,Proponemos por lo menos 160.000 kilómetros.
+natural_subject,nat_overt_1pl,111,opensubtitles,querer,queríamos,overt,7,Nosotros lo queríamos y tratamos de demostrarlo.,Lo queríamos y tratamos de demostrarlo.
+natural_subject,nat_overt_1pl,112,europarl,querer,queremos,overt,6,Nosotros no queremos comer carne hormonada.,No queremos comer carne hormonada.
+natural_subject,nat_overt_1pl,113,opensubtitles,querer,queremos,overt,7,"Nosotros no queremos mentir, no queremos engañar.","No queremos mentir, no queremos engañar."
+natural_subject,nat_overt_1pl,114,europarl,querer,queremos,overt,6,Nosotros no queremos que siga así.,No queremos que siga así.
+natural_subject,nat_overt_1pl,115,europarl,querer,queremos,overt,11,Nosotros queremos compartir dichos bienes con todas las mujeres del mundo.,Queremos compartir dichos bienes con todas las mujeres del mundo.
+natural_subject,nat_overt_1pl,116,europarl,querer,queremos,overt,12,"Nosotros queremos contribuir, desde luego, a disipar la bruma que las rodea.","Queremos contribuir, desde luego, a disipar la bruma que las rodea."
+natural_subject,nat_overt_1pl,117,europarl,querer,queremos,overt,25,"Nosotros queremos más intercambios, suprimir los numerosos obstáculos que aún persisten en algunos países para ciertos productos y para la mayor parte de los servicios.","Queremos más intercambios, suprimir los numerosos obstáculos que aún persisten en algunos países para ciertos productos y para la mayor parte de los servicios."
+natural_subject,nat_overt_1pl,118,qed,querer,queremos,overt,14,Nosotros queremos saber si estamos en el comienzo o el final de la línea.,Queremos saber si estamos en el comienzo o el final de la línea.
+natural_subject,nat_overt_1pl,119,europarl,querer,queremos,overt,23,"Nosotros queremos un convenio internacional, un acuerdo internacional contra el comercio ilegal de copias piratas, lo cual es hoy más indispensable que nunca.","Queremos un convenio internacional, un acuerdo internacional contra el comercio ilegal de copias piratas, lo cual es hoy más indispensable que nunca."
+natural_subject,nat_overt_1pl,120,opensubtitles,querer,queríamos,overt,7,Nosotros queríamos irnos y escondernos del bombardeo.,Queríamos irnos y escondernos del bombardeo.
+natural_subject,nat_overt_1pl,121,europarl,recomendar,recomendamos,overt,7,Nosotros recomendamos la aprobación del Informe Fourçans.,Recomendamos la aprobación del Informe Fourçans.
+natural_subject,nat_overt_1pl,122,opensubtitles,saber,sabemos,overt,8,Nosotros sabemos Usted siempre oye a sus discípulos,Sabemos Usted siempre oye a sus discípulos
+natural_subject,nat_overt_1pl,123,opensubtitles,seguir,seguimos,overt,6,Nosotros seguimos adelante con nuestras vidas.,Seguimos adelante con nuestras vidas.
+natural_subject,nat_overt_1pl,124,europarl,seguir,seguimos,overt,24,Nosotros seguimos concediéndole importancia y el punto se encuentra en el orden del día de todas las reuniones en las que se puede discutir.,Seguimos concediéndole importancia y el punto se encuentra en el orden del día de todas las reuniones en las que se puede discutir.
+natural_subject,nat_overt_1pl,125,europarl,seguir,seguiremos,overt,16,Nosotros seguiremos de cerca la situación y nos aseguraremos que las estructuras sean lo suficientemente resistentes.,Seguiremos de cerca la situación y nos aseguraremos que las estructuras sean lo suficientemente resistentes.
+natural_subject,nat_overt_1pl,126,europarl,seguir,seguiremos,overt,6,Nosotros seguiremos insistiendo en este tema.,Seguiremos insistiendo en este tema.
+natural_subject,nat_overt_1pl,127,opensubtitles,ser,somos,overt,8,Nosotras somos las más ancianas de la tribu.,Somos las más ancianas de la tribu.
+natural_subject,nat_overt_1pl,128,europarl,ser,somos,overt,9,Nosotros no somos una autoridad de control a distancia.,No somos una autoridad de control a distancia.
+natural_subject,nat_overt_1pl,129,europarl,ser,somos,overt,16,Nosotros somos colegisladores en materia de redes transeuropeas y debemos defender nuestros derechos hasta el final.,Somos colegisladores en materia de redes transeuropeas y debemos defender nuestros derechos hasta el final.
+natural_subject,nat_overt_1pl,130,opensubtitles,ser,somos,overt,6,Nosotros somos los extraños aquí afuera.,Somos los extraños aquí afuera.
+natural_subject,nat_overt_1pl,131,europarl,ser,somos,overt,9,"Nosotros somos los intermediarios, somos el órgano legitimado democráticamente.","Somos los intermediarios, somos el órgano legitimado democráticamente."
+natural_subject,nat_overt_1pl,132,opensubtitles,ser,somos,overt,9,"Nosotros somos los invitados de honor, tenemos que asistir.","Somos los invitados de honor, tenemos que asistir."
+natural_subject,nat_overt_1pl,133,leipzig_web,ser,somos,overt,12,Nosotros somos los que tomamos decisiones según lo que nos presentan ellos”.,Somos los que tomamos decisiones según lo que nos presentan ellos”.
+natural_subject,nat_overt_1pl,134,europarl,ser,somos,overt,21,"Nosotros somos partidarios de la libre competencia, con la condición de que se definan todos los parámetros sociales, medioambientales y sanitarios.","Somos partidarios de la libre competencia, con la condición de que se definan todos los parámetros sociales, medioambientales y sanitarios."
+natural_subject,nat_overt_1pl,135,europarl,ser,somos,overt,7,Nosotros somos partidarios de una FBI europea.,Somos partidarios de una FBI europea.
+natural_subject,nat_overt_1pl,136,qed,ser,somos,overt,12,Nosotros somos una asociación de Sant Feliu que lleva funcionando un año.,Somos una asociación de Sant Feliu que lleva funcionando un año.
+natural_subject,nat_overt_1pl,137,spoken,ser,somos,overt,7,"Nosotros somos una comunidad de [vacilación] propietarios,","Somos una comunidad de [vacilación] propietarios,"
+natural_subject,nat_overt_1pl,138,leipzig_web,ser,éramos,overt,7,Nosotros éramos los artistas de la calle».,Éramos los artistas de la calle».
+natural_subject,nat_overt_1pl,139,europarl,solicitar,solicitamos,overt,13,Nosotros solicitamos encarecidamente que en el futuro se procure mantener la misma periodicidad.,Solicitamos encarecidamente que en el futuro se procure mantener la misma periodicidad.
+natural_subject,nat_overt_1pl,140,europarl,sumar,sumamos,overt,19,Nosotros nos sumamos totalmente a las orientaciones definidas en este informe para darle una oportunidad duradera a la industria.,Nos sumamos totalmente a las orientaciones definidas en este informe para darle una oportunidad duradera a la industria.
+natural_subject,nat_overt_1pl,141,europarl,suscribir,suscribimos,overt,20,Nosotros no suscribimos plenamente la opinión mayoritaria de nuestro Grupo sobre la concesión del estatuto de país candidato a Turquía.,No suscribimos plenamente la opinión mayoritaria de nuestro Grupo sobre la concesión del estatuto de país candidato a Turquía.
+natural_subject,nat_overt_1pl,142,europarl,suscribir,suscribimos,overt,5,Nosotros suscribimos esta idea innovadora.,Suscribimos esta idea innovadora.
+natural_subject,nat_overt_1pl,143,europarl,tener,tenemos,overt,10,Nosotros no tenemos derecho a interferir en la Constitución húngara.,No tenemos derecho a interferir en la Constitución húngara.
+natural_subject,nat_overt_1pl,144,europarl,tener,tenemos,overt,22,"Nosotros no tenemos valor para hacerlo, pero el valor no se compra en el mercado, por lo que no es cosa fácil.","No tenemos valor para hacerlo, pero el valor no se compra en el mercado, por lo que no es cosa fácil."
+natural_subject,nat_overt_1pl,145,opensubtitles,tener,tenemos,overt,8,Nosotros tenemos antídoto para la picada de cobra!,Tenemos antídoto para la picada de cobra!
+natural_subject,nat_overt_1pl,146,leipzig_web,tener,tenemos,overt,9,Nosotros tenemos desde startups hasta grandes corporaciones y universidades.,Tenemos desde startups hasta grandes corporaciones y universidades.
+natural_subject,nat_overt_1pl,147,leipzig_web,tener,tenemos,overt,24,"Nosotros tenemos dos cocineros, que trabajan cuatro horas de mañana y cuatro de noche, y el tiempo les da justo, no les sobra nada.","Tenemos dos cocineros, que trabajan cuatro horas de mañana y cuatro de noche, y el tiempo les da justo, no les sobra nada."
+natural_subject,nat_overt_1pl,148,opensubtitles,tener,tenemos,overt,10,"Nosotros tenemos el dinero, deja a esa gente en paz.","Tenemos el dinero, deja a esa gente en paz."
+natural_subject,nat_overt_1pl,149,opensubtitles,tener,tenemos,overt,6,Nosotros tenemos las llaves del Reino!,Tenemos las llaves del Reino!
+natural_subject,nat_overt_1pl,150,opensubtitles,tener,tenemos,overt,7,Nosotros tenemos un código y un estilo.,Tenemos un código y un estilo.
+natural_subject,nat_overt_1pl,151,qed,tener,tenemos,overt,14,"Nosotros tenemos un superpoder de conducta en nuestro cerebro, que en parte utiliza dopamina.","Tenemos un superpoder de conducta en nuestro cerebro, que en parte utiliza dopamina."
+natural_subject,nat_overt_1pl,152,spoken,tener,tenemos,overt,13,"Nosotros tenemos una Historia de tensiones, de conflictos, muy larga, en nuestro país.","Tenemos una Historia de tensiones, de conflictos, muy larga, en nuestro país."
+natural_subject,nat_overt_1pl,153,opensubtitles,tener,teníamos,overt,12,Nosotros teníamos cantidad de informes advirtiendo que ocurrían cosas en los villorrios.,Teníamos cantidad de informes advirtiendo que ocurrían cosas en los villorrios.
+natural_subject,nat_overt_1pl,154,opensubtitles,tener,teníamos,overt,10,Nosotros teníamos una vecina que se volvía loca a veces.,Teníamos una vecina que se volvía loca a veces.
+natural_subject,nat_overt_1pl,155,europarl,tomar,tomamos,overt,19,"Nosotros tomamos la iniciativa, pero lo esencial es llevarla a cabo y lo hemos conseguido gracias a todos ustedes.","Tomamos la iniciativa, pero lo esencial es llevarla a cabo y lo hemos conseguido gracias a todos ustedes."
+natural_subject,nat_overt_1pl,156,opensubtitles,usar,usamos,overt,13,"Nosotros usamos un poco también, pero con demasiado fuego no podrá crecer nada.","Usamos un poco también, pero con demasiado fuego no podrá crecer nada."
+natural_subject,nat_overt_1pl,157,leipzig_web,utilizar,utilizamos,overt,23,Nosotros no utilizamos medicaciones en la práctica clínica habitual fuera de casos extremos que supongan el tener efectos adversos importantes en nuestros pacientes.,No utilizamos medicaciones en la práctica clínica habitual fuera de casos extremos que supongan el tener efectos adversos importantes en nuestros pacientes.
+natural_subject,nat_overt_1pl,158,europarl,ver,vemos,overt,21,"Nosotros lo vemos como un gran paso adelante en la dirección correcta, pero lamentablemente esto contrasta profundamente con el Tratado Euratom.","Lo vemos como un gran paso adelante en la dirección correcta, pero lamentablemente esto contrasta profundamente con el Tratado Euratom."
+natural_subject,nat_overt_1pl,159,opensubtitles,ver,vemos,overt,13,"Nosotros vemos la simplicidad del círculo, vemos la enloquecedora complejidad de los números","Vemos la simplicidad del círculo, vemos la enloquecedora complejidad de los números"
+natural_subject,nat_overt_1pl,160,europarl,votar,votaremos,overt,14,Nosotros votaremos en contra de esta disposición que nos parece totalmente excesiva y peligrosa.,Votaremos en contra de esta disposición que nos parece totalmente excesiva y peligrosa.
+natural_subject,nat_overt_1pl,161,opensubtitles,ír,íbamos,overt,5,Nosotros no íbamos a decirte...,No íbamos a decirte...
+natural_subject,nat_null_1pl,1,opensubtitles,aceptar,aceptamos,null,10,"Nosotros aceptamos la realidad del mundo que nos presentan, como es.","Aceptamos la realidad del mundo que nos presentan, como es."
+natural_subject,nat_null_1pl,2,europarl,afirmar,afirmamos,null,21,Nosotros afirmamos nuestro apoyo al fundamental papel que está dispuesto a desempeñar con vistas al restablecimiento de la democracia en su país.,Afirmamos nuestro apoyo al fundamental papel que está dispuesto a desempeñar con vistas al restablecimiento de la democracia en su país.
+natural_subject,nat_null_1pl,3,europarl,apoyar,apoyamos,null,22,"Nosotros apoyamos cualquier esfuerzo que pueda contribuir, aunque sea parcialmente, a combatir la trágica situación en la que se encuentran actualmente las PYME.","Apoyamos cualquier esfuerzo que pueda contribuir, aunque sea parcialmente, a combatir la trágica situación en la que se encuentran actualmente las PYME."
+natural_subject,nat_null_1pl,4,europarl,apoyar,apoyamos,null,24,"Nosotros apoyamos en particular la extensión a tres años de la especialización para los médicos generalistas, así como la enmienda inicialmente promovida por la Sra.","Apoyamos en particular la extensión a tres años de la especialización para los médicos generalistas, así como la enmienda inicialmente promovida por la Sra."
+natural_subject,nat_null_1pl,5,europarl,apoyar,apoyamos,null,11,Nosotros apoyamos la pacificación de Euskadi y apoyamos la pacificación de Europa.,Apoyamos la pacificación de Euskadi y apoyamos la pacificación de Europa.
+natural_subject,nat_null_1pl,6,europarl,apoyar,apoyamos,null,16,"Nosotros apoyamos las enmiendas de la ponente, que están tan claramente justificadas que no necesitan más comentarios.","Apoyamos las enmiendas de la ponente, que están tan claramente justificadas que no necesitan más comentarios."
+natural_subject,nat_null_1pl,7,europarl,apoyar,apoyaremos,null,14,Nosotros apoyaremos su programa y sus orientaciones políticas porque creemos que representan el enfoque correcto.,Apoyaremos su programa y sus orientaciones políticas porque creemos que representan el enfoque correcto.
+natural_subject,nat_null_1pl,8,europarl,apoyar,apoyaremos,null,18,Nosotros lo apoyaremos en Lisboa para el desarrollo de nuevas orientaciones en materia de política económica de la Unión.,Lo apoyaremos en Lisboa para el desarrollo de nuevas orientaciones en materia de política económica de la Unión.
+natural_subject,nat_null_1pl,9,europarl,buscar,buscamos,null,21,Nosotros buscamos un mecanismo que pueda proporcionar a estos vehículos un pasaporte de la Unión Europea sobre la base del reconocimiento mutuo.,Buscamos un mecanismo que pueda proporcionar a estos vehículos un pasaporte de la Unión Europea sobre la base del reconocimiento mutuo.
+natural_subject,nat_null_1pl,10,opensubtitles,caminar,caminaremos,null,7,Nosotros caminaremos juntos y les diré que hacer.,Caminaremos juntos y les diré que hacer.
+natural_subject,nat_null_1pl,11,opensubtitles,comenzar,comenzaremos,null,8,Nosotros comenzaremos el tratamiento en cuando desembale el material.,Comenzaremos el tratamiento en cuando desembale el material.
+natural_subject,nat_null_1pl,12,europarl,compartir,compartimos,null,18,Nosotros compartimos las aspiraciones de la ponente para mejorar las relaciones comerciales entre la UE y los Estados Unidos.,Compartimos las aspiraciones de la ponente para mejorar las relaciones comerciales entre la UE y los Estados Unidos.
+natural_subject,nat_null_1pl,13,europarl,confiar,confiamos,null,16,Nosotros confiamos en que el ECOFIN tenga en cuenta la opinión del Parlamento cuando tome su decisión.,Confiamos en que el ECOFIN tenga en cuenta la opinión del Parlamento cuando tome su decisión.
+natural_subject,nat_null_1pl,14,europarl,congratular,congratulamos,null,16,Nosotros nos congratulamos en particular de que el autogobierno municipal también haya encontrado cabida en la constitución.,Nos congratulamos en particular de que el autogobierno municipal también haya encontrado cabida en la constitución.
+natural_subject,nat_null_1pl,15,europarl,considerar,consideramos,null,13,Nosotros consideramos que la Comisión Europea podría desempeñar un papel decisivo en esta materia.,Consideramos que la Comisión Europea podría desempeñar un papel decisivo en esta materia.
+natural_subject,nat_null_1pl,16,leipzig_web,considerar,consideramos,null,23,Nosotros consideramos que si quiere ser parte de esta región deberá hacer el esfuerzo y sumarse a nuestra zona Libre de Aftosa sin vacunación.,Consideramos que si quiere ser parte de esta región deberá hacer el esfuerzo y sumarse a nuestra zona Libre de Aftosa sin vacunación.
+natural_subject,nat_null_1pl,17,leipzig_web,contar,contamos,null,11,Nosotros te contamos todo lo que debes saber sobre este llamativo problema.,Te contamos todo lo que debes saber sobre este llamativo problema.
+natural_subject,nat_null_1pl,18,qed,creer,creemos,null,18,Nosotros creemos que hay muchas cosas valiosas y hay un montón de cosas importantes que pueden surgir de esto.,Creemos que hay muchas cosas valiosas y hay un montón de cosas importantes que pueden surgir de esto.
+natural_subject,nat_null_1pl,19,opensubtitles,creer,creemos,null,10,Nosotros creemos que se esconde entre los habitantes de la Tierra.,Creemos que se esconde entre los habitantes de la Tierra.
+natural_subject,nat_null_1pl,20,qed,cubrir,cubrimos,null,11,Nosotros cubrimos el interior con estas células de recubrimiento de la vejiga.,Cubrimos el interior con estas células de recubrimiento de la vejiga.
+natural_subject,nat_null_1pl,21,opensubtitles,dar,damos,null,11,"Nosotros les damos un trato terrible, usted sabe, les cazamos, los exorcizamos...","Les damos un trato terrible, usted sabe, les cazamos, los exorcizamos..."
+natural_subject,nat_null_1pl,22,opensubtitles,dar,daremos,null,6,Nosotros te daremos un par de speed.,Te daremos un par de speed.
+natural_subject,nat_null_1pl,23,europarl,deber,debemos,null,5,Nosotros debemos adoptar todos estos planteamientos.,Debemos adoptar todos estos planteamientos.
+natural_subject,nat_null_1pl,24,europarl,deber,debemos,null,6,Nosotros debemos contar con los recursos adecuados.,Debemos contar con los recursos adecuados.
+natural_subject,nat_null_1pl,25,europarl,deber,debemos,null,24,"Nosotros debemos crear también un sistema de estas características que, partiendo del informe Lamfalussy, tenga en cuenta las preocupaciones de ambas instituciones, Parlamento y Consejo.","Debemos crear también un sistema de estas características que, partiendo del informe Lamfalussy, tenga en cuenta las preocupaciones de ambas instituciones, Parlamento y Consejo."
+natural_subject,nat_null_1pl,26,europarl,deber,debemos,null,13,Nosotros debemos exigir reciprocidad y acceso a los mercados extranjeros para nuestros propios productos.,Debemos exigir reciprocidad y acceso a los mercados extranjeros para nuestros propios productos.
+natural_subject,nat_null_1pl,27,europarl,deber,debemos,null,7,Nosotros debemos preguntarnos qué significa en verdad crecimiento.,Debemos preguntarnos qué significa en verdad crecimiento.
+natural_subject,nat_null_1pl,28,europarl,deber,debemos,null,17,Nosotros no debemos intentar aplicar una política estructural o agraria o de cualquier otro tipo mediante este informe.,No debemos intentar aplicar una política estructural o agraria o de cualquier otro tipo mediante este informe.
+natural_subject,nat_null_1pl,29,europarl,decidir,decidimos,null,12,Nosotros decidimos que retrasar la aprobación en realidad vendría a mantener el sistema.,Decidimos que retrasar la aprobación en realidad vendría a mantener el sistema.
+natural_subject,nat_null_1pl,30,europarl,decir,decimos,null,7,Nosotros decimos que debemos continuar con las sanciones.,Decimos que debemos continuar con las sanciones.
+natural_subject,nat_null_1pl,31,leipzig_web,decir,decimos,null,20,"Nosotros decimos que queremos vivir bajo el manto de la Virgen, pero también queremos vivir bajo el manto de nuestros caprichos.","Decimos que queremos vivir bajo el manto de la Virgen, pero también queremos vivir bajo el manto de nuestros caprichos."
+natural_subject,nat_null_1pl,32,childes,decir,decimos,null,8,nosotros le decimos a papá que nos las traiga,le decimos a papá que nos las traiga
+natural_subject,nat_null_1pl,33,europarl,defender,defendemos,null,25,Nosotros defendemos el objetivo del informe porque nos gustaría ver cómo todos los países de la Unión ofrecen apoyo y protección social a los trabajadores autónomos.,Defendemos el objetivo del informe porque nos gustaría ver cómo todos los países de la Unión ofrecen apoyo y protección social a los trabajadores autónomos.
+natural_subject,nat_null_1pl,34,europarl,defender,defenderemos,null,17,"Nosotros defenderemos nuestro mercado interior en casa, manteniéndolo abierto, y también trabajaremos para los mercados globales y abiertos.","Defenderemos nuestro mercado interior en casa, manteniéndolo abierto, y también trabajaremos para los mercados globales y abiertos."
+natural_subject,nat_null_1pl,35,opensubtitles,dejar,dejamos,null,13,Nosotros dejamos atrás el invierno y navegamos con rumbo sur bajo un sol abrasador.,Dejamos atrás el invierno y navegamos con rumbo sur bajo un sol abrasador.
+natural_subject,nat_null_1pl,36,leipzig_web,desear,deseamos,null,13,Nosotros deseamos paz a sus restos y acompañamos a su familia en su pérdida.,Deseamos paz a sus restos y acompañamos a su familia en su pérdida.
+natural_subject,nat_null_1pl,37,europarl,desear,deseamos,null,17,Nosotros deseamos que el Parlamento Europeo esté asociado a la designación de los miembros de la futura instancia.,Deseamos que el Parlamento Europeo esté asociado a la designación de los miembros de la futura instancia.
+natural_subject,nat_null_1pl,38,opensubtitles,empezar,empezaremos,null,11,Nosotros empezaremos con 500 dólares e iremos doblando la cantidad hasta 4000.,Empezaremos con 500 dólares e iremos doblando la cantidad hasta 4000.
+natural_subject,nat_null_1pl,39,europarl,entender,entendemos,null,14,"Nosotros entendemos la indecisión y los riesgos, pero este problema no se limita a Libia.","Entendemos la indecisión y los riesgos, pero este problema no se limita a Libia."
+natural_subject,nat_null_1pl,40,europarl,entender,entendemos,null,10,Nosotros entendemos también que se trata de una cuestión de políticas.,Entendemos también que se trata de una cuestión de políticas.
+natural_subject,nat_null_1pl,41,europarl,entender,entendemos,null,12,Nosotros no entendemos por qué no podemos asistir a este proceso como observadores.,No entendemos por qué no podemos asistir a este proceso como observadores.
+natural_subject,nat_null_1pl,42,qed,erar,eramos,null,6,Nosotros eramos chicos punk de la calle,Eramos chicos punk de la calle
+natural_subject,nat_null_1pl,43,europarl,esperar,esperamos,null,16,Nosotros esperamos que la Presidencia portuguesa dé un impulso decisivo a esa estrategia en el momento adecuado.,Esperamos que la Presidencia portuguesa dé un impulso decisivo a esa estrategia en el momento adecuado.
+natural_subject,nat_null_1pl,44,europarl,esperar,esperamos,null,19,"Nosotros esperamos que la burocracia se simplifique y que todos los modos de transporte reciban, en consecuencia, el mismo trato.","Esperamos que la burocracia se simplifique y que todos los modos de transporte reciban, en consecuencia, el mismo trato."
+natural_subject,nat_null_1pl,45,europarl,esperar,esperamos,null,19,Nosotros esperamos que para la cumbre de primavera se nos presenten las correspondientes propuestas y un plan de actuación eficiente.,Esperamos que para la cumbre de primavera se nos presenten las correspondientes propuestas y un plan de actuación eficiente.
+natural_subject,nat_null_1pl,46,opensubtitles,estar,estamos,null,7,Nosotros estamos aquí para mantenerte fuera del hospital.,Estamos aquí para mantenerte fuera del hospital.
+natural_subject,nat_null_1pl,47,opensubtitles,estar,estamos,null,5,"Nosotros estamos con él, el hombre.","Estamos con él, el hombre."
+natural_subject,nat_null_1pl,48,opensubtitles,estar,estamos,null,9,Nosotros estamos cruzando el cordón... y aproximándonos al Event Horizon.,Estamos cruzando el cordón... y aproximándonos al Event Horizon.
+natural_subject,nat_null_1pl,49,spoken,estar,estamos,null,9,Nosotros estamos después de lo del... de [ininteligible] y tal.,Estamos después de lo del... de [ininteligible] y tal.
+natural_subject,nat_null_1pl,50,qed,estar,estamos,null,7,Nosotros estamos en constante movimiento enfrentando nuevas situaciones.,Estamos en constante movimiento enfrentando nuevas situaciones.
+natural_subject,nat_null_1pl,51,opensubtitles,estar,estamos,null,6,Nosotros estamos en medio de una emergencia.,Estamos en medio de una emergencia.
+natural_subject,nat_null_1pl,52,opensubtitles,estar,estamos,null,6,Nosotros estamos más o menos por aquí.,Estamos más o menos por aquí.
+natural_subject,nat_null_1pl,53,europarl,estar,estamos,null,23,"Nosotros estamos preocupados, en segundo lugar, porque la Comisión parece entender que hay una vacatio legis cuando inicia trámites de modificación de las directivas.","Estamos preocupados, en segundo lugar, porque la Comisión parece entender que hay una vacatio legis cuando inicia trámites de modificación de las directivas."
+natural_subject,nat_null_1pl,54,qed,estar,estamos,null,8,"Nosotros estamos procrastinando por qué trabajar, podemos estar jugando","Estamos procrastinando por qué trabajar, podemos estar jugando"
+natural_subject,nat_null_1pl,55,europarl,estar,estamos,null,24,"Nosotros estamos seguros de que en ello reside el futuro de la Unión, con unos presupuestos mejores para que la Unión pueda alcanzar sus objetivos.","Estamos seguros de que en ello reside el futuro de la Unión, con unos presupuestos mejores para que la Unión pueda alcanzar sus objetivos."
+natural_subject,nat_null_1pl,56,europarl,estar,estamos,null,12,Nosotros estamos ultimando el refuerzo del Código de Conducta sobre exportaciones de armas.,Estamos ultimando el refuerzo del Código de Conducta sobre exportaciones de armas.
+natural_subject,nat_null_1pl,57,qed,estar,estamos,null,17,Nosotros estamos viendo cómo la canasta alimenticia de este país se ha transformado en fuerza de trabajo industrial.,Estamos viendo cómo la canasta alimenticia de este país se ha transformado en fuerza de trabajo industrial.
+natural_subject,nat_null_1pl,58,leipzig_web,estaríar,estaríamos,null,19,"Nosotros estaríamos frente a un ganador, igualmente inexperto, pero con mayoría parlamentaria que le podría permitir desarticular nuestra institucionalidad democrática.","Estaríamos frente a un ganador, igualmente inexperto, pero con mayoría parlamentaria que le podría permitir desarticular nuestra institucionalidad democrática."
+natural_subject,nat_null_1pl,59,opensubtitles,haber,habíamos,null,9,"Nosotros habíamos llegado a territorio alemán, allí donde todo empezó.","Habíamos llegado a territorio alemán, allí donde todo empezó."
+natural_subject,nat_null_1pl,60,europarl,haber,hemos,null,12,Nosotros hemos aumentado el número de miembros del personal internacional en 280 personas.,Hemos aumentado el número de miembros del personal internacional en 280 personas.
+natural_subject,nat_null_1pl,61,qed,haber,hemos,null,6,Nosotros hemos entrado en la 6X --,Hemos entrado en la 6X --
+natural_subject,nat_null_1pl,62,qed,haber,hemos,null,7,Nosotros hemos expresado y firmaremos una declaración ...,Hemos expresado y firmaremos una declaración ...
+natural_subject,nat_null_1pl,63,europarl,haber,hemos,null,17,"Nosotros hemos mencionado la votación en las elecciones europeas, en las que participaron menos del 50% de votantes.","Hemos mencionado la votación en las elecciones europeas, en las que participaron menos del 50% de votantes."
+natural_subject,nat_null_1pl,64,europarl,haber,hemos,null,18,Nosotros hemos pedido a la Comisión y a los órganos con competencias que hagan de inmediato proposiciones al respecto.,Hemos pedido a la Comisión y a los órganos con competencias que hagan de inmediato proposiciones al respecto.
+natural_subject,nat_null_1pl,65,europarl,haber,hemos,null,16,Nosotros hemos presentado propuestas para dos nuevos instrumentos de financiación que operarán junto con los ya existentes.,Hemos presentado propuestas para dos nuevos instrumentos de financiación que operarán junto con los ya existentes.
+natural_subject,nat_null_1pl,66,opensubtitles,haber,hemos,null,5,Nosotros hemos seguido viéndonos desde entonces.,Hemos seguido viéndonos desde entonces.
+natural_subject,nat_null_1pl,67,europarl,haber,hemos,null,7,Nosotros hemos sopesado los pros y los contras.,Hemos sopesado los pros y los contras.
+natural_subject,nat_null_1pl,68,europarl,haber,hemos,null,8,Nosotros hemos votado a favor de esta última opción.,Hemos votado a favor de esta última opción.
+natural_subject,nat_null_1pl,69,europarl,haber,hemos,null,21,Nosotros lo hemos hecho: hemos publicado el 5 de febrero un comunicado sumamente preciso que menciona las preguntas que acaban de formularse.,Lo hemos hecho: hemos publicado el 5 de febrero un comunicado sumamente preciso que menciona las preguntas que acaban de formularse.
+natural_subject,nat_null_1pl,70,opensubtitles,hacer,haremos,null,11,"Nosotros haremos un show hoy, aquí mismo, para juntar fondos para Milagros.","Haremos un show hoy, aquí mismo, para juntar fondos para Milagros."
+natural_subject,nat_null_1pl,71,opensubtitles,hacer,hicimos,null,5,Nosotros hicimos el bachillerato con Brittany.,Hicimos el bachillerato con Brittany.
+natural_subject,nat_null_1pl,72,opensubtitles,hacer,hicimos,null,6,Nosotros hicimos la lista la otra semana.,Hicimos la lista la otra semana.
+natural_subject,nat_null_1pl,73,leipzig_web,hacer,hacemos,null,13,"Nosotros lo hacemos para tener un modelo de desarrollo más inclusivo, federal y soberano.","Lo hacemos para tener un modelo de desarrollo más inclusivo, federal y soberano."
+natural_subject,nat_null_1pl,74,europarl,hacer,hacemos,null,16,Nosotros no lo hacemos para tener la conciencia limpia y éstas no deben quedar en el cajón.,No lo hacemos para tener la conciencia limpia y éstas no deben quedar en el cajón.
+natural_subject,nat_null_1pl,75,europarl,insistir,insistimos,null,15,Nosotros insistimos en que se preserve el modelo comunitario en las relaciones exteriores de la Unión.,Insistimos en que se preserve el modelo comunitario en las relaciones exteriores de la Unión.
+natural_subject,nat_null_1pl,76,europarl,instar,instamos,null,14,Nosotros instamos a todas Sus Señorías a centrar nuestra atención en la situación de Tailandia.,Instamos a todas Sus Señorías a centrar nuestra atención en la situación de Tailandia.
+natural_subject,nat_null_1pl,77,europarl,introducir,introducimos,null,12,"Nosotros introducimos entonces, el informe de oficio al principio del orden del día.","Introducimos entonces, el informe de oficio al principio del orden del día."
+natural_subject,nat_null_1pl,78,opensubtitles,ir,fuimos,null,9,"Nosotros fuimos candidatos al mejor director, guión, montaje, cámara. -","Fuimos candidatos al mejor director, guión, montaje, cámara. -"
+natural_subject,nat_null_1pl,79,opensubtitles,llamar,llamamos,null,6,Nosotros llamamos a Renee Radick al estrado.,Llamamos a Renee Radick al estrado.
+natural_subject,nat_null_1pl,80,opensubtitles,llamar,llamamos,null,11,Nosotros no te llamamos antes porque esperábamos que se fuera la hinchazón.,No te llamamos antes porque esperábamos que se fuera la hinchazón.
+natural_subject,nat_null_1pl,81,opensubtitles,llegar,llegamos,null,6,"Nosotros llegamos delante del hotel, me peiné...","Llegamos delante del hotel, me peiné..."
+natural_subject,nat_null_1pl,82,europarl,lograr,logramos,null,14,Nosotros logramos asumir las preocupaciones de los ciudadanos y forzar un cambio de esas enmiendas.,Logramos asumir las preocupaciones de los ciudadanos y forzar un cambio de esas enmiendas.
+natural_subject,nat_null_1pl,83,qed,luchar,lucharemos,null,7,"Nosotros lucharemos en Francia, lucharemos en el océano,","Lucharemos en Francia, lucharemos en el océano,"
+natural_subject,nat_null_1pl,84,europarl,manifestar,manifestamos,null,16,Nosotros manifestamos nuestra profunda preocupación por el aumento del número de accidentes aéreos en este último período.,Manifestamos nuestra profunda preocupación por el aumento del número de accidentes aéreos en este último período.
+natural_subject,nat_null_1pl,85,leipzig_web,necesitar,necesitamos,null,23,"Nosotros necesitamos apoyo mundial para la oportunidad de resolver nuestra diferencias internas por la vía electoral, respetando la expresión de la auténtica soberanía popular.","Necesitamos apoyo mundial para la oportunidad de resolver nuestra diferencias internas por la vía electoral, respetando la expresión de la auténtica soberanía popular."
+natural_subject,nat_null_1pl,86,europarl,necesitar,necesitamos,null,18,"Nosotros necesitamos un marco que nos permita afrontar los retos de la Unión Europea, entre ellos los de 2013.","Necesitamos un marco que nos permita afrontar los retos de la Unión Europea, entre ellos los de 2013."
+natural_subject,nat_null_1pl,87,opensubtitles,necesitar,necesitamos,null,5,Nosotros no necesitamos el dinero ahora.,No necesitamos el dinero ahora.
+natural_subject,nat_null_1pl,88,qed,necesitar,necesitamos,null,18,"Nosotros no necesitamos más plaga del granizo es la catarsis plaga del granizo, dice que el nombre del Faraón","No necesitamos más plaga del granizo es la catarsis plaga del granizo, dice que el nombre del Faraón"
+natural_subject,nat_null_1pl,89,europarl,negar,negamos,null,6,Nosotros nos negamos a aceptar esta perspectiva.,Nos negamos a aceptar esta perspectiva.
+natural_subject,nat_null_1pl,90,opensubtitles,pagar,pagamos,null,13,"Nosotros pagamos bien, damos buen equipo y necesitamos que trabajen al menos un año.","Pagamos bien, damos buen equipo y necesitamos que trabajen al menos un año."
+natural_subject,nat_null_1pl,91,childes,pasar,pasamos,null,7,nosotros nos lo pasamos bomba jugando a eso,nos lo pasamos bomba jugando a eso
+natural_subject,nat_null_1pl,92,qed,pedir,pedimos,null,7,Nosotros les pedimos incentivos fiscales o embargos fiscales.,Les pedimos incentivos fiscales o embargos fiscales.
+natural_subject,nat_null_1pl,93,europarl,pensar,pensamos,null,18,Nosotros no pensamos que las cuestiones relativas a la legislación medioambiental hayan de ser objeto del procedimiento de codecisión.,No pensamos que las cuestiones relativas a la legislación medioambiental hayan de ser objeto del procedimiento de codecisión.
+natural_subject,nat_null_1pl,94,opensubtitles,pensar,pensamos,null,7,Nosotros pensamos que es posible que el Sr.,Pensamos que es posible que el Sr.
+natural_subject,nat_null_1pl,95,europarl,pensar,pensamos,null,21,"Nosotros pensamos que la estructura de pilares no puede ser simplemente eliminada tal como, de acuerdo con nuestra interpretación, propone el informe.","Pensamos que la estructura de pilares no puede ser simplemente eliminada tal como, de acuerdo con nuestra interpretación, propone el informe."
+natural_subject,nat_null_1pl,96,opensubtitles,poder,podemos,null,6,Nosotros no le podemos conceder un crédito.,No le podemos conceder un crédito.
+natural_subject,nat_null_1pl,97,leipzig_web,poder,pudimos,null,10,Nosotros no lo pudimos usar mucho por esas necesidades que teníamos.,No lo pudimos usar mucho por esas necesidades que teníamos.
+natural_subject,nat_null_1pl,98,qed,poder,podemos,null,11,Nosotros no podemos conseguir que hagan cosas que no creen poder hacer.,No podemos conseguir que hagan cosas que no creen poder hacer.
+natural_subject,nat_null_1pl,99,europarl,poder,podemos,null,24,Nosotros no podemos ocultar que tanto la Comisión como el Consejo estaban incluso dispuestos a iniciar negociaciones con Túnez para un acuerdo de estatuto avanzado.,No podemos ocultar que tanto la Comisión como el Consejo estaban incluso dispuestos a iniciar negociaciones con Túnez para un acuerdo de estatuto avanzado.
+natural_subject,nat_null_1pl,100,europarl,poder,podemos,null,8,Nosotros no podemos vivir con el Tratado de Niza.,No podemos vivir con el Tratado de Niza.
+natural_subject,nat_null_1pl,101,leipzig_web,poder,podemos,null,9,Nosotros podemos encontrar este plato con arroz o con fideos.,Podemos encontrar este plato con arroz o con fideos.
+natural_subject,nat_null_1pl,102,europarl,poder,podemos,null,13,Nosotros podemos estar de acuerdo en que la Unión Europea tiene una responsabilidad mundial.,Podemos estar de acuerdo en que la Unión Europea tiene una responsabilidad mundial.
+natural_subject,nat_null_1pl,103,opensubtitles,poder,podemos,null,6,Nosotros podemos ir a mi vieja habitación.,Podemos ir a mi vieja habitación.
+natural_subject,nat_null_1pl,104,europarl,poder,podemos,null,16,"Nosotros podemos negociar los presupuestos de manera detallada, por ejemplo, pero no podemos negociar con la naturaleza.","Podemos negociar los presupuestos de manera detallada, por ejemplo, pero no podemos negociar con la naturaleza."
+natural_subject,nat_null_1pl,105,qed,poner,ponemos,null,21,Nosotros ponemos la fresadora de manera que la fresa quede hacia el interior de la mesa y la marca hacia el exterior.,Ponemos la fresadora de manera que la fresa quede hacia el interior de la mesa y la marca hacia el exterior.
+natural_subject,nat_null_1pl,106,opensubtitles,poner,ponemos,null,5,Nosotros ponemos un poco de antiséptico.,Ponemos un poco de antiséptico.
+natural_subject,nat_null_1pl,107,europarl,poseer,poseemos,null,7,Nosotros poseemos un marco legal moderno y sofisticado.,Poseemos un marco legal moderno y sofisticado.
+natural_subject,nat_null_1pl,108,europarl,procurar,procuramos,null,17,"Nosotros procuramos hacer progresos estableciendo un diálogo constructivo con Rusia, iniciando un debate abierto sobre todos estos problemas.","Procuramos hacer progresos estableciendo un diálogo constructivo con Rusia, iniciando un debate abierto sobre todos estos problemas."
+natural_subject,nat_null_1pl,109,europarl,proponer,proponemos,null,17,Nosotros proponemos avanzar hacia un espacio de libre comercio que se completará cuando Rusia acceda a la OMC.,Proponemos avanzar hacia un espacio de libre comercio que se completará cuando Rusia acceda a la OMC.
+natural_subject,nat_null_1pl,110,europarl,proponer,proponemos,null,15,"Nosotros proponemos eliminar la expresión ""que ha concedido el asilo a 8 951 iraquíes en 2006"".","Proponemos eliminar la expresión ""que ha concedido el asilo a 8 951 iraquíes en 2006""."
+natural_subject,nat_null_1pl,111,opensubtitles,querer,queremos,null,5,Nosotros no queremos ayuda de caminantes.,No queremos ayuda de caminantes.
+natural_subject,nat_null_1pl,112,europarl,querer,queremos,null,10,Nosotros no queremos que cada uno intente ir por su lado.,No queremos que cada uno intente ir por su lado.
+natural_subject,nat_null_1pl,113,qed,querer,queremos,null,14,Nosotros queremos limpiar los tóxicos del suelo de esta zona y tener un jardín orgánico.,Queremos limpiar los tóxicos del suelo de esta zona y tener un jardín orgánico.
+natural_subject,nat_null_1pl,114,europarl,querer,queremos,null,22,"Nosotros queremos manifestar nuestra satisfacción por la manera como hemos abordado conjuntamente la financiación, una preocupación compartida en un plan de tanta trascendencia.","Queremos manifestar nuestra satisfacción por la manera como hemos abordado conjuntamente la financiación, una preocupación compartida en un plan de tanta trascendencia."
+natural_subject,nat_null_1pl,115,opensubtitles,querer,queremos,null,10,Nosotros queremos que las enfermeras hagan gala de la misma discrección,Queremos que las enfermeras hagan gala de la misma discrección
+natural_subject,nat_null_1pl,116,europarl,querer,queremos,null,11,Nosotros queremos que se actúe en el marco de la Unión Europea.,Queremos que se actúe en el marco de la Unión Europea.
+natural_subject,nat_null_1pl,117,europarl,querer,queremos,null,15,Nosotros queremos que se aplique todo eso en el período en él fijado de tres años.,Queremos que se aplique todo eso en el período en él fijado de tres años.
+natural_subject,nat_null_1pl,118,qed,querer,queremos,null,22,"Nosotros queremos que subas la montaña dentro de 2 días. y en vez de nadar rápido, nada tan lentamente como te sea posible.","Queremos que subas la montaña dentro de 2 días. y en vez de nadar rápido, nada tan lentamente como te sea posible."
+natural_subject,nat_null_1pl,119,europarl,querer,queremos,null,19,"Nosotros queremos una evaluación cualitativa y cuantitativa de las medidas que tomamos en virtud, por ejemplo, de los Fondos Estructurales.","Queremos una evaluación cualitativa y cuantitativa de las medidas que tomamos en virtud, por ejemplo, de los Fondos Estructurales."
+natural_subject,nat_null_1pl,120,opensubtitles,querer,queremos,null,5,"Nosotros te queremos de vuelta, tio","Te queremos de vuelta, tio"
+natural_subject,nat_null_1pl,121,europarl,recomendar,recomendamos,null,16,Nosotros recomendamos que los temas de pesca regionales se resuelvan mediante la cooperación entre los países afectados.,Recomendamos que los temas de pesca regionales se resuelvan mediante la cooperación entre los países afectados.
+natural_subject,nat_null_1pl,122,opensubtitles,saber,sabíamos,null,6,Nosotros sabíamos que quieren lo que hacemos.,Sabíamos que quieren lo que hacemos.
+natural_subject,nat_null_1pl,123,europarl,seguir,seguimos,null,6,Nosotros seguimos sin conocer cuantas personas murieron.,Seguimos sin conocer cuantas personas murieron.
+natural_subject,nat_null_1pl,124,europarl,seguir,seguiremos,null,16,Nosotros seguiremos apoyándoles para que superen con éxito las pruebas de sostenibilidad mediante las próximas elecciones parlamentarias.,Seguiremos apoyándoles para que superen con éxito las pruebas de sostenibilidad mediante las próximas elecciones parlamentarias.
+natural_subject,nat_null_1pl,125,europarl,seguir,seguiremos,null,20,Nosotros seguiremos con nuestro enérgico despegue en el proceso presupuestario y aprobaremos los reglamentos fiscales apropiados en el marco de GEMAP.,Seguiremos con nuestro enérgico despegue en el proceso presupuestario y aprobaremos los reglamentos fiscales apropiados en el marco de GEMAP.
+natural_subject,nat_null_1pl,126,europarl,seguir,seguiremos,null,25,Nosotros seguiremos consultando estrechamente a nuestros socios durante el proceso preparatorio y laboraremos en colaboración en pro de la aprobación de directrices eficaces para la conferencia.,Seguiremos consultando estrechamente a nuestros socios durante el proceso preparatorio y laboraremos en colaboración en pro de la aprobación de directrices eficaces para la conferencia.
+natural_subject,nat_null_1pl,127,opensubtitles,ser,somos,null,5,Nosotros no somos mejor que eI.,No somos mejor que eI.
+natural_subject,nat_null_1pl,128,qed,ser,somos,null,8,Nosotros no somos una organización que desarrolla solo energía.,No somos una organización que desarrolla solo energía.
+natural_subject,nat_null_1pl,129,opensubtitles,ser,somos,null,5,Nosotros somos alguaciles de un pueblito.,Somos alguaciles de un pueblito.
+natural_subject,nat_null_1pl,130,leipzig_web,ser,somos,null,12,Nosotros somos conscientes de las amenazas recibidas en redes sociales y otros medios.,Somos conscientes de las amenazas recibidas en redes sociales y otros medios.
+natural_subject,nat_null_1pl,131,opensubtitles,ser,somos,null,7,Nosotros somos de la División de Investigación Criminal.,Somos de la División de Investigación Criminal.
+natural_subject,nat_null_1pl,132,qed,ser,somos,null,6,"Nosotros somos iguales, y eso me gusta.","Somos iguales, y eso me gusta."
+natural_subject,nat_null_1pl,133,opensubtitles,ser,somos,null,5,Nosotros somos los campeones del estado.,Somos los campeones del estado.
+natural_subject,nat_null_1pl,134,europarl,ser,somos,null,10,Nosotros somos perfectamente conscientes de que necesitamos la conformidad del Parlamento.,Somos perfectamente conscientes de que necesitamos la conformidad del Parlamento.
+natural_subject,nat_null_1pl,135,qed,ser,somos,null,5,"Nosotros somos todos vecinos, nosotros habitamos","Somos todos vecinos, nosotros habitamos"
+natural_subject,nat_null_1pl,136,leipzig_web,ser,somos,null,23,"Nosotros somos una escuela de proyectos, somos amantes del deporte, nos emociona, nos da salud, es nuestro principal médico, más en estos tiempos difíciles”.","Somos una escuela de proyectos, somos amantes del deporte, nos emociona, nos da salud, es nuestro principal médico, más en estos tiempos difíciles”."
+natural_subject,nat_null_1pl,137,leipzig_web,ser,somos,null,13,Nosotros somos una plantilla asamblearia y lo que se decide en asamblea se sigue.,Somos una plantilla asamblearia y lo que se decide en asamblea se sigue.
+natural_subject,nat_null_1pl,138,qed,ser,somos,null,16,Nosotros somos una plataforma social que hace crecer negocio a través de la participación con la comunidad,Somos una plataforma social que hace crecer negocio a través de la participación con la comunidad
+natural_subject,nat_null_1pl,139,europarl,solicitar,solicitamos,null,23,Nosotros solicitamos la imposición de las aportaciones energéticas -también de la energía nuclear- mediante un impuesto combinado sobre la energía primaria y el carbono.,Solicitamos la imposición de las aportaciones energéticas -también de la energía nuclear- mediante un impuesto combinado sobre la energía primaria y el carbono.
+natural_subject,nat_null_1pl,140,europarl,sumar,sumamos,null,17,"Nosotros nos sumamos a la encomiable labor del Parlamento Europeo por la abolición de la pena de muerte,","Nos sumamos a la encomiable labor del Parlamento Europeo por la abolición de la pena de muerte,"
+natural_subject,nat_null_1pl,141,europarl,suscribir,suscribimos,null,11,Nosotros no suscribimos la idea de que el aspecto social vendrá después.,No suscribimos la idea de que el aspecto social vendrá después.
+natural_subject,nat_null_1pl,142,europarl,suscribir,suscribimos,null,10,Nosotros suscribimos totalmente el espíritu de las enmiendas que la Sra.,Suscribimos totalmente el espíritu de las enmiendas que la Sra.
+natural_subject,nat_null_1pl,143,europarl,tener,tenemos,null,21,"Nosotros no tenemos deseo alguno de que se nos sigan dando largas, lo que queremos es eficacia de una vez por todas.","No tenemos deseo alguno de que se nos sigan dando largas, lo que queremos es eficacia de una vez por todas."
+natural_subject,nat_null_1pl,144,opensubtitles,tener,tenemos,null,5,Nosotros no tenemos por qué temerles.,No tenemos por qué temerles.
+natural_subject,nat_null_1pl,145,opensubtitles,tener,tendremos,null,7,Nosotros tendremos luna de miel en Hot Springs.,Tendremos luna de miel en Hot Springs.
+natural_subject,nat_null_1pl,146,opensubtitles,tener,tenemos,null,10,Nosotros tenemos aquí una orden de arresto... por cometer actos indecentes.,Tenemos aquí una orden de arresto... por cometer actos indecentes.
+natural_subject,nat_null_1pl,147,europarl,tener,tenemos,null,19,Nosotros tenemos constancia de la cooperación bilateral y multilateral que ya se está llevando a cabo con los Estados árticos.,Tenemos constancia de la cooperación bilateral y multilateral que ya se está llevando a cabo con los Estados árticos.
+natural_subject,nat_null_1pl,148,europarl,tener,tenemos,null,18,Nosotros tenemos la intención de mantener nuestros esfuerzos con el apoyo de los Estados miembros y del Parlamento Europeo.,Tenemos la intención de mantener nuestros esfuerzos con el apoyo de los Estados miembros y del Parlamento Europeo.
+natural_subject,nat_null_1pl,149,europarl,tener,tenemos,null,19,Nosotros tenemos que enviar el mensaje de que nos oponemos al racismo y a la xenofobia en toda la UE.,Tenemos que enviar el mensaje de que nos oponemos al racismo y a la xenofobia en toda la UE.
+natural_subject,nat_null_1pl,150,europarl,tener,tenemos,null,10,Nosotros tenemos que transformar el trabajo no declarado en empleo regularizado.,Tenemos que transformar el trabajo no declarado en empleo regularizado.
+natural_subject,nat_null_1pl,151,leipzig_web,tener,tenemos,null,13,"Nosotros tenemos siete almacenes: Alajuela, Heredia, Calle Blancos, Escazú, Desamparados, Tres Ríos y Cartago.","Tenemos siete almacenes: Alajuela, Heredia, Calle Blancos, Escazú, Desamparados, Tres Ríos y Cartago."
+natural_subject,nat_null_1pl,152,qed,tener,tenemos,null,7,Nosotros tenemos un gran Instituto de Robótica allí.,Tenemos un gran Instituto de Robótica allí.
+natural_subject,nat_null_1pl,153,qed,tener,tenemos,null,21,"Nosotros tenemos un programa llamado Carrera hacia la cima que impulsó reformas en 46 estados alrededor del país, subiendo los parámetros, mejorando","Tenemos un programa llamado Carrera hacia la cima que impulsó reformas en 46 estados alrededor del país, subiendo los parámetros, mejorando"
+natural_subject,nat_null_1pl,154,opensubtitles,tener,tenemos,null,11,Nosotros tenemos una señal en el radar justo al sur de Islandia.,Tenemos una señal en el radar justo al sur de Islandia.
+natural_subject,nat_null_1pl,155,opensubtitles,tomar,tomaremos,null,5,Nosotros tomaremos una copa o algo.,Tomaremos una copa o algo.
+natural_subject,nat_null_1pl,156,opensubtitles,usar,usaremos,null,6,Nosotros la usaremos con el estimulador cortical.,La usaremos con el estimulador cortical.
+natural_subject,nat_null_1pl,157,leipzig_web,utilizar,utilizamos,null,7,Nosotros utilizamos materiales reciclados siempre que es posible.,Utilizamos materiales reciclados siempre que es posible.
+natural_subject,nat_null_1pl,158,opensubtitles,ver,veremos,null,7,Nosotros nos veremos como mierda después de él.,Nos veremos como mierda después de él.
+natural_subject,nat_null_1pl,159,opensubtitles,ver,vimos,null,9,Nosotros te vimos en el periódico bailando con una viejita.,Te vimos en el periódico bailando con una viejita.
+natural_subject,nat_null_1pl,160,europarl,votar,votamos,null,13,"Nosotros votamos en contra de un aumento de personal en él, porque somos coherentes.","Votamos en contra de un aumento de personal en él, porque somos coherentes."
+natural_subject,nat_null_1pl,161,qed,ír,íbamos,null,9,Nosotros íbamos a Magrathea y nuestra nave nos trajo aquí.,Íbamos a Magrathea y nuestra nave nos trajo aquí.
