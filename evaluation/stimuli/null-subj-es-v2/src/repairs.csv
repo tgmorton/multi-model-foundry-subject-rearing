@@ -1,0 +1,24 @@
+category,condition,item_id,problem,old_status1,new_status1,new_status0
+embedded_drop,emb_coref,7,queísmo: insistir takes 'en que',sofía insiste que ella cerró la puerta .,sofía insiste en que ella cerró la puerta .,sofía insiste en que cerró la puerta .
+embedded_drop,emb_coref,23,queísmo: insistir takes 'en que',clara insiste que ella quiere competir .,clara insiste en que ella quiere competir .,clara insiste en que quiere competir .
+embedded_drop,emb_coref,14,esperar + subjunctive blocks coreference with the matrix subject in both versions,óscar espera que él termine para el viernes .,óscar cree que él terminará para el viernes .,óscar cree que terminará para el viernes .
+embedded_drop,emb_coref,24,esperar + subjunctive blocks coreference with the matrix subject in both versions,marco espera que él atraiga a muchos clientes .,marco cree que él atraerá a muchos clientes .,marco cree que atraerá a muchos clientes .
+embedded_drop,emb_coref,1,'ama hornear' is a calque of 'loves baking',ana dice que ella ama hornear .,ana dice que ella disfruta horneando .,ana dice que disfruta horneando .
+extraction,ext_subj,8,"esperar que + future indicative (needs subjunctive; with subjunctive, que can be omitted in formal writing, so change the verb)",¿ quién esperas que visitará la clase ?,¿ quién supones que visitará la clase ?,¿ quién supones visitará la clase ?
+extraction,ext_obj,8,same,¿ qué esperas que el juez decidirá ?,¿ qué supones que el juez decidirá ?,¿ qué supones el juez decidirá ?
+extraction,ext_subj,16,same,¿ qué cocinero esperas que preparará la cena ?,¿ qué cocinero imaginas que preparará la cena ?,¿ qué cocinero imaginas preparará la cena ?
+extraction,ext_obj,16,same,¿ qué plato esperas que el cocinero preparará ?,¿ qué plato imaginas que el cocinero preparará ?,¿ qué plato imaginas el cocinero preparará ?
+expletive,expl_seems,24,'aparece que' is not Spanish for 'it appears that',ello aparece que el puente necesita arreglo .,ello resulta que el puente necesita arreglo .,resulta que el puente necesita arreglo .
+control,obj_control,41,decir + object + infinitive is not standard,daniel dijo a sara ella traer las llaves .,daniel ordenó a sara ella traer las llaves .,daniel ordenó a sara traer las llaves .
+control,obj_control,25,"'urgió al paciente descansar': rare verb, missing 'a'",el médico urgió al paciente él descansar .,el médico aconsejó al paciente él descansar .,el médico aconsejó al paciente descansar .
+control,subj_control,12,'falló en llegar' is a calque of 'failed to arrive',david falló en él llegar a tiempo .,david no logró él llegar a tiempo .,david no logró llegar a tiempo .
+conjunction,conj_shift,22,'pidió a la barista y …' lacks an object,pablo pidió a la barista y ella calentó la leche con cuidado .,pablo llamó a la barista y ella calentó la leche con cuidado .,pablo llamó a la barista y calentó la leche con cuidado .
+expletive,expl_be,7,weather calque,ello resulta más frío a cada hora .,ello hace más frío a cada hora .,hace más frío a cada hora .
+expletive,expl_be,11,'sigue difícil' needs 'siendo',ello sigue difícil terminar a tiempo .,ello sigue siendo difícil terminar a tiempo .,sigue siendo difícil terminar a tiempo .
+expletive,expl_be,12,'sigue peligroso' needs 'siendo',ello sigue peligroso para los conductores nuevos .,ello sigue siendo peligroso para los conductores nuevos .,sigue siendo peligroso para los conductores nuevos .
+expletive,expl_be,13,weather calque,ello queda cálido durante toda la noche .,ello hace calor durante toda la noche .,hace calor durante toda la noche .
+expletive,expl_be,14,weather calque,ello queda frío cada invierno .,ello hace frío cada invierno .,hace frío cada invierno .
+expletive,expl_be,15,weather calque,ello queda oscuro incluso al mediodía .,ello está oscuro incluso al mediodía .,está oscuro incluso al mediodía .
+expletive,expl_be,16,weather calque,ello se puso ventoso por la tarde .,ello hizo viento por la tarde .,hizo viento por la tarde .
+expletive,expl_be,17,calque of 'it got noisy',ello se puso ruidoso cerca de la canción final .,ello hubo mucho ruido cerca de la canción final .,hubo mucho ruido cerca de la canción final .
+expletive,expl_be,18,weather calque,ello se puso caluroso dentro del cuarto pequeño .,ello hizo calor dentro del cuarto pequeño .,hizo calor dentro del cuarto pequeño .

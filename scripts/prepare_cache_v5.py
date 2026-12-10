@@ -10,6 +10,12 @@ prepare_cache_for_cell.py but cell-per-index instead of
 Required env:
     CELLS_FILE             path to the slug list (one per line)
     JOB_COMPLETION_INDEX   set by K8s Indexed Job
+
+Optional env:
+    CORPUS_LANG            language directory under data/manipulations/
+                           (default en). With es, also pass the Spanish
+                           BASE_CONFIG and TOKENIZER_DIR.
+    BASE_CONFIG, TOKENIZER_DIR, TOKENIZER_TYPE   see below
 """
 
 from __future__ import annotations
@@ -32,7 +38,8 @@ def main() -> None:
     if idx >= len(cells):
         sys.exit(f"FATAL: idx={idx} out of range ({len(cells)} cells)")
     slug = cells[idx]
-    corpus = f"data/manipulations/en/{slug}/"
+    lang = os.environ.get("CORPUS_LANG", "en")
+    corpus = f"data/manipulations/{lang}/{slug}/"
     if not (REPO_ROOT / corpus).exists():
         sys.exit(f"FATAL: corpus missing: {corpus} — compose first")
 

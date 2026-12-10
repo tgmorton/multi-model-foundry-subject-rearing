@@ -366,6 +366,10 @@ def main():
               "When set, this takes precedence over --stimuli_dir."),
     )
     ap.add_argument("--expected_stimuli_manifest_sha256")
+    ap.add_argument("--unvetted_stimuli", action="store_true",
+                    help="Let a non-legacy benchmark read the plain --stimuli_dir, which has no vetted manifest. "
+                         "Accepted only for a benchmark whose name ends in _provisional (the Spanish staging "
+                         "set), so unvetted results cannot land under a vetted benchmark's key.")
     ap.add_argument("--output_root", default="/mnt/data/eval_v2/null_subj_v2")
     ap.add_argument(
         "--benchmark",
@@ -492,8 +496,11 @@ def main():
         matched_condition = _SHORT2LONG[m.group(1)] if m else condition
         stimuli_dir = matched_root / matched_condition / lang
     else:
-        if args.benchmark != DEFAULT_BENCHMARK:
-            raise SystemExit("non-legacy benchmark requires --matched_stimuli_root")
+        provisional = (args.unvetted_stimuli
+                       and args.benchmark.split("__")[0].endswith("_provisional"))
+        if args.benchmark != DEFAULT_BENCHMARK and not provisional:
+            raise SystemExit("non-legacy benchmark requires --matched_stimuli_root "
+                             "(or --unvetted_stimuli with a *_provisional benchmark)")
         stimuli_dir = Path(args.stimuli_dir, lang)
     stimuli_paths = sorted(stimuli_dir.glob("*.csv"))
 

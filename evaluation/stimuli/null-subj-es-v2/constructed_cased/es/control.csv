@@ -1,0 +1,97 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,control,subj_control,1,Marco necesitaba ayuda con el proyecto.,Marco intentó él pedir ayuda.,pedir,3,es,marco,claude-opus-4.7
+1,control,subj_control,0,Marco necesitaba ayuda con el proyecto.,Marco intentó pedir ayuda.,pedir,2,es,marco,claude-opus-4.7
+2,control,subj_control,1,Ana trabajó en el rompecabezas durante horas.,Ana logró ella terminar el rompecabezas.,terminar,3,es,ana,claude-opus-4.7
+2,control,subj_control,0,Ana trabajó en el rompecabezas durante horas.,Ana logró terminar el rompecabezas.,terminar,2,es,ana,claude-opus-4.7
+3,control,subj_control,1,La reunión se puso muy tensa.,Sara rehusó ella hablar en la reunión.,hablar,3,es,sara,claude-opus-4.7
+3,control,subj_control,0,La reunión se puso muy tensa.,Sara rehusó hablar en la reunión.,hablar,2,es,sara,claude-opus-4.7
+4,control,subj_control,1,La casa vieja tenía una puerta pesada.,Elena procuró ella abrir la puerta pesada.,abrir,3,es,elena,claude-opus-4.7
+4,control,subj_control,0,La casa vieja tenía una puerta pesada.,Elena procuró abrir la puerta pesada.,abrir,2,es,elena,claude-opus-4.7
+5,control,subj_control,1,La carrera era muy competitiva.,Daniel esperó él ganar la carrera.,ganar,3,es,daniel,claude-opus-4.7
+5,control,subj_control,0,La carrera era muy competitiva.,Daniel esperó ganar la carrera.,ganar,2,es,daniel,claude-opus-4.7
+6,control,subj_control,1,El museo tenía una nueva exposición.,Pablo planeó él visitar el museo.,visitar,3,es,pablo,claude-opus-4.7
+6,control,subj_control,0,El museo tenía una nueva exposición.,Pablo planeó visitar el museo.,visitar,2,es,pablo,claude-opus-4.7
+7,control,subj_control,1,El programa aceptaba estudiantes internacionales.,Lucía decidió ella estudiar fuera.,estudiar,3,es,lucia,claude-opus-4.7
+7,control,subj_control,0,El programa aceptaba estudiantes internacionales.,Lucía decidió estudiar fuera.,estudiar,2,es,lucia,claude-opus-4.7
+8,control,subj_control,1,La cena se retrasaba mucho.,Marta pretendió ella salir antes de la cena.,salir,3,es,marta,claude-opus-4.7
+8,control,subj_control,0,La cena se retrasaba mucho.,Marta pretendió salir antes de la cena.,salir,2,es,marta,claude-opus-4.7
+9,control,subj_control,1,El equipo necesitaba otro jugador.,Clara aceptó ella unirse al equipo.,unirse,3,es,clara,claude-opus-4.7
+9,control,subj_control,0,El equipo necesitaba otro jugador.,Clara aceptó unirse al equipo.,unirse,2,es,clara,claude-opus-4.7
+10,control,subj_control,1,El sofá parecía muy cómodo.,Lucas fingió él dormir en el sofá.,dormir,3,es,lucas,claude-opus-4.7
+10,control,subj_control,0,El sofá parecía muy cómodo.,Lucas fingió dormir en el sofá.,dormir,2,es,lucas,claude-opus-4.7
+11,control,subj_control,1,La habitación estaba completamente oscura.,Sofía dudó en ella entrar en el cuarto oscuro.,entrar,4,es,sofia,claude-opus-4.7
+11,control,subj_control,0,La habitación estaba completamente oscura.,Sofía dudó en entrar en el cuarto oscuro.,entrar,3,es,sofia,claude-opus-4.7
+12,control,subj_control,1,El tren iba adelantado hoy.,David no logró él llegar a tiempo.,llegar,4,es,david,claude-fable-5-2
+12,control,subj_control,0,El tren iba adelantado hoy.,David no logró llegar a tiempo.,llegar,3,es,david,claude-fable-5-2
+13,control,subj_control,1,El tiempo empeoraba.,Óscar se ofreció a él llevarnos a casa.,llevarnos,5,es,oscar,claude-opus-4.7
+13,control,subj_control,0,El tiempo empeoraba.,Óscar se ofreció a llevarnos a casa.,llevarnos,4,es,oscar,claude-opus-4.7
+14,control,subj_control,1,Su jefe ignoraba sus quejas.,Mario amenazó con él dejar el trabajo.,dejar,4,es,mario,claude-opus-4.7
+14,control,subj_control,0,Su jefe ignoraba sus quejas.,Mario amenazó con dejar el trabajo.,dejar,3,es,mario,claude-opus-4.7
+15,control,subj_control,1,La piscina estaba templada y poco profunda.,Ana aprendió a ella nadar el verano pasado.,nadar,4,es,ana,claude-opus-4.7
+15,control,subj_control,0,La piscina estaba templada y poco profunda.,Ana aprendió a nadar el verano pasado.,nadar,3,es,ana,claude-opus-4.7
+16,control,subj_control,1,La silla era vieja y tambaleante.,Marco trató de él arreglar la silla rota.,arreglar,4,es,marco,claude-opus-4.7
+16,control,subj_control,0,La silla era vieja y tambaleante.,Marco trató de arreglar la silla rota.,arreglar,3,es,marco,claude-opus-4.7
+17,control,subj_control,1,El horario estaba apretado hoy.,Sara consiguió ella coger el último autobús.,coger,3,es,sara,claude-opus-4.7
+17,control,subj_control,0,El horario estaba apretado hoy.,Sara consiguió coger el último autobús.,coger,2,es,sara,claude-opus-4.7
+18,control,subj_control,1,La carta exigía una respuesta.,Elena rechazó ella firmar la carta.,firmar,3,es,elena,claude-opus-4.7
+18,control,subj_control,0,La carta exigía una respuesta.,Elena rechazó firmar la carta.,firmar,2,es,elena,claude-opus-4.7
+19,control,subj_control,1,La caja era pesada y torpe.,Daniel se esforzó por él levantar la caja.,levantar,5,es,daniel,claude-opus-4.7
+19,control,subj_control,0,La caja era pesada y torpe.,Daniel se esforzó por levantar la caja.,levantar,4,es,daniel,claude-opus-4.7
+20,control,subj_control,1,El cielo estaba despejado esa tarde.,Pablo deseó él ver el atardecer.,ver,3,es,pablo,claude-opus-4.7
+20,control,subj_control,0,El cielo estaba despejado esa tarde.,Pablo deseó ver el atardecer.,ver,2,es,pablo,claude-opus-4.7
+21,control,subj_control,1,La valla era vieja y desconchada.,Lucía pensó ella pintar la valla.,pintar,3,es,lucia,claude-opus-4.7
+21,control,subj_control,0,La valla era vieja y desconchada.,Lucía pensó pintar la valla.,pintar,2,es,lucia,claude-opus-4.7
+22,control,subj_control,1,Había sido una semana larga.,Marta resolvió ella llamar a su hermana.,llamar,3,es,marta,claude-opus-4.7
+22,control,subj_control,0,Había sido una semana larga.,Marta resolvió llamar a su hermana.,llamar,2,es,marta,claude-opus-4.7
+23,control,subj_control,1,La fiesta era el sábado.,Clara se propuso ella hornear un pastel.,hornear,4,es,clara,claude-opus-4.7
+23,control,subj_control,0,La fiesta era el sábado.,Clara se propuso hornear un pastel.,hornear,3,es,clara,claude-opus-4.7
+24,control,subj_control,1,Su vecino estaba muy ocupado.,Lucas prometió él ayudar a su vecino.,ayudar,3,es,lucas,claude-opus-4.7
+24,control,subj_control,0,Su vecino estaba muy ocupado.,Lucas prometió ayudar a su vecino.,ayudar,2,es,lucas,claude-opus-4.7
+25,control,obj_control,1,El paciente se sentía muy cansado hoy.,El médico aconsejó al paciente él descansar.,descansar.,6,es,,claude-fable-5-2
+25,control,obj_control,0,El paciente se sentía muy cansado hoy.,El médico aconsejó al paciente descansar.,descansar.,5,es,,claude-fable-5-2
+26,control,obj_control,1,El partido comenzaba en diez minutos.,El entrenador mandó al equipo él calentar.,calentar.,6,es,,claude-opus-4.7
+26,control,obj_control,0,El partido comenzaba en diez minutos.,El entrenador mandó al equipo calentar.,calentar.,5,es,,claude-opus-4.7
+27,control,obj_control,1,La clase estudiaba poesía.,El profesor pidió al estudiante él leer en voz alta.,leer,6,es,,claude-opus-4.7
+27,control,obj_control,0,La clase estudiaba poesía.,El profesor pidió al estudiante leer en voz alta.,leer,5,es,,claude-opus-4.7
+28,control,obj_control,1,La cena tenía verduras en el plato.,La madre persuadió al niño a él comer despacio.,comer,7,es,,claude-opus-4.7
+28,control,obj_control,0,La cena tenía verduras en el plato.,La madre persuadió al niño a comer despacio.,comer,6,es,,claude-opus-4.7
+29,control,obj_control,1,La audiencia se retrasaba.,El abogado convenció al cliente de él esperar pacientemente.,esperar,7,es,,claude-opus-4.7
+29,control,obj_control,0,La audiencia se retrasaba.,El abogado convenció al cliente de esperar pacientemente.,esperar,6,es,,claude-opus-4.7
+30,control,obj_control,1,Una tormenta se acercaba al barco.,El capitán forzó a la tripulación a ella regresar a casa.,regresar,8,es,,claude-opus-4.7
+30,control,obj_control,0,Una tormenta se acercaba al barco.,El capitán forzó a la tripulación a regresar a casa.,regresar,7,es,,claude-opus-4.7
+31,control,obj_control,1,El museo estaba casi vacío.,El guardia permitió al visitante él entrar silenciosamente.,entrar,6,es,,claude-opus-4.7
+31,control,obj_control,0,El museo estaba casi vacío.,El guardia permitió al visitante entrar silenciosamente.,entrar,5,es,,claude-opus-4.7
+32,control,obj_control,1,La sala del tribunal quedó en silencio.,El juez ordenó al testigo él hablar claramente.,hablar,6,es,,claude-opus-4.7
+32,control,obj_control,0,La sala del tribunal quedó en silencio.,El juez ordenó al testigo hablar claramente.,hablar,5,es,,claude-opus-4.7
+33,control,obj_control,1,La sala estaba calurosa esa tarde.,La enfermera instó al chico a él beber agua.,beber,7,es,,claude-opus-4.7
+33,control,obj_control,0,La sala estaba calurosa esa tarde.,La enfermera instó al chico a beber agua.,beber,6,es,,claude-opus-4.7
+34,control,obj_control,1,La pista estaba fría y dura.,El entrenador aconsejó al corredor él estirar primero.,estirar,6,es,,claude-opus-4.7
+34,control,obj_control,0,La pista estaba fría y dura.,El entrenador aconsejó al corredor estirar primero.,estirar,5,es,,claude-opus-4.7
+35,control,obj_control,1,El examen la ponía nerviosa.,El padre animó a la chica a ella intentar de nuevo.,intentar,8,es,,claude-opus-4.7
+35,control,obj_control,0,El examen la ponía nerviosa.,El padre animó a la chica a intentar de nuevo.,intentar,7,es,,claude-opus-4.7
+36,control,obj_control,1,La carretera estaba helada y peligrosa.,El policía exhortó al conductor a él reducir la velocidad.,reducir,7,es,,claude-opus-4.7
+36,control,obj_control,0,La carretera estaba helada y peligrosa.,El policía exhortó al conductor a reducir la velocidad.,reducir,6,es,,claude-opus-4.7
+37,control,obj_control,1,El turno terminaba temprano ese día.,El jefe dejó al trabajador él salir temprano.,salir,6,es,,claude-opus-4.7
+37,control,obj_control,0,El turno terminaba temprano ese día.,El jefe dejó al trabajador salir temprano.,salir,5,es,,claude-opus-4.7
+38,control,obj_control,1,El salón estaba caliente.,El anfitrión invitó al invitado a él sentarse.,sentarse.,7,es,,claude-opus-4.7
+38,control,obj_control,0,El salón estaba caliente.,El anfitrión invitó al invitado a sentarse.,sentarse.,6,es,,claude-opus-4.7
+39,control,obj_control,1,El estudio tenía lienzos nuevos.,El mentor enseñó al artista a él dibujar círculos.,dibujar,7,es,,claude-opus-4.7
+39,control,obj_control,0,El estudio tenía lienzos nuevos.,El mentor enseñó al artista a dibujar círculos.,dibujar,6,es,,claude-opus-4.7
+40,control,obj_control,1,Marco llegaba tarde otra vez.,Ana apremió a Marco a él apurarse.,apurarse.,6,es,ana;marco,claude-opus-4.7
+40,control,obj_control,0,Marco llegaba tarde otra vez.,Ana apremió a Marco a apurarse.,apurarse.,5,es,ana;marco,claude-opus-4.7
+41,control,obj_control,1,Las llaves estaban en la encimera.,Daniel ordenó a Sara ella traer las llaves.,traer,5,es,daniel;sara,claude-fable-5-2
+41,control,obj_control,0,Las llaves estaban en la encimera.,Daniel ordenó a Sara traer las llaves.,traer,4,es,daniel;sara,claude-fable-5-2
+42,control,obj_control,1,El viento se hacía más fuerte.,Elena rogó a Pablo él cerrar la ventana.,cerrar,5,es,elena;pablo,claude-opus-4.7
+42,control,obj_control,0,El viento se hacía más fuerte.,Elena rogó a Pablo cerrar la ventana.,cerrar,4,es,elena;pablo,claude-opus-4.7
+43,control,obj_control,1,El público quería más música.,Lucía persuadió a David a él cantar una canción.,cantar,6,es,lucia;david,claude-opus-4.7
+43,control,obj_control,0,El público quería más música.,Lucía persuadió a David a cantar una canción.,cantar,5,es,lucia;david,claude-opus-4.7
+44,control,obj_control,1,La fiesta apenas empezaba.,Marta convenció a Lucas de él quedarse más tiempo.,quedarse,6,es,marta;lucas,claude-opus-4.7
+44,control,obj_control,0,La fiesta apenas empezaba.,Marta convenció a Lucas de quedarse más tiempo.,quedarse,5,es,marta;lucas,claude-opus-4.7
+45,control,obj_control,1,La discusión había ido demasiado lejos.,Óscar forzó a Clara a ella disculparse públicamente.,disculparse,6,es,oscar;clara,claude-opus-4.7
+45,control,obj_control,0,La discusión había ido demasiado lejos.,Óscar forzó a Clara a disculparse públicamente.,disculparse,5,es,oscar;clara,claude-opus-4.7
+46,control,obj_control,1,El libro era muy raro.,Mario permitió a Sofía ella tomarlo prestado.,tomarlo,5,es,mario;sofia,claude-opus-4.7
+46,control,obj_control,0,El libro era muy raro.,Mario permitió a Sofía tomarlo prestado.,tomarlo,4,es,mario;sofia,claude-opus-4.7
+47,control,obj_control,1,La cocina era un desastre.,Ana ordenó a Daniel él limpiar el desastre.,limpiar,5,es,ana;daniel,claude-opus-4.7
+47,control,obj_control,0,La cocina era un desastre.,Ana ordenó a Daniel limpiar el desastre.,limpiar,4,es,ana;daniel,claude-opus-4.7
+48,control,obj_control,1,El viaje empezaba temprano mañana.,Sara pidió a Mario él preparar un almuerzo.,preparar,5,es,sara;mario,claude-opus-4.7
+48,control,obj_control,0,El viaje empezaba temprano mañana.,Sara pidió a Mario preparar un almuerzo.,preparar,4,es,sara;mario,claude-opus-4.7

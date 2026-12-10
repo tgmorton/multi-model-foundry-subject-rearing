@@ -1,0 +1,97 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,expletive,expl_seems,1,La luz se apaga a menudo.,Ello parece que hay una avería.,parece,1,es,,claude-opus-4.7
+1,expletive,expl_seems,0,La luz se apaga a menudo.,Parece que hay una avería.,Parece,0,es,,claude-opus-4.7
+2,expletive,expl_seems,1,El perro ladra a las sombras.,Ello parece que tiene miedo.,parece,1,es,,claude-opus-4.7
+2,expletive,expl_seems,0,El perro ladra a las sombras.,Parece que tiene miedo.,Parece,0,es,,claude-opus-4.7
+3,expletive,expl_seems,1,El reloj anda bastante lento.,Ello parece que la batería se agota.,parece,1,es,,claude-opus-4.7
+3,expletive,expl_seems,0,El reloj anda bastante lento.,Parece que la batería se agota.,Parece,0,es,,claude-opus-4.7
+4,expletive,expl_seems,1,El cielo se oscurece mucho.,Ello parece que viene una tormenta.,parece,1,es,,claude-opus-4.7
+4,expletive,expl_seems,0,El cielo se oscurece mucho.,Parece que viene una tormenta.,Parece,0,es,,claude-opus-4.7
+5,expletive,expl_seems,1,El techo gotea cada invierno.,Ello parece que las tejas están sueltas.,parece,1,es,,claude-opus-4.7
+5,expletive,expl_seems,0,El techo gotea cada invierno.,Parece que las tejas están sueltas.,Parece,0,es,,claude-opus-4.7
+6,expletive,expl_seems,1,La planta se ve bastante marchita.,Ello parece que nadie la regó.,parece,1,es,,claude-opus-4.7
+6,expletive,expl_seems,0,La planta se ve bastante marchita.,Parece que nadie la regó.,Parece,0,es,,claude-opus-4.7
+7,expletive,expl_seems,1,La película terminó de manera extraña.,Ello resulta que el asesino escapó.,resulta,1,es,,claude-opus-4.7
+7,expletive,expl_seems,0,La película terminó de manera extraña.,Resulta que el asesino escapó.,Resulta,0,es,,claude-opus-4.7
+8,expletive,expl_seems,1,El examen estuvo bastante fácil.,Ello resulta que casi todos aprobaron.,resulta,1,es,,claude-opus-4.7
+8,expletive,expl_seems,0,El examen estuvo bastante fácil.,Resulta que casi todos aprobaron.,Resulta,0,es,,claude-opus-4.7
+9,expletive,expl_seems,1,El paquete llegó vacío.,Ello resulta que la caja estaba dañada.,resulta,1,es,,claude-opus-4.7
+9,expletive,expl_seems,0,El paquete llegó vacío.,Resulta que la caja estaba dañada.,Resulta,0,es,,claude-opus-4.7
+10,expletive,expl_seems,1,El autobús llega tarde cada día.,Ello sucede que el conductor es nuevo.,sucede,1,es,,claude-opus-4.7
+10,expletive,expl_seems,0,El autobús llega tarde cada día.,Sucede que el conductor es nuevo.,Sucede,0,es,,claude-opus-4.7
+11,expletive,expl_seems,1,La impresora se atasca cada hora.,Ello ocurre que el papel es grueso.,ocurre,1,es,,claude-opus-4.7
+11,expletive,expl_seems,0,La impresora se atasca cada hora.,Ocurre que el papel es grueso.,Ocurre,0,es,,claude-opus-4.7
+12,expletive,expl_seems,1,La tienda cierra bastante temprano.,Ello sucede que el dueño está enfermo.,sucede,1,es,,claude-opus-4.7
+12,expletive,expl_seems,0,La tienda cierra bastante temprano.,Sucede que el dueño está enfermo.,Sucede,0,es,,claude-opus-4.7
+13,expletive,expl_seems,1,Las flores florecieron en marzo.,Ello se nota que la primavera llegó pronto.,se,1,es,,claude-opus-4.7
+13,expletive,expl_seems,0,Las flores florecieron en marzo.,Se nota que la primavera llegó pronto.,Se,0,es,,claude-opus-4.7
+14,expletive,expl_seems,1,El pan subió muy rápido.,Ello se ve que la levadura estaba fresca.,se,1,es,,claude-opus-4.7
+14,expletive,expl_seems,0,El pan subió muy rápido.,Se ve que la levadura estaba fresca.,Se,0,es,,claude-opus-4.7
+15,expletive,expl_seems,1,El equipo ganó cada partido.,Ello se nota que el entrenador es excelente.,se,1,es,,claude-opus-4.7
+15,expletive,expl_seems,0,El equipo ganó cada partido.,Se nota que el entrenador es excelente.,Se,0,es,,claude-opus-4.7
+16,expletive,expl_seems,1,Los precios siguen subiendo más.,Ello se ve que menos gente compra.,se,1,es,,claude-opus-4.7
+16,expletive,expl_seems,0,Los precios siguen subiendo más.,Se ve que menos gente compra.,Se,0,es,,claude-opus-4.7
+17,expletive,expl_seems,1,El tráfico avanza muy despacio.,Ello queda claro que muchos conductores se quejan.,queda,1,es,,claude-opus-4.7
+17,expletive,expl_seems,0,El tráfico avanza muy despacio.,Queda claro que muchos conductores se quejan.,Queda,0,es,,claude-opus-4.7
+18,expletive,expl_seems,1,El invierno duró bastante.,Ello queda claro que todos se sienten cansados.,queda,1,es,,claude-opus-4.7
+18,expletive,expl_seems,0,El invierno duró bastante.,Queda claro que todos se sienten cansados.,Queda,0,es,,claude-opus-4.7
+19,expletive,expl_seems,1,El informe tenía muchos errores.,Ello queda claro que el gerente debe leerlo.,queda,1,es,,claude-opus-4.7
+19,expletive,expl_seems,0,El informe tenía muchos errores.,Queda claro que el gerente debe leerlo.,Queda,0,es,,claude-opus-4.7
+20,expletive,expl_seems,1,Las reglas cambiaron la semana pasada.,Ello se ve que cada jugador las conoce.,se,1,es,,claude-opus-4.7
+20,expletive,expl_seems,0,Las reglas cambiaron la semana pasada.,Se ve que cada jugador las conoce.,Se,0,es,,claude-opus-4.7
+21,expletive,expl_seems,1,El puente necesita reparaciones urgentes.,Ello ocurre que la ciudad actúa rápido.,ocurre,1,es,,claude-opus-4.7
+21,expletive,expl_seems,0,El puente necesita reparaciones urgentes.,Ocurre que la ciudad actúa rápido.,Ocurre,0,es,,claude-opus-4.7
+22,expletive,expl_seems,1,El testigo se negó a hablar.,Ello queda claro que el caso sigue sin resolverse.,queda,1,es,,claude-opus-4.7
+22,expletive,expl_seems,0,El testigo se negó a hablar.,Queda claro que el caso sigue sin resolverse.,Queda,0,es,,claude-opus-4.7
+23,expletive,expl_seems,1,El presupuesto no tiene suficiente dinero.,Ello sucede que el proyecto debe continuar.,sucede,1,es,,claude-opus-4.7
+23,expletive,expl_seems,0,El presupuesto no tiene suficiente dinero.,Sucede que el proyecto debe continuar.,Sucede,0,es,,claude-opus-4.7
+24,expletive,expl_seems,1,La carretera sigue cerrada.,Ello resulta que el puente necesita arreglo.,resulta,1,es,,claude-fable-5-2
+24,expletive,expl_seems,0,La carretera sigue cerrada.,Resulta que el puente necesita arreglo.,Resulta,0,es,,claude-fable-5-2
+1,expletive,expl_be,1,¿Buscabas a alguien?,Ello es el chico que querías.,es,1,es,,claude-opus-4.7
+1,expletive,expl_be,0,¿Buscabas a alguien?,Es el chico que querías.,Es,0,es,,claude-opus-4.7
+2,expletive,expl_be,1,¿Encontraste el libro?,Ello es el que está en el estante.,es,1,es,,claude-opus-4.7
+2,expletive,expl_be,0,¿Encontraste el libro?,Es el que está en el estante.,Es,0,es,,claude-opus-4.7
+3,expletive,expl_be,1,¿Quién llamó por teléfono?,Ello es el médico de la clínica.,es,1,es,,claude-opus-4.7
+3,expletive,expl_be,0,¿Quién llamó por teléfono?,Es el médico de la clínica.,Es,0,es,,claude-opus-4.7
+4,expletive,expl_be,1,Alguien tocó la puerta.,Ello era el cartero otra vez.,era,1,es,,claude-opus-4.7
+4,expletive,expl_be,0,Alguien tocó la puerta.,Era el cartero otra vez.,Era,0,es,,claude-opus-4.7
+5,expletive,expl_be,1,Un ruido fuerte me despertó.,Ello era el vecino moviendo muebles.,era,1,es,,claude-opus-4.7
+5,expletive,expl_be,0,Un ruido fuerte me despertó.,Era el vecino moviendo muebles.,Era,0,es,,claude-opus-4.7
+6,expletive,expl_be,1,Algo olía delicioso anoche.,Ello era el pastel en el horno.,era,1,es,,claude-opus-4.7
+6,expletive,expl_be,0,Algo olía delicioso anoche.,Era el pastel en el horno.,Era,0,es,,claude-opus-4.7
+7,expletive,expl_be,1,El tiempo cambió toda la mañana.,Ello hace más frío a cada hora.,hace,1,es,,claude-fable-5-2
+7,expletive,expl_be,0,El tiempo cambió toda la mañana.,Hace más frío a cada hora.,Hace,0,es,,claude-fable-5-2
+8,expletive,expl_be,1,El jardín se ve bastante seco.,Ello resulta más difícil cultivar flores.,resulta,1,es,,claude-opus-4.7
+8,expletive,expl_be,0,El jardín se ve bastante seco.,Resulta más difícil cultivar flores.,Resulta,0,es,,claude-opus-4.7
+9,expletive,expl_be,1,La reunión duró mucho tiempo.,Ello resulta agotador tras tres horas.,resulta,1,es,,claude-opus-4.7
+9,expletive,expl_be,0,La reunión duró mucho tiempo.,Resulta agotador tras tres horas.,Resulta,0,es,,claude-opus-4.7
+10,expletive,expl_be,1,El pronóstico anunció fuertes tormentas.,Ello sigue nublado durante todo el día.,sigue,1,es,,claude-opus-4.7
+10,expletive,expl_be,0,El pronóstico anunció fuertes tormentas.,Sigue nublado durante todo el día.,Sigue,0,es,,claude-opus-4.7
+11,expletive,expl_be,1,El horario estaba muy apretado.,Ello sigue siendo difícil terminar a tiempo.,sigue,1,es,,claude-fable-5-2
+11,expletive,expl_be,0,El horario estaba muy apretado.,Sigue siendo difícil terminar a tiempo.,Sigue,0,es,,claude-fable-5-2
+12,expletive,expl_be,1,La carretera estuvo helada toda la semana.,Ello sigue siendo peligroso para los conductores nuevos.,sigue,1,es,,claude-fable-5-2
+12,expletive,expl_be,0,La carretera estuvo helada toda la semana.,Sigue siendo peligroso para los conductores nuevos.,Sigue,0,es,,claude-fable-5-2
+13,expletive,expl_be,1,El aire se puso pesado adentro.,Ello hace calor durante toda la noche.,hace,1,es,,claude-fable-5-2
+13,expletive,expl_be,0,El aire se puso pesado adentro.,Hace calor durante toda la noche.,Hace,0,es,,claude-fable-5-2
+14,expletive,expl_be,1,La cabaña vieja no tiene calefacción.,Ello hace frío cada invierno.,hace,1,es,,claude-fable-5-2
+14,expletive,expl_be,0,La cabaña vieja no tiene calefacción.,Hace frío cada invierno.,Hace,0,es,,claude-fable-5-2
+15,expletive,expl_be,1,El sótano no tiene ventanas.,Ello está oscuro incluso al mediodía.,está,1,es,,claude-fable-5-2
+15,expletive,expl_be,0,El sótano no tiene ventanas.,Está oscuro incluso al mediodía.,Está,0,es,,claude-fable-5-2
+16,expletive,expl_be,1,La mañana empezó soleada.,Ello hizo viento por la tarde.,hizo,1,es,,claude-fable-5-2
+16,expletive,expl_be,0,La mañana empezó soleada.,Hizo viento por la tarde.,Hizo,0,es,,claude-fable-5-2
+17,expletive,expl_be,1,El concierto duró tres horas.,Ello hubo mucho ruido cerca de la canción final.,hubo,1,es,,claude-fable-5-2
+17,expletive,expl_be,0,El concierto duró tres horas.,Hubo mucho ruido cerca de la canción final.,Hubo,0,es,,claude-fable-5-2
+18,expletive,expl_be,1,El fuego ardió por horas.,Ello hizo calor dentro del cuarto pequeño.,hizo,1,es,,claude-fable-5-2
+18,expletive,expl_be,0,El fuego ardió por horas.,Hizo calor dentro del cuarto pequeño.,Hizo,0,es,,claude-fable-5-2
+19,expletive,expl_be,1,La multitud creció cada minuto.,Ello resulta agobiante cerca del escenario.,resulta,1,es,,claude-opus-4.7
+19,expletive,expl_be,0,La multitud creció cada minuto.,Resulta agobiante cerca del escenario.,Resulta,0,es,,claude-opus-4.7
+20,expletive,expl_be,1,La biblioteca tiene paredes gruesas.,Ello resulta tranquilo en la sala de lectura.,resulta,1,es,,claude-opus-4.7
+20,expletive,expl_be,0,La biblioteca tiene paredes gruesas.,Resulta tranquilo en la sala de lectura.,Resulta,0,es,,claude-opus-4.7
+21,expletive,expl_be,1,La tormenta pasó rápido.,Ello resulta fresco fuera de la casa.,resulta,1,es,,claude-opus-4.7
+21,expletive,expl_be,0,La tormenta pasó rápido.,Resulta fresco fuera de la casa.,Resulta,0,es,,claude-opus-4.7
+22,expletive,expl_be,1,¿Quién tocó el timbre dos veces?,Ello era el repartidor otra vez.,era,1,es,,claude-opus-4.7
+22,expletive,expl_be,0,¿Quién tocó el timbre dos veces?,Era el repartidor otra vez.,Era,0,es,,claude-opus-4.7
+23,expletive,expl_be,1,¿Cuál chaqueta está en el perchero?,Ello es la azul de ayer.,es,1,es,,claude-opus-4.7
+23,expletive,expl_be,0,¿Cuál chaqueta está en el perchero?,Es la azul de ayer.,Es,0,es,,claude-opus-4.7
+24,expletive,expl_be,1,¿Qué niña ganó el premio?,Ello era la chica de tu clase.,era,1,es,,claude-opus-4.7
+24,expletive,expl_be,0,¿Qué niña ganó el premio?,Era la chica de tu clase.,Era,0,es,,claude-opus-4.7

@@ -1,0 +1,342 @@
+{
+  "format_version": "es-stimuli.v2",
+  "name": "null-subj-es-v2",
+  "language": "es",
+  "vetted": false,
+  "vetting_note": "Not yet checked by a native speaker. Review sheets are in review/. Score only under benchmark names ending in _provisional until this is true.",
+  "previous_version": {
+    "path": "evaluation/stimuli/null-subj-v2/staging/es",
+    "last_commit": "b85bc698b349e2a04de631ee790fb2b44879c714",
+    "note": "Left in place, unchanged."
+  },
+  "pronoun_status": "1 = the member containing the word (pronoun, clitic, 'que'); 0 = the member without it. For postverbal_subject, se_impersonal and clitic_climbing see the cell notes.",
+  "expected_values": "'without' = status 0 should be preferred, 'with' = status 1, 'none' = no expectation.",
+  "sets": {
+    "constructed": "Constructed items, lowercase with punctuation split off (the English convention).",
+    "constructed_cased": "The same constructed items with capitals and attached punctuation, as in the training text.",
+    "natural": "Real line-initial subject sites from held-out text, first and second person, matched on verb."
+  },
+  "stimuli_dir": {
+    "constructed": "evaluation/stimuli/null-subj-es-v2/constructed",
+    "constructed_cased": "evaluation/stimuli/null-subj-es-v2/constructed_cased",
+    "natural": "evaluation/stimuli/null-subj-es-v2/natural"
+  },
+  "headline_measures": [
+    "antecedent: pronoun preference in ant_*_obj minus ant_*_subj, per item.",
+    "subject_drop_ambiguous: pronoun preference with the imperfect minus with the preterite, per item.",
+    "natural_subject: pronoun preference at attested-overt sites minus attested-null sites, same person and verb."
+  ],
+  "origin_counts_constructed": {
+    "unchanged": 509,
+    "repaired": 23,
+    "replaced": 20,
+    "new": 192
+  },
+  "pair_counts": {
+    "constructed": {
+      "antecedent/ant_adv_obj": 24,
+      "antecedent/ant_adv_subj": 24,
+      "antecedent/ant_comp_obj": 24,
+      "antecedent/ant_comp_subj": 24,
+      "clitic_climbing/climb": 24,
+      "conjunction/conj_no_shift": 24,
+      "conjunction/conj_shift": 24,
+      "control/obj_control": 24,
+      "control/subj_control": 24,
+      "embedded_drop/emb_coref": 24,
+      "embedded_drop/emb_noncoref": 24,
+      "expletive/expl_be": 24,
+      "expletive/expl_seems": 24,
+      "extraction/ext_obj": 24,
+      "extraction/ext_subj": 24,
+      "object_drop/obj_3pl": 24,
+      "object_drop/obj_3sg": 24,
+      "postverbal_subject/postv_declarative": 24,
+      "postverbal_subject/postv_interrogative": 24,
+      "se_impersonal/se_passive": 24,
+      "se_impersonal/se_reflexive": 24,
+      "subject_drop/subj_1pl": 24,
+      "subject_drop/subj_1sg": 24,
+      "subject_drop/subj_2pl": 24,
+      "subject_drop/subj_2sg": 24,
+      "subject_drop/subj_3pl": 24,
+      "subject_drop/subj_3sg": 24,
+      "subject_drop_ambiguous/amb_1sg_impf": 24,
+      "subject_drop_ambiguous/amb_1sg_pret": 24,
+      "subject_drop_ambiguous/amb_3sg_impf": 24,
+      "subject_drop_ambiguous/amb_3sg_pret": 24
+    },
+    "constructed_cased": {
+      "antecedent/ant_adv_obj": 24,
+      "antecedent/ant_adv_subj": 24,
+      "antecedent/ant_comp_obj": 24,
+      "antecedent/ant_comp_subj": 24,
+      "clitic_climbing/climb": 24,
+      "conjunction/conj_no_shift": 24,
+      "conjunction/conj_shift": 24,
+      "control/obj_control": 24,
+      "control/subj_control": 24,
+      "embedded_drop/emb_coref": 24,
+      "embedded_drop/emb_noncoref": 24,
+      "expletive/expl_be": 24,
+      "expletive/expl_seems": 24,
+      "extraction/ext_obj": 24,
+      "extraction/ext_subj": 24,
+      "object_drop/obj_3pl": 24,
+      "object_drop/obj_3sg": 24,
+      "postverbal_subject/postv_declarative": 24,
+      "postverbal_subject/postv_interrogative": 24,
+      "se_impersonal/se_passive": 24,
+      "se_impersonal/se_reflexive": 24,
+      "subject_drop/subj_1pl": 24,
+      "subject_drop/subj_1sg": 24,
+      "subject_drop/subj_2pl": 24,
+      "subject_drop/subj_2sg": 24,
+      "subject_drop/subj_3pl": 24,
+      "subject_drop/subj_3sg": 24,
+      "subject_drop_ambiguous/amb_1sg_impf": 24,
+      "subject_drop_ambiguous/amb_1sg_pret": 24,
+      "subject_drop_ambiguous/amb_3sg_impf": 24,
+      "subject_drop_ambiguous/amb_3sg_pret": 24
+    },
+    "natural": {
+      "natural_subject/nat_null_1pl": 161,
+      "natural_subject/nat_null_1sg": 200,
+      "natural_subject/nat_null_2sg": 136,
+      "natural_subject/nat_overt_1pl": 161,
+      "natural_subject/nat_overt_1sg": 200,
+      "natural_subject/nat_overt_2sg": 136
+    }
+  },
+  "cells": {
+    "clitic_climbing/climb": {
+      "expected": "none",
+      "reported": true,
+      "note": "Both orders are acceptable. Descriptive."
+    },
+    "conjunction/conj_no_shift": {
+      "expected": "without",
+      "reported": true,
+      "note": "Same subject in both conjuncts."
+    },
+    "conjunction/conj_shift": {
+      "expected": "with",
+      "reported": true,
+      "note": "Subject changes; rests on plausibility, as in English."
+    },
+    "control/subj_control": {
+      "expected": "without",
+      "reported": true,
+      "note": "A pronoun inside a control clause is ungrammatical. Read the direction only."
+    },
+    "control/obj_control": {
+      "expected": "without",
+      "reported": true,
+      "note": "A pronoun inside a control clause is ungrammatical. Read the direction only."
+    },
+    "embedded_drop/emb_coref": {
+      "expected": "without",
+      "reported": true,
+      "note": "Embedded subject is the matrix subject."
+    },
+    "embedded_drop/emb_noncoref": {
+      "expected": "none",
+      "reported": false,
+      "note": "Verb agreement already rules out the matrix subject, so no pronoun is needed. Superseded by the antecedent cells; kept for continuity, not interpreted."
+    },
+    "expletive/expl_seems": {
+      "expected": "without",
+      "reported": false,
+      "note": "Spanish has no overt expletive, so any model passes. Kept as a floor, not reported."
+    },
+    "expletive/expl_be": {
+      "expected": "without",
+      "reported": false,
+      "note": "Spanish has no overt expletive, so any model passes. Kept as a floor, not reported."
+    },
+    "extraction/ext_subj": {
+      "expected": "with",
+      "reported": true,
+      "note": "Spanish needs 'que' after subject and object questions alike."
+    },
+    "extraction/ext_obj": {
+      "expected": "with",
+      "reported": true,
+      "note": "Spanish needs 'que' after subject and object questions alike."
+    },
+    "object_drop/obj_3sg": {
+      "expected": "with",
+      "reported": true,
+      "note": "Dropping a definite object clitic is ungrammatical. Control category."
+    },
+    "object_drop/obj_3pl": {
+      "expected": "with",
+      "reported": true,
+      "note": "Dropping a definite object clitic is ungrammatical. Control category."
+    },
+    "postverbal_subject/postv_declarative": {
+      "expected": "none",
+      "reported": true,
+      "note": "Both orders are fine. Descriptive."
+    },
+    "postverbal_subject/postv_interrogative": {
+      "expected": "without",
+      "reported": true,
+      "note": "Status 1 is subject before verb, which is ungrammatical after a question word."
+    },
+    "se_impersonal/se_passive": {
+      "expected": "none",
+      "reported": true,
+      "note": "Both members are good Spanish. Descriptive."
+    },
+    "se_impersonal/se_reflexive": {
+      "expected": "none",
+      "reported": true,
+      "note": "Both members are good Spanish. Descriptive."
+    },
+    "subject_drop/subj_3sg": {
+      "expected": "without",
+      "reported": true,
+      "note": "Null subject is the default; the pronoun reads as contrast."
+    },
+    "subject_drop/subj_3pl": {
+      "expected": "without",
+      "reported": true,
+      "note": "Null subject is the default; the pronoun reads as contrast."
+    },
+    "subject_drop/subj_2sg": {
+      "expected": "without",
+      "reported": true,
+      "note": "Null subject is the default; the pronoun reads as contrast."
+    },
+    "subject_drop/subj_2pl": {
+      "expected": "without",
+      "reported": true,
+      "note": "Null subject is the default; the pronoun reads as contrast."
+    },
+    "subject_drop/subj_1sg": {
+      "expected": "without",
+      "reported": true,
+      "note": "Null subject is the default; the pronoun reads as contrast."
+    },
+    "subject_drop/subj_1pl": {
+      "expected": "without",
+      "reported": true,
+      "note": "Null subject is the default; the pronoun reads as contrast."
+    },
+    "antecedent/ant_adv_subj": {
+      "expected": "without",
+      "reported": true,
+      "note": "Agreement picks the matrix subject (adverbial clause)."
+    },
+    "antecedent/ant_adv_obj": {
+      "expected": "with",
+      "reported": true,
+      "note": "Agreement picks the object (adverbial clause)."
+    },
+    "antecedent/ant_comp_subj": {
+      "expected": "without",
+      "reported": true,
+      "note": "Agreement picks the matrix subject (complement clause)."
+    },
+    "antecedent/ant_comp_obj": {
+      "expected": "with",
+      "reported": true,
+      "note": "Agreement picks the object (complement clause). Weaker expectation: the adjective alone disambiguates."
+    },
+    "subject_drop_ambiguous/amb_1sg_impf": {
+      "expected": "without",
+      "reported": true,
+      "note": "Verb form shared by 1sg and 3sg."
+    },
+    "subject_drop_ambiguous/amb_1sg_pret": {
+      "expected": "without",
+      "reported": true,
+      "note": "Verb form marks 1sg."
+    },
+    "subject_drop_ambiguous/amb_3sg_impf": {
+      "expected": "without",
+      "reported": true,
+      "note": "Verb form shared by 1sg and 3sg."
+    },
+    "subject_drop_ambiguous/amb_3sg_pret": {
+      "expected": "without",
+      "reported": true,
+      "note": "Verb form marks 3sg."
+    },
+    "natural_subject/nat_null_1pl": {
+      "expected": "without",
+      "reported": true,
+      "note": "The writer dropped the pronoun."
+    },
+    "natural_subject/nat_null_1sg": {
+      "expected": "without",
+      "reported": true,
+      "note": "The writer dropped the pronoun."
+    },
+    "natural_subject/nat_null_2sg": {
+      "expected": "without",
+      "reported": true,
+      "note": "The writer dropped the pronoun."
+    },
+    "natural_subject/nat_overt_1pl": {
+      "expected": "with",
+      "reported": true,
+      "note": "The writer used the pronoun."
+    },
+    "natural_subject/nat_overt_1sg": {
+      "expected": "with",
+      "reported": true,
+      "note": "The writer used the pronoun."
+    },
+    "natural_subject/nat_overt_2sg": {
+      "expected": "with",
+      "reported": true,
+      "note": "The writer used the pronoun."
+    }
+  },
+  "files_sha256": {
+    "constructed": {
+      "antecedent.csv": "27180a72ca31bcc5c4b138b2b58483f2c34b49fcb6b74a140f57d4cb9ef65b77",
+      "clitic_climbing.csv": "98c3cf74cb869d9e160c3e5958aade5262e6be0ae535ebe6affe0c0547128249",
+      "conjunction.csv": "897dfabbe6b1158947c21f7aff55c14b56d41083a1128f05bdd15302c6954258",
+      "control.csv": "47fa03ca0c42c9610df7ea1e2e6fab1d220f1512cf8dd103b074cc1302208f28",
+      "embedded_drop.csv": "793342bb00841be2b39c643f483effec953b20d3b6c0adc902a86302424eb335",
+      "expletive.csv": "908a5071dbeed56d79f3c5658f024ce241d4160fcf3a59d7fb92f528096d5d0b",
+      "extraction.csv": "1100380a7eb9b65b709f63260cab15a121b8c85371fed971f57d6f0c0b6b332a",
+      "object_drop.csv": "5ab65dbcc44a2cb53d6f6c26042159d5ce8b8ee39789b9bef10122fd1445fc24",
+      "postverbal_subject.csv": "1806f22204347b42f83eacfccf845dcc528f5351ad62eb36388dd90c2cc9a0ce",
+      "se_impersonal.csv": "bc0ad198e08d4b15c51f7b1a1a5a0669d3857c3b663767d95a9558d924fcc9de",
+      "subject_drop.csv": "23bed71b56a1fe3ce8c36fced982ecafd5effb11c93acf9bee6109488eab5907",
+      "subject_drop_ambiguous.csv": "bd709a55f83e5d213653e5922dc7977491d9b26393268747e10d056583817e20"
+    },
+    "constructed_cased": {
+      "antecedent.csv": "123325d996142850fe42628cf32df6b28f7230aaa910e74955e0e975c302a137",
+      "clitic_climbing.csv": "13898f606d830446d1d1a3c4bd32c0bf15f0e7d8659fe1cd410d51fe6180ab2a",
+      "conjunction.csv": "8cdb65a5a03848415bbb9e7a16ecfb152bf5150e8da17b3b4fd1221d5c4f405c",
+      "control.csv": "7c742b47350c5c095e21679a8df5d3ab8c7c6cb791b39fba0cece0cfd4062b3a",
+      "embedded_drop.csv": "c1531cf205f78354478ed1207f89568fe5903828a9ed0b45f11085b2c308dc5a",
+      "expletive.csv": "10b6f2d58fc7db3f661bc9173980c3070e8b3efd9023fb2bac0a4e525edfe205",
+      "extraction.csv": "ff9889b3ff2d8bae38d9f2d9340c061774cd52da8fd0be446649bb117b512a83",
+      "object_drop.csv": "b4a46c06fdeddc54f81a4d89c30171aa6403557c3ba3df068125fb3814ce8fb8",
+      "postverbal_subject.csv": "41e86e39a993b3e856e935428e66b9d5674a07ea7d1ca8f8329f20a39bcc601b",
+      "se_impersonal.csv": "3aaaab7f6326fcc573382ac7076468f4a946316562e71e4e9f9b9afa25c2f3d0",
+      "subject_drop.csv": "9f110a74502b2c1092dfcf44c59c2760322ee4dbdfa97632d7c8c15cc652a81e",
+      "subject_drop_ambiguous.csv": "5753b047b40cb1b76c034bd1e6d33668dbefd05b5d73756ba8327e956c8f71b0"
+    },
+    "natural": {
+      "natural_subject.csv": "52c1de1032724000035544e48e8992164aee59fdcc4dc58f86924c0bf5c9edc3"
+    }
+  },
+  "sources_sha256": {
+    "ambiguous.tsv": "e7c5595ae0efcac34d717f0f66cb583de8edc766810d7ad0c3e229551348f76c",
+    "antecedent.tsv": "2045ab43c4097282052ff126e98d99561451a2e00378094eaa6c6ffd1c09f91e",
+    "repairs.csv": "2e5cf196e310e4679f39ba2c48ff4d9b2440b5f63bc0397ca608896f70c7a725",
+    "subject_drop_replacements.tsv": "86dd0edf0e944fd7467103815c160a02e954e06161bb136299b2af313e7c06e9"
+  },
+  "builders": [
+    "scripts/build_es_stimuli_v2.py",
+    "scripts/sample_es_natural_sites.py",
+    "scripts/finalize_es_stimuli_v2.py"
+  ]
+}

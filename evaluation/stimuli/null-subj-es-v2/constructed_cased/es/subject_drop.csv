@@ -1,0 +1,289 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,subject_drop,subj_3sg,1,Ana ganó el premio.,Ella muestra su orgullo abiertamente.,muestra,1,es,ana,claude-opus-4.7
+1,subject_drop,subj_3sg,0,Ana ganó el premio.,Muestra su orgullo abiertamente.,Muestra,0,es,ana,claude-opus-4.7
+2,subject_drop,subj_3sg,1,Sara entró en la orquesta.,Ella practica el violín a diario.,practica,1,es,sara,claude-opus-4.7
+2,subject_drop,subj_3sg,0,Sara entró en la orquesta.,Practica el violín a diario.,Practica,0,es,sara,claude-opus-4.7
+3,subject_drop,subj_3sg,1,Elena pintó un mural enorme.,Ella firmó la esquina inferior.,firmó,1,es,elena,claude-opus-4.7
+3,subject_drop,subj_3sg,0,Elena pintó un mural enorme.,Firmó la esquina inferior.,Firmó,0,es,elena,claude-opus-4.7
+4,subject_drop,subj_3sg,1,Marta horneó un pastel de chocolate.,Ella trajo una porción a casa.,trajo,1,es,marta,claude-opus-4.7
+4,subject_drop,subj_3sg,0,Marta horneó un pastel de chocolate.,Trajo una porción a casa.,Trajo,0,es,marta,claude-opus-4.7
+5,subject_drop,subj_3sg,1,Clara terminó la novela larga.,Ella recomendó el libro a todos.,recomendó,1,es,clara,claude-opus-4.7
+5,subject_drop,subj_3sg,0,Clara terminó la novela larga.,Recomendó el libro a todos.,Recomendó,0,es,clara,claude-opus-4.7
+6,subject_drop,subj_3sg,1,Lucía perdió su cartera otra vez.,Ella llamó a cada banco local.,llamó,1,es,lucia,claude-opus-4.7
+6,subject_drop,subj_3sg,0,Lucía perdió su cartera otra vez.,Llamó a cada banco local.,Llamó,0,es,lucia,claude-opus-4.7
+7,subject_drop,subj_3sg,1,Sofía se mudó a la ciudad.,Ella encontró un apartamento pequeño.,encontró,1,es,sofia,claude-opus-4.7
+7,subject_drop,subj_3sg,0,Sofía se mudó a la ciudad.,Encontró un apartamento pequeño.,Encontró,0,es,sofia,claude-opus-4.7
+8,subject_drop,subj_3sg,1,Daniel abrió una pequeña panadería.,Él contrata tres ayudantes a tiempo parcial.,contrata,1,es,daniel,claude-opus-4.7
+8,subject_drop,subj_3sg,0,Daniel abrió una pequeña panadería.,Contrata tres ayudantes a tiempo parcial.,Contrata,0,es,daniel,claude-opus-4.7
+9,subject_drop,subj_3sg,1,Mario cogió un fuerte resfriado.,Él guardó cama todo el día.,guardó,1,es,mario,claude-opus-4.7
+9,subject_drop,subj_3sg,0,Mario cogió un fuerte resfriado.,Guardó cama todo el día.,Guardó,0,es,mario,claude-opus-4.7
+10,subject_drop,subj_3sg,1,Pablo estudió toda la noche.,Él aprobó el examen final.,aprobó,1,es,pablo,claude-opus-4.7
+10,subject_drop,subj_3sg,0,Pablo estudió toda la noche.,Aprobó el examen final.,Aprobó,0,es,pablo,claude-opus-4.7
+11,subject_drop,subj_3sg,1,Lucas entró en el equipo de debate.,Él argumenta con mucha claridad.,argumenta,1,es,lucas,claude-opus-4.7
+11,subject_drop,subj_3sg,0,Lucas entró en el equipo de debate.,Argumenta con mucha claridad.,Argumenta,0,es,lucas,claude-opus-4.7
+12,subject_drop,subj_3sg,1,Marco reservó una cabaña junto al lago.,Él invitó a sus dos primos.,invitó,1,es,marco,claude-opus-4.7
+12,subject_drop,subj_3sg,0,Marco reservó una cabaña junto al lago.,Invitó a sus dos primos.,Invitó,0,es,marco,claude-opus-4.7
+13,subject_drop,subj_3sg,1,David adoptó un cachorro pequeño.,Él llamó al perro Milo.,llamó,1,es,david,claude-opus-4.7
+13,subject_drop,subj_3sg,0,David adoptó un cachorro pequeño.,Llamó al perro Milo.,Llamó,0,es,david,claude-opus-4.7
+14,subject_drop,subj_3sg,1,Óscar aprendió a nadar este verano.,Él disfruta la piscina pública.,disfruta,1,es,oscar,claude-opus-4.7
+14,subject_drop,subj_3sg,0,Óscar aprendió a nadar este verano.,Disfruta la piscina pública.,Disfruta,0,es,oscar,claude-opus-4.7
+15,subject_drop,subj_3sg,1,La doctora revisó los análisis.,Ella llamó al paciente enseguida.,llamó,1,es,,claude-fable-5-2
+15,subject_drop,subj_3sg,0,La doctora revisó los análisis.,Llamó al paciente enseguida.,Llamó,0,es,,claude-fable-5-2
+16,subject_drop,subj_3sg,1,El cartero llegó muy temprano.,Él dejó dos paquetes grandes.,dejó,1,es,,claude-fable-5-2
+16,subject_drop,subj_3sg,0,El cartero llegó muy temprano.,Dejó dos paquetes grandes.,Dejó,0,es,,claude-fable-5-2
+17,subject_drop,subj_3sg,1,La profesora corrigió los exámenes.,Ella felicitó a toda la clase.,felicitó,1,es,,claude-fable-5-2
+17,subject_drop,subj_3sg,0,La profesora corrigió los exámenes.,Felicitó a toda la clase.,Felicitó,0,es,,claude-fable-5-2
+18,subject_drop,subj_3sg,1,El camarero trajo la cuenta.,Él olvidó las dos bebidas.,olvidó,1,es,,claude-fable-5-2
+18,subject_drop,subj_3sg,0,El camarero trajo la cuenta.,Olvidó las dos bebidas.,Olvidó,0,es,,claude-fable-5-2
+19,subject_drop,subj_3sg,1,La abogada leyó el contrato.,Ella encontró un error grave.,encontró,1,es,,claude-fable-5-2
+19,subject_drop,subj_3sg,0,La abogada leyó el contrato.,Encontró un error grave.,Encontró,0,es,,claude-fable-5-2
+20,subject_drop,subj_3sg,1,El jardinero podó los rosales.,Él regó todo el césped.,regó,1,es,,claude-fable-5-2
+20,subject_drop,subj_3sg,0,El jardinero podó los rosales.,Regó todo el césped.,Regó,0,es,,claude-fable-5-2
+21,subject_drop,subj_3sg,1,La enfermera entró en la sala.,Ella cambió las sábanas viejas.,cambió,1,es,,claude-fable-5-2
+21,subject_drop,subj_3sg,0,La enfermera entró en la sala.,Cambió las sábanas viejas.,Cambió,0,es,,claude-fable-5-2
+22,subject_drop,subj_3sg,1,El conductor frenó de golpe.,Él evitó un accidente grave.,evitó,1,es,,claude-fable-5-2
+22,subject_drop,subj_3sg,0,El conductor frenó de golpe.,Evitó un accidente grave.,Evitó,0,es,,claude-fable-5-2
+23,subject_drop,subj_3sg,1,La cocinera probó la sopa.,Ella añadió un poco de sal.,añadió,1,es,,claude-fable-5-2
+23,subject_drop,subj_3sg,0,La cocinera probó la sopa.,Añadió un poco de sal.,Añadió,0,es,,claude-fable-5-2
+24,subject_drop,subj_3sg,1,El pintor terminó el retrato.,Él firma cada cuadro con orgullo.,firma,1,es,,claude-fable-5-2
+24,subject_drop,subj_3sg,0,El pintor terminó el retrato.,Firma cada cuadro con orgullo.,Firma,0,es,,claude-fable-5-2
+1,subject_drop,subj_3pl,1,Los turistas perdieron el autobús.,Ellos llamaron a un taxi local.,llamaron,1,es,,claude-opus-4.7
+1,subject_drop,subj_3pl,0,Los turistas perdieron el autobús.,Llamaron a un taxi local.,Llamaron,0,es,,claude-opus-4.7
+2,subject_drop,subj_3pl,1,Los estudiantes terminaron el examen.,Ellos salieron del aula en silencio.,salieron,1,es,,claude-opus-4.7
+2,subject_drop,subj_3pl,0,Los estudiantes terminaron el examen.,Salieron del aula en silencio.,Salieron,0,es,,claude-opus-4.7
+3,subject_drop,subj_3pl,1,Los invitados llegaron bastante tarde.,Ellos ofrecieron disculpas al anfitrión.,ofrecieron,1,es,,claude-opus-4.7
+3,subject_drop,subj_3pl,0,Los invitados llegaron bastante tarde.,Ofrecieron disculpas al anfitrión.,Ofrecieron,0,es,,claude-opus-4.7
+4,subject_drop,subj_3pl,1,Los vecinos oyeron la alarma.,Ellos salieron corriendo al instante.,salieron,1,es,,claude-opus-4.7
+4,subject_drop,subj_3pl,0,Los vecinos oyeron la alarma.,Salieron corriendo al instante.,Salieron,0,es,,claude-opus-4.7
+5,subject_drop,subj_3pl,1,Los bailarines ensayaron durante semanas.,Ellos perfeccionaron la nueva coreografía.,perfeccionaron,1,es,,claude-opus-4.7
+5,subject_drop,subj_3pl,0,Los bailarines ensayaron durante semanas.,Perfeccionaron la nueva coreografía.,Perfeccionaron,0,es,,claude-opus-4.7
+6,subject_drop,subj_3pl,1,Los escaladores alcanzaron la cima alta.,Ellos posaron para una foto.,posaron,1,es,,claude-opus-4.7
+6,subject_drop,subj_3pl,0,Los escaladores alcanzaron la cima alta.,Posaron para una foto.,Posaron,0,es,,claude-opus-4.7
+7,subject_drop,subj_3pl,1,Los músicos afinaron sus instrumentos.,Ellos comenzaron el concierto de la tarde.,comenzaron,1,es,,claude-opus-4.7
+7,subject_drop,subj_3pl,0,Los músicos afinaron sus instrumentos.,Comenzaron el concierto de la tarde.,Comenzaron,0,es,,claude-opus-4.7
+8,subject_drop,subj_3pl,1,Los obreros repararon el tejado roto.,Ellos limpiaron todo el patio.,limpiaron,1,es,,claude-opus-4.7
+8,subject_drop,subj_3pl,0,Los obreros repararon el tejado roto.,Limpiaron todo el patio.,Limpiaron,0,es,,claude-opus-4.7
+9,subject_drop,subj_3pl,1,Los panaderos abrieron la tienda temprano.,Ellos vendieron cada barra de pan.,vendieron,1,es,,claude-opus-4.7
+9,subject_drop,subj_3pl,0,Los panaderos abrieron la tienda temprano.,Vendieron cada barra de pan.,Vendieron,0,es,,claude-opus-4.7
+10,subject_drop,subj_3pl,1,Los maestros revisaron el plan cuidadosamente.,Ellos votaron a su favor.,votaron,1,es,,claude-opus-4.7
+10,subject_drop,subj_3pl,0,Los maestros revisaron el plan cuidadosamente.,Votaron a su favor.,Votaron,0,es,,claude-opus-4.7
+11,subject_drop,subj_3pl,1,Ana y Sara prepararon una cena.,Ellas sirvieron pan caliente recién hecho.,sirvieron,1,es,ana;sara,claude-opus-4.7
+11,subject_drop,subj_3pl,0,Ana y Sara prepararon una cena.,Sirvieron pan caliente recién hecho.,Sirvieron,0,es,ana;sara,claude-opus-4.7
+12,subject_drop,subj_3pl,1,Mario y Lucas construyeron una casa del árbol.,Ellos pintaron el tejado de verde.,pintaron,1,es,mario;lucas,claude-opus-4.7
+12,subject_drop,subj_3pl,0,Mario y Lucas construyeron una casa del árbol.,Pintaron el tejado de verde.,Pintaron,0,es,mario;lucas,claude-opus-4.7
+13,subject_drop,subj_3pl,1,Elena y Clara entraron en el coro.,Ellas ensayan casi todos los domingos.,ensayan,1,es,elena;clara,claude-opus-4.7
+13,subject_drop,subj_3pl,0,Elena y Clara entraron en el coro.,Ensayan casi todos los domingos.,Ensayan,0,es,elena;clara,claude-opus-4.7
+14,subject_drop,subj_3pl,1,David y Óscar corrieron el maratón.,Ellos entrenaron durante varios meses.,entrenaron,1,es,david;oscar,claude-opus-4.7
+14,subject_drop,subj_3pl,0,David y Óscar corrieron el maratón.,Entrenaron durante varios meses.,Entrenaron,0,es,david;oscar,claude-opus-4.7
+15,subject_drop,subj_3pl,1,Las enfermeras terminaron el turno.,Ellas salieron juntas del hospital.,salieron,1,es,,claude-fable-5-2
+15,subject_drop,subj_3pl,0,Las enfermeras terminaron el turno.,Salieron juntas del hospital.,Salieron,0,es,,claude-fable-5-2
+16,subject_drop,subj_3pl,1,Los bomberos apagaron el incendio.,Ellos revisaron todo el edificio.,revisaron,1,es,,claude-fable-5-2
+16,subject_drop,subj_3pl,0,Los bomberos apagaron el incendio.,Revisaron todo el edificio.,Revisaron,0,es,,claude-fable-5-2
+17,subject_drop,subj_3pl,1,Las alumnas ganaron el concurso.,Ellas celebraron la victoria en clase.,celebraron,1,es,,claude-fable-5-2
+17,subject_drop,subj_3pl,0,Las alumnas ganaron el concurso.,Celebraron la victoria en clase.,Celebraron,0,es,,claude-fable-5-2
+18,subject_drop,subj_3pl,1,Los pescadores volvieron al puerto.,Ellos descargaron las cajas pesadas.,descargaron,1,es,,claude-fable-5-2
+18,subject_drop,subj_3pl,0,Los pescadores volvieron al puerto.,Descargaron las cajas pesadas.,Descargaron,0,es,,claude-fable-5-2
+19,subject_drop,subj_3pl,1,Las actrices ensayaron la última escena.,Ellas recibieron muchos aplausos.,recibieron,1,es,,claude-fable-5-2
+19,subject_drop,subj_3pl,0,Las actrices ensayaron la última escena.,Recibieron muchos aplausos.,Recibieron,0,es,,claude-fable-5-2
+20,subject_drop,subj_3pl,1,Los médicos estudiaron el caso.,Ellos cambiaron el tratamiento inicial.,cambiaron,1,es,,claude-fable-5-2
+20,subject_drop,subj_3pl,0,Los médicos estudiaron el caso.,Cambiaron el tratamiento inicial.,Cambiaron,0,es,,claude-fable-5-2
+21,subject_drop,subj_3pl,1,Las vecinas organizaron una fiesta.,Ellas decoraron todo el patio.,decoraron,1,es,,claude-fable-5-2
+21,subject_drop,subj_3pl,0,Las vecinas organizaron una fiesta.,Decoraron todo el patio.,Decoraron,0,es,,claude-fable-5-2
+22,subject_drop,subj_3pl,1,Los camareros recogieron las mesas.,Ellos cerraron el bar muy tarde.,cerraron,1,es,,claude-fable-5-2
+22,subject_drop,subj_3pl,0,Los camareros recogieron las mesas.,Cerraron el bar muy tarde.,Cerraron,0,es,,claude-fable-5-2
+23,subject_drop,subj_3pl,1,Las jugadoras perdieron el partido.,Ellas entrenaron más esa semana.,entrenaron,1,es,,claude-fable-5-2
+23,subject_drop,subj_3pl,0,Las jugadoras perdieron el partido.,Entrenaron más esa semana.,Entrenaron,0,es,,claude-fable-5-2
+24,subject_drop,subj_3pl,1,Los abuelos visitaron a sus nietos.,Ellos trajeron regalos para todos.,trajeron,1,es,,claude-fable-5-2
+24,subject_drop,subj_3pl,0,Los abuelos visitaron a sus nietos.,Trajeron regalos para todos.,Trajeron,0,es,,claude-fable-5-2
+1,subject_drop,subj_2sg,1,"Ana, olvidas las llaves a menudo.",Tú coges las llaves antes de salir.,coges,1,es,ana,claude-opus-4.7
+1,subject_drop,subj_2sg,0,"Ana, olvidas las llaves a menudo.",Coges las llaves antes de salir.,Coges,0,es,ana,claude-opus-4.7
+2,subject_drop,subj_2sg,1,"Sara, te saltas el desayuno cada día.",Tú necesitas una comida matinal de verdad.,necesitas,1,es,sara,claude-opus-4.7
+2,subject_drop,subj_2sg,0,"Sara, te saltas el desayuno cada día.",Necesitas una comida matinal de verdad.,Necesitas,0,es,sara,claude-opus-4.7
+3,subject_drop,subj_2sg,1,"Elena, llegas tarde al entrenamiento.",Tú desperdicias el tiempo del entrenador.,desperdicias,1,es,elena,claude-opus-4.7
+3,subject_drop,subj_2sg,0,"Elena, llegas tarde al entrenamiento.",Desperdicias el tiempo del entrenador.,Desperdicias,0,es,elena,claude-opus-4.7
+4,subject_drop,subj_2sg,1,"Marta, dejas las luces encendidas.",Tú subes nuestra factura eléctrica.,subes,1,es,marta,claude-opus-4.7
+4,subject_drop,subj_2sg,0,"Marta, dejas las luces encendidas.",Subes nuestra factura eléctrica.,Subes,0,es,marta,claude-opus-4.7
+5,subject_drop,subj_2sg,1,"Clara, olvidas responder siempre.",Tú debes un mensaje rápido.,debes,1,es,clara,claude-opus-4.7
+5,subject_drop,subj_2sg,0,"Clara, olvidas responder siempre.",Debes un mensaje rápido.,Debes,0,es,clara,claude-opus-4.7
+6,subject_drop,subj_2sg,1,"Lucía, pierdes tu paraguas a menudo.",Tú compras uno nuevo cada mes.,compras,1,es,lucia,claude-opus-4.7
+6,subject_drop,subj_2sg,0,"Lucía, pierdes tu paraguas a menudo.",Compras uno nuevo cada mes.,Compras,0,es,lucia,claude-opus-4.7
+7,subject_drop,subj_2sg,1,"Sofía, comes con mucha prisa.",Tú pierdes el verdadero sabor.,pierdes,1,es,sofia,claude-opus-4.7
+7,subject_drop,subj_2sg,0,"Sofía, comes con mucha prisa.",Pierdes el verdadero sabor.,Pierdes,0,es,sofia,claude-opus-4.7
+8,subject_drop,subj_2sg,1,"Daniel, aparcas en el sitio equivocado.",Tú bloqueas la entrada principal.,bloqueas,1,es,daniel,claude-opus-4.7
+8,subject_drop,subj_2sg,0,"Daniel, aparcas en el sitio equivocado.",Bloqueas la entrada principal.,Bloqueas,0,es,daniel,claude-opus-4.7
+9,subject_drop,subj_2sg,1,"Mario, bebes demasiado café.",Tú duermes muy poco cada noche.,duermes,1,es,mario,claude-opus-4.7
+9,subject_drop,subj_2sg,0,"Mario, bebes demasiado café.",Duermes muy poco cada noche.,Duermes,0,es,mario,claude-opus-4.7
+10,subject_drop,subj_2sg,1,"Pablo, te saltas el calentamiento.",Tú arriesgas una lesión real.,arriesgas,1,es,pablo,claude-opus-4.7
+10,subject_drop,subj_2sg,0,"Pablo, te saltas el calentamiento.",Arriesgas una lesión real.,Arriesgas,0,es,pablo,claude-opus-4.7
+11,subject_drop,subj_2sg,1,"Lucas, dejas tus libros atrás.",Tú olvidas los deberes constantemente.,olvidas,1,es,lucas,claude-opus-4.7
+11,subject_drop,subj_2sg,0,"Lucas, dejas tus libros atrás.",Olvidas los deberes constantemente.,Olvidas,0,es,lucas,claude-opus-4.7
+12,subject_drop,subj_2sg,1,"Marco, hablas durante la película.",Tú molestas a toda la fila.,molestas,1,es,marco,claude-opus-4.7
+12,subject_drop,subj_2sg,0,"Marco, hablas durante la película.",Molestas a toda la fila.,Molestas,0,es,marco,claude-opus-4.7
+13,subject_drop,subj_2sg,1,"David, interrumpes al profesor a menudo.",Tú frustras a toda la clase.,frustras,1,es,david,claude-opus-4.7
+13,subject_drop,subj_2sg,0,"David, interrumpes al profesor a menudo.",Frustras a toda la clase.,Frustras,0,es,david,claude-opus-4.7
+14,subject_drop,subj_2sg,1,"Óscar, comes antes de cenar.",Tú estropeas tu propio apetito.,estropeas,1,es,oscar,claude-opus-4.7
+14,subject_drop,subj_2sg,0,"Óscar, comes antes de cenar.",Estropeas tu propio apetito.,Estropeas,0,es,oscar,claude-opus-4.7
+15,subject_drop,subj_2sg,1,"Entrenador, exiges mucho a los jugadores.",Tú preparas al equipo para partidos duros.,preparas,1,es,,claude-opus-4.7
+15,subject_drop,subj_2sg,0,"Entrenador, exiges mucho a los jugadores.",Preparas al equipo para partidos duros.,Preparas,0,es,,claude-opus-4.7
+16,subject_drop,subj_2sg,1,"Doctor, escuchas cada preocupación.",Tú tranquilizas a los pacientes inquietos.,tranquilizas,1,es,,claude-opus-4.7
+16,subject_drop,subj_2sg,0,"Doctor, escuchas cada preocupación.",Tranquilizas a los pacientes inquietos.,Tranquilizas,0,es,,claude-opus-4.7
+17,subject_drop,subj_2sg,1,"Conductor, tomas la ruta larga.",Tú evitas el tráfico de la ciudad.,evitas,1,es,,claude-opus-4.7
+17,subject_drop,subj_2sg,0,"Conductor, tomas la ruta larga.",Evitas el tráfico de la ciudad.,Evitas,0,es,,claude-opus-4.7
+18,subject_drop,subj_2sg,1,"Chef, pruebas cada salsa cuidadosamente.",Tú juzgas un buen plato rápido.,juzgas,1,es,,claude-opus-4.7
+18,subject_drop,subj_2sg,0,"Chef, pruebas cada salsa cuidadosamente.",Juzgas un buen plato rápido.,Juzgas,0,es,,claude-opus-4.7
+19,subject_drop,subj_2sg,1,"Maestra, marcas cada pequeño error.",Tú sigues el progreso de cada estudiante.,sigues,1,es,,claude-opus-4.7
+19,subject_drop,subj_2sg,0,"Maestra, marcas cada pequeño error.",Sigues el progreso de cada estudiante.,Sigues,0,es,,claude-opus-4.7
+20,subject_drop,subj_2sg,1,"Capitán, estudias a cada equipo rival.",Tú planificas cada partido con cuidado.,planificas,1,es,,claude-opus-4.7
+20,subject_drop,subj_2sg,0,"Capitán, estudias a cada equipo rival.",Planificas cada partido con cuidado.,Planificas,0,es,,claude-opus-4.7
+21,subject_drop,subj_2sg,1,"Amigo, siempre empacas ligero.",Tú ahorras dinero en el equipaje.,ahorras,1,es,,claude-opus-4.7
+21,subject_drop,subj_2sg,0,"Amigo, siempre empacas ligero.",Ahorras dinero en el equipaje.,Ahorras,0,es,,claude-opus-4.7
+22,subject_drop,subj_2sg,1,"Vecino, te levantas al amanecer.",Tú coges el primer tren.,coges,1,es,,claude-opus-4.7
+22,subject_drop,subj_2sg,0,"Vecino, te levantas al amanecer.",Coges el primer tren.,Coges,0,es,,claude-opus-4.7
+23,subject_drop,subj_2sg,1,"Desconocido, respondes cada llamada con cortesía.",Tú ayudas a muchos viajeros perdidos.,ayudas,1,es,,claude-opus-4.7
+23,subject_drop,subj_2sg,0,"Desconocido, respondes cada llamada con cortesía.",Ayudas a muchos viajeros perdidos.,Ayudas,0,es,,claude-opus-4.7
+24,subject_drop,subj_2sg,1,"Compañero, estiras cada mañana.",Tú evitas casi todo dolor de espalda.,evitas,1,es,,claude-opus-4.7
+24,subject_drop,subj_2sg,0,"Compañero, estiras cada mañana.",Evitas casi todo dolor de espalda.,Evitas,0,es,,claude-opus-4.7
+1,subject_drop,subj_2pl,1,"Equipo, dejáis la ventana abierta.",Vosotros dejáis entrar al gato.,dejáis,1,es,,claude-opus-4.7
+1,subject_drop,subj_2pl,0,"Equipo, dejáis la ventana abierta.",Dejáis entrar al gato.,Dejáis,0,es,,claude-opus-4.7
+2,subject_drop,subj_2pl,1,"Todos, llegáis tarde otra vez.",Vosotros retrasáis todo el ensayo.,retrasáis,1,es,,claude-opus-4.7
+2,subject_drop,subj_2pl,0,"Todos, llegáis tarde otra vez.",Retrasáis todo el ensayo.,Retrasáis,0,es,,claude-opus-4.7
+3,subject_drop,subj_2pl,1,"Amigos, traéis demasiada comida.",Vosotros desbordáis nuestra pequeña nevera.,desbordáis,1,es,,claude-opus-4.7
+3,subject_drop,subj_2pl,0,"Amigos, traéis demasiada comida.",Desbordáis nuestra pequeña nevera.,Desbordáis,0,es,,claude-opus-4.7
+4,subject_drop,subj_2pl,1,"Clase, susurráis durante la clase.",Vosotros distraéis a la fila de delante.,distraéis,1,es,,claude-opus-4.7
+4,subject_drop,subj_2pl,0,"Clase, susurráis durante la clase.",Distraéis a la fila de delante.,Distraéis,0,es,,claude-opus-4.7
+5,subject_drop,subj_2pl,1,"Amigos, aparcáis sobre el césped.",Vosotros dañáis la hierba recién crecida.,dañáis,1,es,,claude-opus-4.7
+5,subject_drop,subj_2pl,0,"Amigos, aparcáis sobre el césped.",Dañáis la hierba recién crecida.,Dañáis,0,es,,claude-opus-4.7
+6,subject_drop,subj_2pl,1,"Invitados, atestáis el pasillo estrecho.",Vosotros bloqueáis la puerta principal.,bloqueáis,1,es,,claude-opus-4.7
+6,subject_drop,subj_2pl,0,"Invitados, atestáis el pasillo estrecho.",Bloqueáis la puerta principal.,Bloqueáis,0,es,,claude-opus-4.7
+7,subject_drop,subj_2pl,1,"Niños, corréis por la cocina.",Vosotros molestáis al cocinero ocupado.,molestáis,1,es,,claude-opus-4.7
+7,subject_drop,subj_2pl,0,"Niños, corréis por la cocina.",Molestáis al cocinero ocupado.,Molestáis,0,es,,claude-opus-4.7
+8,subject_drop,subj_2pl,1,"Vecinos, apiláis cajas fuera.",Vosotros obstruís el camino compartido.,obstruís,1,es,,claude-opus-4.7
+8,subject_drop,subj_2pl,0,"Vecinos, apiláis cajas fuera.",Obstruís el camino compartido.,Obstruís,0,es,,claude-opus-4.7
+9,subject_drop,subj_2pl,1,"Chicos, olvidáis los abrigos a diario.",Vosotros cogéis resfriados cada invierno.,cogéis,1,es,,claude-opus-4.7
+9,subject_drop,subj_2pl,0,"Chicos, olvidáis los abrigos a diario.",Cogéis resfriados cada invierno.,Cogéis,0,es,,claude-opus-4.7
+10,subject_drop,subj_2pl,1,"Todos, habláis a la vez.",Vosotros tapáis al orador principal.,tapáis,1,es,,claude-opus-4.7
+10,subject_drop,subj_2pl,0,"Todos, habláis a la vez.",Tapáis al orador principal.,Tapáis,0,es,,claude-opus-4.7
+11,subject_drop,subj_2pl,1,"Amigos, ignoráis mis mensajes.",Vosotros perdéis todos los detalles de la fiesta.,perdéis,1,es,,claude-opus-4.7
+11,subject_drop,subj_2pl,0,"Amigos, ignoráis mis mensajes.",Perdéis todos los detalles de la fiesta.,Perdéis,0,es,,claude-opus-4.7
+12,subject_drop,subj_2pl,1,"Clase, corréis con los problemas.",Vosotros saltáis el último paso difícil.,saltáis,1,es,,claude-opus-4.7
+12,subject_drop,subj_2pl,0,"Clase, corréis con los problemas.",Saltáis el último paso difícil.,Saltáis,0,es,,claude-opus-4.7
+13,subject_drop,subj_2pl,1,"Amigos, traéis vuestras propias sillas.",Vosotros ahorráis algo de trabajo al anfitrión.,ahorráis,1,es,,claude-opus-4.7
+13,subject_drop,subj_2pl,0,"Amigos, traéis vuestras propias sillas.",Ahorráis algo de trabajo al anfitrión.,Ahorráis,0,es,,claude-opus-4.7
+14,subject_drop,subj_2pl,1,"Invitados, os quedáis pasada la medianoche.",Vosotros agotáis a los anfitriones cansados.,agotáis,1,es,,claude-opus-4.7
+14,subject_drop,subj_2pl,0,"Invitados, os quedáis pasada la medianoche.",Agotáis a los anfitriones cansados.,Agotáis,0,es,,claude-opus-4.7
+15,subject_drop,subj_2pl,1,"Niños, recogéis la fruta madura.",Vosotros ayudáis al granjero rápido.,ayudáis,1,es,,claude-opus-4.7
+15,subject_drop,subj_2pl,0,"Niños, recogéis la fruta madura.",Ayudáis al granjero rápido.,Ayudáis,0,es,,claude-opus-4.7
+16,subject_drop,subj_2pl,1,"Vecinos, compartís vuestras buenas herramientas.",Vosotros construís una verdadera comunidad.,construís,1,es,,claude-opus-4.7
+16,subject_drop,subj_2pl,0,"Vecinos, compartís vuestras buenas herramientas.",Construís una verdadera comunidad.,Construís,0,es,,claude-opus-4.7
+17,subject_drop,subj_2pl,1,"Señores, cocináis para el grupo.",Vosotros alimentáis a ocho personas hambrientas.,alimentáis,1,es,,claude-opus-4.7
+17,subject_drop,subj_2pl,0,"Señores, cocináis para el grupo.",Alimentáis a ocho personas hambrientas.,Alimentáis,0,es,,claude-opus-4.7
+18,subject_drop,subj_2pl,1,"Señoras, revisáis la cinta juntas.",Vosotras detectáis los pequeños errores.,detectáis,1,es,,claude-opus-4.7
+18,subject_drop,subj_2pl,0,"Señoras, revisáis la cinta juntas.",Detectáis los pequeños errores.,Detectáis,0,es,,claude-opus-4.7
+19,subject_drop,subj_2pl,1,"Estudiantes, susurráis en la biblioteca.",Vosotros respetáis la regla del silencio.,respetáis,1,es,,claude-opus-4.7
+19,subject_drop,subj_2pl,0,"Estudiantes, susurráis en la biblioteca.",Respetáis la regla del silencio.,Respetáis,0,es,,claude-opus-4.7
+20,subject_drop,subj_2pl,1,"Viajeros, organizáis bien el viaje.",Vosotros planificáis cada pequeño detalle.,planificáis,1,es,,claude-opus-4.7
+20,subject_drop,subj_2pl,0,"Viajeros, organizáis bien el viaje.",Planificáis cada pequeño detalle.,Planificáis,0,es,,claude-opus-4.7
+21,subject_drop,subj_2pl,1,"Ana y Sara, tomáis buenas notas.",Vosotras recordáis todos los puntos clave.,recordáis,1,es,ana;sara,claude-opus-4.7
+21,subject_drop,subj_2pl,0,"Ana y Sara, tomáis buenas notas.",Recordáis todos los puntos clave.,Recordáis,0,es,ana;sara,claude-opus-4.7
+22,subject_drop,subj_2pl,1,"Mario y Lucas, horneáis una tarta cada otoño.",Vosotros llenáis la casa de canela.,llenáis,1,es,mario;lucas,claude-opus-4.7
+22,subject_drop,subj_2pl,0,"Mario y Lucas, horneáis una tarta cada otoño.",Llenáis la casa de canela.,Llenáis,0,es,mario;lucas,claude-opus-4.7
+23,subject_drop,subj_2pl,1,"Elena y Clara, firmáis el libro con cariño.",Vosotras dejáis una nota breve y cálida.,dejáis,1,es,elena;clara,claude-opus-4.7
+23,subject_drop,subj_2pl,0,"Elena y Clara, firmáis el libro con cariño.",Dejáis una nota breve y cálida.,Dejáis,0,es,elena;clara,claude-opus-4.7
+24,subject_drop,subj_2pl,1,"David y Óscar, dividís cada cuenta de la cena.",Vosotros tratáis a cada invitado con justicia.,tratáis,1,es,david;oscar,claude-opus-4.7
+24,subject_drop,subj_2pl,0,"David y Óscar, dividís cada cuenta de la cena.",Tratáis a cada invitado con justicia.,Tratáis,0,es,david;oscar,claude-opus-4.7
+1,subject_drop,subj_1sg,1,Acabo de terminar el proyecto.,Yo creo que el resultado es bueno.,creo,1,es,,claude-opus-4.7
+1,subject_drop,subj_1sg,0,Acabo de terminar el proyecto.,Creo que el resultado es bueno.,Creo,0,es,,claude-opus-4.7
+2,subject_drop,subj_1sg,1,Vi la nueva película.,Yo pienso que la trama es ingeniosa.,pienso,1,es,,claude-opus-4.7
+2,subject_drop,subj_1sg,0,Vi la nueva película.,Pienso que la trama es ingeniosa.,Pienso,0,es,,claude-opus-4.7
+3,subject_drop,subj_1sg,1,Leí tu largo mensaje.,Yo entiendo tus principales preocupaciones.,entiendo,1,es,,claude-opus-4.7
+3,subject_drop,subj_1sg,0,Leí tu largo mensaje.,Entiendo tus principales preocupaciones.,Entiendo,0,es,,claude-opus-4.7
+4,subject_drop,subj_1sg,1,Probé la nueva receta.,Yo recomiendo el plato a todos.,recomiendo,1,es,,claude-opus-4.7
+4,subject_drop,subj_1sg,0,Probé la nueva receta.,Recomiendo el plato a todos.,Recomiendo,0,es,,claude-opus-4.7
+5,subject_drop,subj_1sg,1,Visité la exposición de arte.,Yo admiro el trabajo del artista.,admiro,1,es,,claude-opus-4.7
+5,subject_drop,subj_1sg,0,Visité la exposición de arte.,Admiro el trabajo del artista.,Admiro,0,es,,claude-opus-4.7
+6,subject_drop,subj_1sg,1,Revisé el nuevo contrato.,Yo acepto los términos principales.,acepto,1,es,,claude-opus-4.7
+6,subject_drop,subj_1sg,0,Revisé el nuevo contrato.,Acepto los términos principales.,Acepto,0,es,,claude-opus-4.7
+7,subject_drop,subj_1sg,1,Oí el anuncio sorpresa.,Yo celebro la noticia inesperada.,celebro,1,es,,claude-opus-4.7
+7,subject_drop,subj_1sg,0,Oí el anuncio sorpresa.,Celebro la noticia inesperada.,Celebro,0,es,,claude-opus-4.7
+8,subject_drop,subj_1sg,1,Vi el ensayo de la tarde.,Yo disfruto la escena inicial.,disfruto,1,es,,claude-opus-4.7
+8,subject_drop,subj_1sg,0,Vi el ensayo de la tarde.,Disfruto la escena inicial.,Disfruto,0,es,,claude-opus-4.7
+9,subject_drop,subj_1sg,1,Conocí al nuevo colega.,Yo encuentro al chico bastante amable.,encuentro,1,es,,claude-opus-4.7
+9,subject_drop,subj_1sg,0,Conocí al nuevo colega.,Encuentro al chico bastante amable.,Encuentro,0,es,,claude-opus-4.7
+10,subject_drop,subj_1sg,1,Probé la sopa espesa.,Yo prefiero un poco más de sal.,prefiero,1,es,,claude-opus-4.7
+10,subject_drop,subj_1sg,0,Probé la sopa espesa.,Prefiero un poco más de sal.,Prefiero,0,es,,claude-opus-4.7
+11,subject_drop,subj_1sg,1,Visité el viejo museo.,Yo recuerdo cada cuadro con detalle.,recuerdo,1,es,,claude-opus-4.7
+11,subject_drop,subj_1sg,0,Visité el viejo museo.,Recuerdo cada cuadro con detalle.,Recuerdo,0,es,,claude-opus-4.7
+12,subject_drop,subj_1sg,1,Estudié el mapa doblado.,Yo sé la ruta más corta.,sé,1,es,,claude-opus-4.7
+12,subject_drop,subj_1sg,0,Estudié el mapa doblado.,Sé la ruta más corta.,Sé,0,es,,claude-opus-4.7
+13,subject_drop,subj_1sg,1,Atendí la puerta que sonaba.,Yo saludo a nuestros invitados con cariño.,saludo,1,es,,claude-opus-4.7
+13,subject_drop,subj_1sg,0,Atendí la puerta que sonaba.,Saludo a nuestros invitados con cariño.,Saludo,0,es,,claude-opus-4.7
+14,subject_drop,subj_1sg,1,Limpié la pequeña cocina.,Yo pulí cada encimera de madera.,pulí,1,es,,claude-opus-4.7
+14,subject_drop,subj_1sg,0,Limpié la pequeña cocina.,Pulí cada encimera de madera.,Pulí,0,es,,claude-opus-4.7
+15,subject_drop,subj_1sg,1,Paseé al perro temprano.,Yo venzo el calor de la mañana.,venzo,1,es,,claude-opus-4.7
+15,subject_drop,subj_1sg,0,Paseé al perro temprano.,Venzo el calor de la mañana.,Venzo,0,es,,claude-opus-4.7
+16,subject_drop,subj_1sg,1,Firmé el nuevo contrato.,Yo entro al piso el viernes.,entro,1,es,,claude-opus-4.7
+16,subject_drop,subj_1sg,0,Firmé el nuevo contrato.,Entro al piso el viernes.,Entro,0,es,,claude-opus-4.7
+17,subject_drop,subj_1sg,1,Abrí la pesada carta.,Yo leo el texto al instante.,leo,1,es,,claude-opus-4.7
+17,subject_drop,subj_1sg,0,Abrí la pesada carta.,Leo el texto al instante.,Leo,0,es,,claude-opus-4.7
+18,subject_drop,subj_1sg,1,Miré el tiempo de la tarde.,Yo espero fuerte lluvia esta noche.,espero,1,es,,claude-opus-4.7
+18,subject_drop,subj_1sg,0,Miré el tiempo de la tarde.,Espero fuerte lluvia esta noche.,Espero,0,es,,claude-opus-4.7
+19,subject_drop,subj_1sg,1,Llamé al médico local.,Yo programé una revisión rápida.,programé,1,es,,claude-opus-4.7
+19,subject_drop,subj_1sg,0,Llamé al médico local.,Programé una revisión rápida.,Programé,0,es,,claude-opus-4.7
+20,subject_drop,subj_1sg,1,Escribí un largo informe.,Yo entrego el documento mañana mismo.,entrego,1,es,,claude-opus-4.7
+20,subject_drop,subj_1sg,0,Escribí un largo informe.,Entrego el documento mañana mismo.,Entrego,0,es,,claude-opus-4.7
+21,subject_drop,subj_1sg,1,Reservé el vuelo de la mañana.,Yo preparo mi maleta esta noche.,preparo,1,es,,claude-opus-4.7
+21,subject_drop,subj_1sg,0,Reservé el vuelo de la mañana.,Preparo mi maleta esta noche.,Preparo,0,es,,claude-opus-4.7
+22,subject_drop,subj_1sg,1,Planté los pequeños tomates.,Yo riego las plantas cada mañana.,riego,1,es,,claude-opus-4.7
+22,subject_drop,subj_1sg,0,Planté los pequeños tomates.,Riego las plantas cada mañana.,Riego,0,es,,claude-opus-4.7
+23,subject_drop,subj_1sg,1,Conocí a la nueva vecina.,Yo disfruto mucho su compañía.,disfruto,1,es,,claude-opus-4.7
+23,subject_drop,subj_1sg,0,Conocí a la nueva vecina.,Disfruto mucho su compañía.,Disfruto,0,es,,claude-opus-4.7
+24,subject_drop,subj_1sg,1,Entrené todo el verano.,Yo siento mucha más fuerza ahora.,siento,1,es,,claude-opus-4.7
+24,subject_drop,subj_1sg,0,Entrené todo el verano.,Siento mucha más fuerza ahora.,Siento,0,es,,claude-opus-4.7
+1,subject_drop,subj_1pl,1,Revisamos el nuevo contrato.,Nosotros aceptamos los términos principales.,aceptamos,1,es,,claude-opus-4.7
+1,subject_drop,subj_1pl,0,Revisamos el nuevo contrato.,Aceptamos los términos principales.,Aceptamos,0,es,,claude-opus-4.7
+2,subject_drop,subj_1pl,1,Vimos el partido juntos.,Nosotros animamos al equipo local.,animamos,1,es,,claude-opus-4.7
+2,subject_drop,subj_1pl,0,Vimos el partido juntos.,Animamos al equipo local.,Animamos,0,es,,claude-opus-4.7
+3,subject_drop,subj_1pl,1,Pintamos el salón.,Nosotros elegimos un amarillo suave claro.,elegimos,1,es,,claude-opus-4.7
+3,subject_drop,subj_1pl,0,Pintamos el salón.,Elegimos un amarillo suave claro.,Elegimos,0,es,,claude-opus-4.7
+4,subject_drop,subj_1pl,1,Paseamos por el parque tranquilo.,Nosotros disfrutamos la brisa fresca de la tarde.,disfrutamos,1,es,,claude-opus-4.7
+4,subject_drop,subj_1pl,0,Paseamos por el parque tranquilo.,Disfrutamos la brisa fresca de la tarde.,Disfrutamos,0,es,,claude-opus-4.7
+5,subject_drop,subj_1pl,1,Organizamos la larga cena.,Nosotros servimos un buen vino local.,servimos,1,es,,claude-opus-4.7
+5,subject_drop,subj_1pl,0,Organizamos la larga cena.,Servimos un buen vino local.,Servimos,0,es,,claude-opus-4.7
+6,subject_drop,subj_1pl,1,Horneamos pan fresco hoy.,Nosotros compartimos barras con los vecinos.,compartimos,1,es,,claude-opus-4.7
+6,subject_drop,subj_1pl,0,Horneamos pan fresco hoy.,Compartimos barras con los vecinos.,Compartimos,0,es,,claude-opus-4.7
+7,subject_drop,subj_1pl,1,Nos mudamos a una casa nueva.,Nosotros desempacamos las cajas muy despacio.,desempacamos,1,es,,claude-opus-4.7
+7,subject_drop,subj_1pl,0,Nos mudamos a una casa nueva.,Desempacamos las cajas muy despacio.,Desempacamos,0,es,,claude-opus-4.7
+8,subject_drop,subj_1pl,1,Probamos la cafetería del centro.,Nosotros recomendamos la pasta de almendra.,recomendamos,1,es,,claude-opus-4.7
+8,subject_drop,subj_1pl,0,Probamos la cafetería del centro.,Recomendamos la pasta de almendra.,Recomendamos,0,es,,claude-opus-4.7
+9,subject_drop,subj_1pl,1,Condujimos por la costa.,Nosotros paramos en cada pequeña playa.,paramos,1,es,,claude-opus-4.7
+9,subject_drop,subj_1pl,0,Condujimos por la costa.,Paramos en cada pequeña playa.,Paramos,0,es,,claude-opus-4.7
+10,subject_drop,subj_1pl,1,Entramos en el club de lectura local.,Nosotros comentamos una novela cada mes.,comentamos,1,es,,claude-opus-4.7
+10,subject_drop,subj_1pl,0,Entramos en el club de lectura local.,Comentamos una novela cada mes.,Comentamos,0,es,,claude-opus-4.7
+11,subject_drop,subj_1pl,1,Adoptamos una gata de rescate amable.,Nosotros llamamos Pepper a la gata.,llamamos,1,es,,claude-opus-4.7
+11,subject_drop,subj_1pl,0,Adoptamos una gata de rescate amable.,Llamamos Pepper a la gata.,Llamamos,0,es,,claude-opus-4.7
+12,subject_drop,subj_1pl,1,Limpiamos el garaje desordenado ayer.,Nosotros donamos las dos bicis viejas.,donamos,1,es,,claude-opus-4.7
+12,subject_drop,subj_1pl,0,Limpiamos el garaje desordenado ayer.,Donamos las dos bicis viejas.,Donamos,0,es,,claude-opus-4.7
+13,subject_drop,subj_1pl,1,Visitamos el mercado del domingo.,Nosotros compramos media pinta de arándanos.,compramos,1,es,,claude-opus-4.7
+13,subject_drop,subj_1pl,0,Visitamos el mercado del domingo.,Compramos media pinta de arándanos.,Compramos,0,es,,claude-opus-4.7
+14,subject_drop,subj_1pl,1,Reparamos la valla de madera rota.,Nosotros pintamos las nuevas tablas de la valla.,pintamos,1,es,,claude-opus-4.7
+14,subject_drop,subj_1pl,0,Reparamos la valla de madera rota.,Pintamos las nuevas tablas de la valla.,Pintamos,0,es,,claude-opus-4.7
+15,subject_drop,subj_1pl,1,Planeamos el largo viaje de fin de semana.,Nosotros reservamos una cabaña pequeña y tranquila.,reservamos,1,es,,claude-opus-4.7
+15,subject_drop,subj_1pl,0,Planeamos el largo viaje de fin de semana.,Reservamos una cabaña pequeña y tranquila.,Reservamos,0,es,,claude-opus-4.7
+16,subject_drop,subj_1pl,1,Probamos la nueva versión del programa.,Nosotros encontramos un puñado de fallos.,encontramos,1,es,,claude-opus-4.7
+16,subject_drop,subj_1pl,0,Probamos la nueva versión del programa.,Encontramos un puñado de fallos.,Encontramos,0,es,,claude-opus-4.7
+17,subject_drop,subj_1pl,1,Nos reunimos en la biblioteca principal.,Nosotros estudiamos hasta bastante tarde.,estudiamos,1,es,,claude-opus-4.7
+17,subject_drop,subj_1pl,0,Nos reunimos en la biblioteca principal.,Estudiamos hasta bastante tarde.,Estudiamos,0,es,,claude-opus-4.7
+18,subject_drop,subj_1pl,1,Oímos un ruido fuerte y extraño.,Nosotros revisamos cada habitación rápido.,revisamos,1,es,,claude-opus-4.7
+18,subject_drop,subj_1pl,0,Oímos un ruido fuerte y extraño.,Revisamos cada habitación rápido.,Revisamos,0,es,,claude-opus-4.7
+19,subject_drop,subj_1pl,1,Hicimos pasta fresca esta noche.,Nosotros estiramos la masa a mano.,estiramos,1,es,,claude-opus-4.7
+19,subject_drop,subj_1pl,0,Hicimos pasta fresca esta noche.,Estiramos la masa a mano.,Estiramos,0,es,,claude-opus-4.7
+20,subject_drop,subj_1pl,1,Seguimos al guía de la visita.,Nosotros aprendimos mucha historia local.,aprendimos,1,es,,claude-opus-4.7
+20,subject_drop,subj_1pl,0,Seguimos al guía de la visita.,Aprendimos mucha historia local.,Aprendimos,0,es,,claude-opus-4.7
+21,subject_drop,subj_1pl,1,Vimos la puesta de sol desde casa.,Nosotros tomamos una docena de fotos rápidas.,tomamos,1,es,,claude-opus-4.7
+21,subject_drop,subj_1pl,0,Vimos la puesta de sol desde casa.,Tomamos una docena de fotos rápidas.,Tomamos,0,es,,claude-opus-4.7
+22,subject_drop,subj_1pl,1,Volvimos de las vacaciones anoche.,Nosotros dormimos casi toda la mañana.,dormimos,1,es,,claude-opus-4.7
+22,subject_drop,subj_1pl,0,Volvimos de las vacaciones anoche.,Dormimos casi toda la mañana.,Dormimos,0,es,,claude-opus-4.7
+23,subject_drop,subj_1pl,1,Empezamos un pequeño huerto trasero.,"Nosotros cultivamos tomates, albahaca y menta.",cultivamos,1,es,,claude-opus-4.7
+23,subject_drop,subj_1pl,0,Empezamos un pequeño huerto trasero.,"Cultivamos tomates, albahaca y menta.",Cultivamos,0,es,,claude-opus-4.7
+24,subject_drop,subj_1pl,1,Terminamos el gran rompecabezas al fin.,Nosotros colgamos el cuadro sobre el sofá.,colgamos,1,es,,claude-opus-4.7
+24,subject_drop,subj_1pl,0,Terminamos el gran rompecabezas al fin.,Colgamos el cuadro sobre el sofá.,Colgamos,0,es,,claude-opus-4.7
