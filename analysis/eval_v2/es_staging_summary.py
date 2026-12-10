@@ -126,6 +126,8 @@ def load_all(results: Path) -> pd.DataFrame:
                 results / bench / "checkpoints" / path.name, columns=["checkpoint_step", "tokens_seen"]
             ).drop_duplicates("checkpoint_step")
             c = add_wins(c).merge(ck, on="checkpoint_step", how="left")
+            if lang == "en" and c.tokens_seen.max() < 3e9:
+                continue   # early-only seed (two epochs): no end state to compare
             c["cell"], c["lang"] = cell, lang
             c["model"] = cell.split("-")[0]
             c["final"] = c.checkpoint_step == c.checkpoint_step.max()
@@ -172,12 +174,12 @@ def fig_trajectory(wins: pd.DataFrame, out_dir: Path, n_seeds: dict) -> None:
         ax.set_title(MEASURE_NAME[measure], fontsize=10.5, color=INK, loc="left", pad=8)
         ax.set_xlabel("Training tokens seen")
     axes[0].set_ylabel("Preference for the overt subject")
-    axes[0].text(1.15e6, 0.485, "no preference", fontsize=8.5, color=INK2, ha="left", va="top")
+    axes[0].text(4.2e9, 0.485, "no preference", fontsize=8.5, color=INK2, ha="right", va="top")
     header(
         fig,
         "Subject pronouns over training: English-trained and Spanish-trained GPT-2 large",
         "Share of subject-drop pairs (144 per language, verb marks person) where the version with the pronoun "
-        "scores higher. One line per run. Spanish items are unvetted.",
+        "scores higher. One line per full-length run. Spanish items are unvetted.",
     )
     lang_legend(fig, lambda lang: f" ({n_seeds[lang]} runs)")
     for ext in ("png", "pdf"):
@@ -188,7 +190,7 @@ def fig_trajectory(wins: pd.DataFrame, out_dir: Path, n_seeds: dict) -> None:
 def fig_endstate(end: pd.DataFrame, out_dir: Path) -> None:
     rows = [(cat, label) for cat, label in SHARED]
     fig, axes = plt.subplots(1, 2, figsize=(11.5, 5.2), sharey=True)
-    fig.subplots_adjust(left=0.30, right=0.985, bottom=0.11, top=1 - 1.38 / 5.2, wspace=0.06)
+    fig.subplots_adjust(left=0.30, right=0.975, bottom=0.11, top=1 - 1.38 / 5.2, wspace=0.12)
     ypos = np.arange(len(rows))[::-1]
     for ax, measure in zip(axes, ["mean", "slor"]):
         ax.grid(axis="x")
@@ -205,7 +207,7 @@ def fig_endstate(end: pd.DataFrame, out_dir: Path) -> None:
             for lang, v in vals.items():
                 s = LANG[lang]
                 ax.plot(v, y, ls="none", marker=s["marker"], markersize=9, color=s["color"],
-                        markeredgecolor=SURFACE, markeredgewidth=1.5, zorder=3)
+                        markeredgecolor=SURFACE, markeredgewidth=1.5, zorder=3, clip_on=False)
         ax.set_xlim(0, 1)
         ax.set_xticks([0, 0.25, 0.5, 0.75, 1.0])
         ax.set_ylim(-0.6, len(rows) - 0.4)
