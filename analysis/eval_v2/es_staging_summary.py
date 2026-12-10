@@ -93,7 +93,9 @@ def load_cell(path: Path) -> pd.DataFrame:
         out[f"lp_{tag}"] = wide[("target_sum_log_prob", status)].astype(float)
         out[f"n_{tag}"] = wide[("target_n_tokens", status)].astype(float)
         out[f"uni_{tag}"] = pd.to_numeric(wide[("target_unigram_sum_log_prob", status)], errors="coerce")
-    return out.reset_index()
+    # dropna=False keeps the all-missing unigram columns of neural cells, but also builds every
+    # combination of the index levels; keep only the pairs that exist.
+    return out.dropna(subset=["lp_one", "lp_zero"]).reset_index()
 
 
 def add_wins(c: pd.DataFrame) -> pd.DataFrame:
