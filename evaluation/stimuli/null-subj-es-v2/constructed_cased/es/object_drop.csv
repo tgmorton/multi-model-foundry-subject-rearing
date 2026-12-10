@@ -1,0 +1,97 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,object_drop,obj_3sg,1,¿Dónde está el jarrón?,Ana lo puso en la mesa.,puso,2,es,ana,claude-opus-4.7
+1,object_drop,obj_3sg,0,¿Dónde está el jarrón?,Ana puso en la mesa.,puso,1,es,ana,claude-opus-4.7
+2,object_drop,obj_3sg,1,¿Dónde está la carta?,Daniel la envió ayer por la mañana.,envió,2,es,daniel,claude-opus-4.7
+2,object_drop,obj_3sg,0,¿Dónde está la carta?,Daniel envió ayer por la mañana.,envió,1,es,daniel,claude-opus-4.7
+3,object_drop,obj_3sg,1,¿Dónde está el cuadro?,Sara lo colgó encima de la chimenea.,colgó,2,es,sara,claude-opus-4.7
+3,object_drop,obj_3sg,0,¿Dónde está el cuadro?,Sara colgó encima de la chimenea.,colgó,1,es,sara,claude-opus-4.7
+4,object_drop,obj_3sg,1,¿Dónde está la llave de repuesto?,Mario la tiró cerca de la puerta.,tiró,2,es,mario,claude-opus-4.7
+4,object_drop,obj_3sg,0,¿Dónde está la llave de repuesto?,Mario tiró cerca de la puerta.,tiró,1,es,mario,claude-opus-4.7
+5,object_drop,obj_3sg,1,¿Dónde está el libro de la biblioteca?,Elena lo devolvió esta mañana.,devolvió,2,es,elena,claude-opus-4.7
+5,object_drop,obj_3sg,0,¿Dónde está el libro de la biblioteca?,Elena devolvió esta mañana.,devolvió,1,es,elena,claude-opus-4.7
+6,object_drop,obj_3sg,1,¿Dónde está el regalo?,Pablo lo envolvió en papel azul.,envolvió,2,es,pablo,claude-opus-4.7
+6,object_drop,obj_3sg,0,¿Dónde está el regalo?,Pablo envolvió en papel azul.,envolvió,1,es,pablo,claude-opus-4.7
+7,object_drop,obj_3sg,1,¿Dónde está el teléfono?,Lucía lo dejó en la encimera.,dejó,2,es,lucia,claude-opus-4.7
+7,object_drop,obj_3sg,0,¿Dónde está el teléfono?,Lucía dejó en la encimera.,dejó,1,es,lucia,claude-opus-4.7
+8,object_drop,obj_3sg,1,¿Dónde está el pastel de cumpleaños?,Lucas lo guardó en la nevera.,guardó,2,es,lucas,claude-opus-4.7
+8,object_drop,obj_3sg,0,¿Dónde está el pastel de cumpleaños?,Lucas guardó en la nevera.,guardó,1,es,lucas,claude-opus-4.7
+9,object_drop,obj_3sg,1,¿Dónde está la bufanda de lana?,Marta la dobló en el cajón.,dobló,2,es,marta,claude-opus-4.7
+9,object_drop,obj_3sg,0,¿Dónde está la bufanda de lana?,Marta dobló en el cajón.,dobló,1,es,marta,claude-opus-4.7
+10,object_drop,obj_3sg,1,¿Dónde está la bicicleta?,Marco la aparcó junto al garaje.,aparcó,2,es,marco,claude-opus-4.7
+10,object_drop,obj_3sg,0,¿Dónde está la bicicleta?,Marco aparcó junto al garaje.,aparcó,1,es,marco,claude-opus-4.7
+11,object_drop,obj_3sg,1,¿Dónde está el sobre?,Sofía lo selló antes de la reunión.,selló,2,es,sofia,claude-opus-4.7
+11,object_drop,obj_3sg,0,¿Dónde está el sobre?,Sofía selló antes de la reunión.,selló,1,es,sofia,claude-opus-4.7
+12,object_drop,obj_3sg,1,¿Dónde está el mapa viejo?,David lo extendió sobre el escritorio.,extendió,2,es,david,claude-opus-4.7
+12,object_drop,obj_3sg,0,¿Dónde está el mapa viejo?,David extendió sobre el escritorio.,extendió,1,es,david,claude-opus-4.7
+13,object_drop,obj_3sg,1,¿Dónde está el tarro de miel?,Clara lo colocó en el estante.,colocó,2,es,clara,claude-opus-4.7
+13,object_drop,obj_3sg,0,¿Dónde está el tarro de miel?,Clara colocó en el estante.,colocó,1,es,clara,claude-opus-4.7
+14,object_drop,obj_3sg,1,¿Dónde está la cámara nueva?,Óscar la metió en su bolsa.,metió,2,es,oscar,claude-opus-4.7
+14,object_drop,obj_3sg,0,¿Dónde está la cámara nueva?,Óscar metió en su bolsa.,metió,1,es,oscar,claude-opus-4.7
+15,object_drop,obj_3sg,1,¿Y la silla vieja?,Los transportistas la empujaron contra la pared.,empujaron,3,es,,claude-opus-4.7
+15,object_drop,obj_3sg,0,¿Y la silla vieja?,Los transportistas empujaron contra la pared.,empujaron,2,es,,claude-opus-4.7
+16,object_drop,obj_3sg,1,¿Y la lámpara rota?,Los obreros la llevaron al sótano.,llevaron,3,es,,claude-opus-4.7
+16,object_drop,obj_3sg,0,¿Y la lámpara rota?,Los obreros llevaron al sótano.,llevaron,2,es,,claude-opus-4.7
+17,object_drop,obj_3sg,1,¿Y la caja roja?,Los niños la subieron por las escaleras.,subieron,3,es,,claude-opus-4.7
+17,object_drop,obj_3sg,0,¿Y la caja roja?,Los niños subieron por las escaleras.,subieron,2,es,,claude-opus-4.7
+18,object_drop,obj_3sg,1,¿Y la planta pequeña?,El niño la riega cada día.,riega,3,es,,claude-opus-4.7
+18,object_drop,obj_3sg,0,¿Y la planta pequeña?,El niño riega cada día.,riega,2,es,,claude-opus-4.7
+19,object_drop,obj_3sg,1,¿Y la alfombra pesada?,Los hombres la enrollaron contra la pared.,enrollaron,3,es,,claude-opus-4.7
+19,object_drop,obj_3sg,0,¿Y la alfombra pesada?,Los hombres enrollaron contra la pared.,enrollaron,2,es,,claude-opus-4.7
+20,object_drop,obj_3sg,1,¿Y el cuadro polvoriento?,El conservador lo limpió con gran cuidado.,limpió,3,es,,claude-opus-4.7
+20,object_drop,obj_3sg,0,¿Y el cuadro polvoriento?,El conservador limpió con gran cuidado.,limpió,2,es,,claude-opus-4.7
+21,object_drop,obj_3sg,1,¿Y la caja de madera?,El conductor la cargó al camión.,cargó,3,es,,claude-opus-4.7
+21,object_drop,obj_3sg,0,¿Y la caja de madera?,El conductor cargó al camión.,cargó,2,es,,claude-opus-4.7
+22,object_drop,obj_3sg,1,¿Y el manuscrito antiguo?,El erudito lo examinó durante muchas horas.,examinó,3,es,,claude-opus-4.7
+22,object_drop,obj_3sg,0,¿Y el manuscrito antiguo?,El erudito examinó durante muchas horas.,examinó,2,es,,claude-opus-4.7
+23,object_drop,obj_3sg,1,¿Y el reloj antiguo?,La abuela lo revisa cada domingo.,revisa,3,es,,claude-opus-4.7
+23,object_drop,obj_3sg,0,¿Y el reloj antiguo?,La abuela revisa cada domingo.,revisa,2,es,,claude-opus-4.7
+24,object_drop,obj_3sg,1,¿Y la botella de cristal?,El camarero la llenó con agua fría.,llenó,3,es,,claude-opus-4.7
+24,object_drop,obj_3sg,0,¿Y la botella de cristal?,El camarero llenó con agua fría.,llenó,2,es,,claude-opus-4.7
+1,object_drop,obj_3pl,1,¿Dónde están los platos?,Ana los lavó después de la larga cena.,lavó,2,es,ana,claude-opus-4.7
+1,object_drop,obj_3pl,0,¿Dónde están los platos?,Ana lavó después de la larga cena.,lavó,1,es,ana,claude-opus-4.7
+2,object_drop,obj_3pl,1,¿Dónde están los papeles viejos?,Daniel los archivó en el armario gris.,archivó,2,es,daniel,claude-opus-4.7
+2,object_drop,obj_3pl,0,¿Dónde están los papeles viejos?,Daniel archivó en el armario gris.,archivó,1,es,daniel,claude-opus-4.7
+3,object_drop,obj_3pl,1,¿Dónde están las flores frescas?,Sara las arregló en un jarrón alto.,arregló,2,es,sara,claude-opus-4.7
+3,object_drop,obj_3pl,0,¿Dónde están las flores frescas?,Sara arregló en un jarrón alto.,arregló,1,es,sara,claude-opus-4.7
+4,object_drop,obj_3pl,1,¿Dónde están las botas de invierno?,Mario las guardó en el armario del pasillo.,guardó,2,es,mario,claude-opus-4.7
+4,object_drop,obj_3pl,0,¿Dónde están las botas de invierno?,Mario guardó en el armario del pasillo.,guardó,1,es,mario,claude-opus-4.7
+5,object_drop,obj_3pl,1,¿Dónde están los libros de la biblioteca?,Elena los devolvió el lunes por la mañana.,devolvió,2,es,elena,claude-opus-4.7
+5,object_drop,obj_3pl,0,¿Dónde están los libros de la biblioteca?,Elena devolvió el lunes por la mañana.,devolvió,1,es,elena,claude-opus-4.7
+6,object_drop,obj_3pl,1,¿Dónde están los regalos de boda?,Pablo los envolvió en papel plateado.,envolvió,2,es,pablo,claude-opus-4.7
+6,object_drop,obj_3pl,0,¿Dónde están los regalos de boda?,Pablo envolvió en papel plateado.,envolvió,1,es,pablo,claude-opus-4.7
+7,object_drop,obj_3pl,1,¿Dónde están las llaves de casa?,Lucía las dejó en la encimera de la cocina.,dejó,2,es,lucia,claude-opus-4.7
+7,object_drop,obj_3pl,0,¿Dónde están las llaves de casa?,Lucía dejó en la encimera de la cocina.,dejó,1,es,lucia,claude-opus-4.7
+8,object_drop,obj_3pl,1,¿Dónde están las galletas horneadas?,Lucas las puso sobre la rejilla de enfriamiento.,puso,2,es,lucas,claude-opus-4.7
+8,object_drop,obj_3pl,0,¿Dónde están las galletas horneadas?,Lucas puso sobre la rejilla de enfriamiento.,puso,1,es,lucas,claude-opus-4.7
+9,object_drop,obj_3pl,1,¿Dónde están los jerséis de lana?,Marta los dobló en el cajón de cedro.,dobló,2,es,marta,claude-opus-4.7
+9,object_drop,obj_3pl,0,¿Dónde están los jerséis de lana?,Marta dobló en el cajón de cedro.,dobló,1,es,marta,claude-opus-4.7
+10,object_drop,obj_3pl,1,¿Dónde están las dos bicicletas?,Marco las aparcó junto a la valla trasera.,aparcó,2,es,marco,claude-opus-4.7
+10,object_drop,obj_3pl,0,¿Dónde están las dos bicicletas?,Marco aparcó junto a la valla trasera.,aparcó,1,es,marco,claude-opus-4.7
+11,object_drop,obj_3pl,1,¿Dónde están las facturas?,Sofía las firmó antes de la reunión.,firmó,2,es,sofia,claude-opus-4.7
+11,object_drop,obj_3pl,0,¿Dónde están las facturas?,Sofía firmó antes de la reunión.,firmó,1,es,sofia,claude-opus-4.7
+12,object_drop,obj_3pl,1,¿Dónde están los mapas viejos?,David los extendió sobre la mesa ancha.,extendió,2,es,david,claude-opus-4.7
+12,object_drop,obj_3pl,0,¿Dónde están los mapas viejos?,David extendió sobre la mesa ancha.,extendió,1,es,david,claude-opus-4.7
+13,object_drop,obj_3pl,1,¿Dónde están los tarros de cristal?,Clara los colocó en el estante superior.,colocó,2,es,clara,claude-opus-4.7
+13,object_drop,obj_3pl,0,¿Dónde están los tarros de cristal?,Clara colocó en el estante superior.,colocó,1,es,clara,claude-opus-4.7
+14,object_drop,obj_3pl,1,¿Dónde están los álbumes de fotos?,Óscar los metió en la maleta grande.,metió,2,es,oscar,claude-opus-4.7
+14,object_drop,obj_3pl,0,¿Dónde están los álbumes de fotos?,Óscar metió en la maleta grande.,metió,1,es,oscar,claude-opus-4.7
+15,object_drop,obj_3pl,1,¿Y las sillas viejas?,Los transportistas las empujaron contra la pared del fondo.,empujaron,3,es,,claude-opus-4.7
+15,object_drop,obj_3pl,0,¿Y las sillas viejas?,Los transportistas empujaron contra la pared del fondo.,empujaron,2,es,,claude-opus-4.7
+16,object_drop,obj_3pl,1,¿Y las lámparas rotas?,Los obreros las llevaron al sótano.,llevaron,3,es,,claude-opus-4.7
+16,object_drop,obj_3pl,0,¿Y las lámparas rotas?,Los obreros llevaron al sótano.,llevaron,2,es,,claude-opus-4.7
+17,object_drop,obj_3pl,1,¿Y las cajas rojas?,Los niños las subieron por las escaleras.,subieron,3,es,,claude-opus-4.7
+17,object_drop,obj_3pl,0,¿Y las cajas rojas?,Los niños subieron por las escaleras.,subieron,2,es,,claude-opus-4.7
+18,object_drop,obj_3pl,1,¿Y las plantas pequeñas?,El jardinero las riega cada mañana.,riega,3,es,,claude-opus-4.7
+18,object_drop,obj_3pl,0,¿Y las plantas pequeñas?,El jardinero riega cada mañana.,riega,2,es,,claude-opus-4.7
+19,object_drop,obj_3pl,1,¿Y las alfombras pesadas?,Los hombres las enrollaron contra la pared trasera.,enrollaron,3,es,,claude-opus-4.7
+19,object_drop,obj_3pl,0,¿Y las alfombras pesadas?,Los hombres enrollaron contra la pared trasera.,enrollaron,2,es,,claude-opus-4.7
+20,object_drop,obj_3pl,1,¿A dónde fueron las cartas?,La secretaria las deslizó detrás del escritorio de madera.,deslizó,3,es,,claude-opus-4.7
+20,object_drop,obj_3pl,0,¿A dónde fueron las cartas?,La secretaria deslizó detrás del escritorio de madera.,deslizó,2,es,,claude-opus-4.7
+21,object_drop,obj_3pl,1,¿Y las cajas de madera?,El conductor las cargó al camión de carga.,cargó,3,es,,claude-opus-4.7
+21,object_drop,obj_3pl,0,¿Y las cajas de madera?,El conductor cargó al camión de carga.,cargó,2,es,,claude-opus-4.7
+22,object_drop,obj_3pl,1,¿Y los manuscritos antiguos?,El erudito los estudió durante muchas largas horas.,estudió,3,es,,claude-opus-4.7
+22,object_drop,obj_3pl,0,¿Y los manuscritos antiguos?,El erudito estudió durante muchas largas horas.,estudió,2,es,,claude-opus-4.7
+23,object_drop,obj_3pl,1,¿Y los relojes antiguos?,La abuela los ajusta cada domingo por la mañana.,ajusta,3,es,,claude-opus-4.7
+23,object_drop,obj_3pl,0,¿Y los relojes antiguos?,La abuela ajusta cada domingo por la mañana.,ajusta,2,es,,claude-opus-4.7
+24,object_drop,obj_3pl,1,¿Y las botellas de cristal?,El camarero las llenó con agua fría y fresca.,llenó,3,es,,claude-opus-4.7
+24,object_drop,obj_3pl,0,¿Y las botellas de cristal?,El camarero llenó con agua fría y fresca.,llenó,2,es,,claude-opus-4.7

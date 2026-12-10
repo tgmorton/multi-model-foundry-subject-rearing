@@ -1,0 +1,193 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,antecedent,ant_adv_subj,1,,Ana saludó a Pedro cuando ella estaba cansada.,estaba,6,es,ana,claude-fable-5-2
+1,antecedent,ant_adv_subj,0,,Ana saludó a Pedro cuando estaba cansada.,estaba,5,es,ana,claude-fable-5-2
+1,antecedent,ant_adv_obj,1,,Ana saludó a Pedro cuando él estaba cansado.,estaba,6,es,ana,claude-fable-5-2
+1,antecedent,ant_adv_obj,0,,Ana saludó a Pedro cuando estaba cansado.,estaba,5,es,ana,claude-fable-5-2
+2,antecedent,ant_adv_subj,1,,María llamó a Juan cuando ella estaba preocupada.,estaba,6,es,maria,claude-fable-5-2
+2,antecedent,ant_adv_subj,0,,María llamó a Juan cuando estaba preocupada.,estaba,5,es,maria,claude-fable-5-2
+2,antecedent,ant_adv_obj,1,,María llamó a Juan cuando él estaba preocupado.,estaba,6,es,maria,claude-fable-5-2
+2,antecedent,ant_adv_obj,0,,María llamó a Juan cuando estaba preocupado.,estaba,5,es,maria,claude-fable-5-2
+3,antecedent,ant_adv_subj,1,,Lucía visitó a Carlos cuando ella estaba enferma.,estaba,6,es,lucia,claude-fable-5-2
+3,antecedent,ant_adv_subj,0,,Lucía visitó a Carlos cuando estaba enferma.,estaba,5,es,lucia,claude-fable-5-2
+3,antecedent,ant_adv_obj,1,,Lucía visitó a Carlos cuando él estaba enfermo.,estaba,6,es,lucia,claude-fable-5-2
+3,antecedent,ant_adv_obj,0,,Lucía visitó a Carlos cuando estaba enfermo.,estaba,5,es,lucia,claude-fable-5-2
+4,antecedent,ant_adv_subj,1,,Carmen vio a Luis mientras ella estaba sentada.,estaba,6,es,carmen,claude-fable-5-2
+4,antecedent,ant_adv_subj,0,,Carmen vio a Luis mientras estaba sentada.,estaba,5,es,carmen,claude-fable-5-2
+4,antecedent,ant_adv_obj,1,,Carmen vio a Luis mientras él estaba sentado.,estaba,6,es,carmen,claude-fable-5-2
+4,antecedent,ant_adv_obj,0,,Carmen vio a Luis mientras estaba sentado.,estaba,5,es,carmen,claude-fable-5-2
+5,antecedent,ant_adv_subj,1,,Elena abrazó a Miguel cuando ella estaba nerviosa.,estaba,6,es,elena,claude-fable-5-2
+5,antecedent,ant_adv_subj,0,,Elena abrazó a Miguel cuando estaba nerviosa.,estaba,5,es,elena,claude-fable-5-2
+5,antecedent,ant_adv_obj,1,,Elena abrazó a Miguel cuando él estaba nervioso.,estaba,6,es,elena,claude-fable-5-2
+5,antecedent,ant_adv_obj,0,,Elena abrazó a Miguel cuando estaba nervioso.,estaba,5,es,elena,claude-fable-5-2
+6,antecedent,ant_adv_subj,1,,Laura esperó a Pablo mientras ella estaba ocupada.,estaba,6,es,laura,claude-fable-5-2
+6,antecedent,ant_adv_subj,0,,Laura esperó a Pablo mientras estaba ocupada.,estaba,5,es,laura,claude-fable-5-2
+6,antecedent,ant_adv_obj,1,,Laura esperó a Pablo mientras él estaba ocupado.,estaba,6,es,laura,claude-fable-5-2
+6,antecedent,ant_adv_obj,0,,Laura esperó a Pablo mientras estaba ocupado.,estaba,5,es,laura,claude-fable-5-2
+7,antecedent,ant_adv_subj,1,,Marta escuchó a Diego mientras ella estaba distraída.,estaba,6,es,marta,claude-fable-5-2
+7,antecedent,ant_adv_subj,0,,Marta escuchó a Diego mientras estaba distraída.,estaba,5,es,marta,claude-fable-5-2
+7,antecedent,ant_adv_obj,1,,Marta escuchó a Diego mientras él estaba distraído.,estaba,6,es,marta,claude-fable-5-2
+7,antecedent,ant_adv_obj,0,,Marta escuchó a Diego mientras estaba distraído.,estaba,5,es,marta,claude-fable-5-2
+8,antecedent,ant_adv_subj,1,,Sofía acompañó a Javier cuando ella estaba asustada.,estaba,6,es,sofia,claude-fable-5-2
+8,antecedent,ant_adv_subj,0,,Sofía acompañó a Javier cuando estaba asustada.,estaba,5,es,sofia,claude-fable-5-2
+8,antecedent,ant_adv_obj,1,,Sofía acompañó a Javier cuando él estaba asustado.,estaba,6,es,sofia,claude-fable-5-2
+8,antecedent,ant_adv_obj,0,,Sofía acompañó a Javier cuando estaba asustado.,estaba,5,es,sofia,claude-fable-5-2
+9,antecedent,ant_adv_subj,1,,Isabel encontró a Andrés cuando ella estaba perdida.,estaba,6,es,isabel,claude-fable-5-2
+9,antecedent,ant_adv_subj,0,,Isabel encontró a Andrés cuando estaba perdida.,estaba,5,es,isabel,claude-fable-5-2
+9,antecedent,ant_adv_obj,1,,Isabel encontró a Andrés cuando él estaba perdido.,estaba,6,es,isabel,claude-fable-5-2
+9,antecedent,ant_adv_obj,0,,Isabel encontró a Andrés cuando estaba perdido.,estaba,5,es,isabel,claude-fable-5-2
+10,antecedent,ant_adv_subj,1,,Paula miró a Jorge mientras ella estaba callada.,estaba,6,es,paula,claude-fable-5-2
+10,antecedent,ant_adv_subj,0,,Paula miró a Jorge mientras estaba callada.,estaba,5,es,paula,claude-fable-5-2
+10,antecedent,ant_adv_obj,1,,Paula miró a Jorge mientras él estaba callado.,estaba,6,es,paula,claude-fable-5-2
+10,antecedent,ant_adv_obj,0,,Paula miró a Jorge mientras estaba callado.,estaba,5,es,paula,claude-fable-5-2
+11,antecedent,ant_adv_subj,1,,Rosa cuidó a Manuel cuando ella estaba sola.,estaba,6,es,rosa,claude-fable-5-2
+11,antecedent,ant_adv_subj,0,,Rosa cuidó a Manuel cuando estaba sola.,estaba,5,es,rosa,claude-fable-5-2
+11,antecedent,ant_adv_obj,1,,Rosa cuidó a Manuel cuando él estaba solo.,estaba,6,es,rosa,claude-fable-5-2
+11,antecedent,ant_adv_obj,0,,Rosa cuidó a Manuel cuando estaba solo.,estaba,5,es,rosa,claude-fable-5-2
+12,antecedent,ant_adv_subj,1,,Clara fotografió a Sergio mientras ella estaba relajada.,estaba,6,es,clara,claude-fable-5-2
+12,antecedent,ant_adv_subj,0,,Clara fotografió a Sergio mientras estaba relajada.,estaba,5,es,clara,claude-fable-5-2
+12,antecedent,ant_adv_obj,1,,Clara fotografió a Sergio mientras él estaba relajado.,estaba,6,es,clara,claude-fable-5-2
+12,antecedent,ant_adv_obj,0,,Clara fotografió a Sergio mientras estaba relajado.,estaba,5,es,clara,claude-fable-5-2
+13,antecedent,ant_adv_subj,1,,Pedro saludó a Lucía cuando él estaba distraído.,estaba,6,es,pedro,claude-fable-5-2
+13,antecedent,ant_adv_subj,0,,Pedro saludó a Lucía cuando estaba distraído.,estaba,5,es,pedro,claude-fable-5-2
+13,antecedent,ant_adv_obj,1,,Pedro saludó a Lucía cuando ella estaba distraída.,estaba,6,es,pedro,claude-fable-5-2
+13,antecedent,ant_adv_obj,0,,Pedro saludó a Lucía cuando estaba distraída.,estaba,5,es,pedro,claude-fable-5-2
+14,antecedent,ant_adv_subj,1,,Juan llamó a Carmen cuando él estaba aburrido.,estaba,6,es,juan,claude-fable-5-2
+14,antecedent,ant_adv_subj,0,,Juan llamó a Carmen cuando estaba aburrido.,estaba,5,es,juan,claude-fable-5-2
+14,antecedent,ant_adv_obj,1,,Juan llamó a Carmen cuando ella estaba aburrida.,estaba,6,es,juan,claude-fable-5-2
+14,antecedent,ant_adv_obj,0,,Juan llamó a Carmen cuando estaba aburrida.,estaba,5,es,juan,claude-fable-5-2
+15,antecedent,ant_adv_subj,1,,Carlos visitó a Ana cuando él estaba preocupado.,estaba,6,es,carlos,claude-fable-5-2
+15,antecedent,ant_adv_subj,0,,Carlos visitó a Ana cuando estaba preocupado.,estaba,5,es,carlos,claude-fable-5-2
+15,antecedent,ant_adv_obj,1,,Carlos visitó a Ana cuando ella estaba preocupada.,estaba,6,es,carlos,claude-fable-5-2
+15,antecedent,ant_adv_obj,0,,Carlos visitó a Ana cuando estaba preocupada.,estaba,5,es,carlos,claude-fable-5-2
+16,antecedent,ant_adv_subj,1,,Luis vio a María mientras él estaba sentado.,estaba,6,es,luis,claude-fable-5-2
+16,antecedent,ant_adv_subj,0,,Luis vio a María mientras estaba sentado.,estaba,5,es,luis,claude-fable-5-2
+16,antecedent,ant_adv_obj,1,,Luis vio a María mientras ella estaba sentada.,estaba,6,es,luis,claude-fable-5-2
+16,antecedent,ant_adv_obj,0,,Luis vio a María mientras estaba sentada.,estaba,5,es,luis,claude-fable-5-2
+17,antecedent,ant_adv_subj,1,,Miguel abrazó a Laura cuando él estaba emocionado.,estaba,6,es,miguel,claude-fable-5-2
+17,antecedent,ant_adv_subj,0,,Miguel abrazó a Laura cuando estaba emocionado.,estaba,5,es,miguel,claude-fable-5-2
+17,antecedent,ant_adv_obj,1,,Miguel abrazó a Laura cuando ella estaba emocionada.,estaba,6,es,miguel,claude-fable-5-2
+17,antecedent,ant_adv_obj,0,,Miguel abrazó a Laura cuando estaba emocionada.,estaba,5,es,miguel,claude-fable-5-2
+18,antecedent,ant_adv_subj,1,,Pablo esperó a Elena mientras él estaba cansado.,estaba,6,es,pablo,claude-fable-5-2
+18,antecedent,ant_adv_subj,0,,Pablo esperó a Elena mientras estaba cansado.,estaba,5,es,pablo,claude-fable-5-2
+18,antecedent,ant_adv_obj,1,,Pablo esperó a Elena mientras ella estaba cansada.,estaba,6,es,pablo,claude-fable-5-2
+18,antecedent,ant_adv_obj,0,,Pablo esperó a Elena mientras estaba cansada.,estaba,5,es,pablo,claude-fable-5-2
+19,antecedent,ant_adv_subj,1,,Diego escuchó a Sofía mientras él estaba enfadado.,estaba,6,es,diego,claude-fable-5-2
+19,antecedent,ant_adv_subj,0,,Diego escuchó a Sofía mientras estaba enfadado.,estaba,5,es,diego,claude-fable-5-2
+19,antecedent,ant_adv_obj,1,,Diego escuchó a Sofía mientras ella estaba enfadada.,estaba,6,es,diego,claude-fable-5-2
+19,antecedent,ant_adv_obj,0,,Diego escuchó a Sofía mientras estaba enfadada.,estaba,5,es,diego,claude-fable-5-2
+20,antecedent,ant_adv_subj,1,,Javier acompañó a Marta cuando él estaba enfermo.,estaba,6,es,javier,claude-fable-5-2
+20,antecedent,ant_adv_subj,0,,Javier acompañó a Marta cuando estaba enfermo.,estaba,5,es,javier,claude-fable-5-2
+20,antecedent,ant_adv_obj,1,,Javier acompañó a Marta cuando ella estaba enferma.,estaba,6,es,javier,claude-fable-5-2
+20,antecedent,ant_adv_obj,0,,Javier acompañó a Marta cuando estaba enferma.,estaba,5,es,javier,claude-fable-5-2
+21,antecedent,ant_adv_subj,1,,Andrés encontró a Paula cuando él estaba solo.,estaba,6,es,andres,claude-fable-5-2
+21,antecedent,ant_adv_subj,0,,Andrés encontró a Paula cuando estaba solo.,estaba,5,es,andres,claude-fable-5-2
+21,antecedent,ant_adv_obj,1,,Andrés encontró a Paula cuando ella estaba sola.,estaba,6,es,andres,claude-fable-5-2
+21,antecedent,ant_adv_obj,0,,Andrés encontró a Paula cuando estaba sola.,estaba,5,es,andres,claude-fable-5-2
+22,antecedent,ant_adv_subj,1,,Jorge miró a Isabel mientras él estaba nervioso.,estaba,6,es,jorge,claude-fable-5-2
+22,antecedent,ant_adv_subj,0,,Jorge miró a Isabel mientras estaba nervioso.,estaba,5,es,jorge,claude-fable-5-2
+22,antecedent,ant_adv_obj,1,,Jorge miró a Isabel mientras ella estaba nerviosa.,estaba,6,es,jorge,claude-fable-5-2
+22,antecedent,ant_adv_obj,0,,Jorge miró a Isabel mientras estaba nerviosa.,estaba,5,es,jorge,claude-fable-5-2
+23,antecedent,ant_adv_subj,1,,Manuel cuidó a Clara cuando él estaba agotado.,estaba,6,es,manuel,claude-fable-5-2
+23,antecedent,ant_adv_subj,0,,Manuel cuidó a Clara cuando estaba agotado.,estaba,5,es,manuel,claude-fable-5-2
+23,antecedent,ant_adv_obj,1,,Manuel cuidó a Clara cuando ella estaba agotada.,estaba,6,es,manuel,claude-fable-5-2
+23,antecedent,ant_adv_obj,0,,Manuel cuidó a Clara cuando estaba agotada.,estaba,5,es,manuel,claude-fable-5-2
+24,antecedent,ant_adv_subj,1,,Sergio fotografió a Rosa mientras él estaba tranquilo.,estaba,6,es,sergio,claude-fable-5-2
+24,antecedent,ant_adv_subj,0,,Sergio fotografió a Rosa mientras estaba tranquilo.,estaba,5,es,sergio,claude-fable-5-2
+24,antecedent,ant_adv_obj,1,,Sergio fotografió a Rosa mientras ella estaba tranquila.,estaba,6,es,sergio,claude-fable-5-2
+24,antecedent,ant_adv_obj,0,,Sergio fotografió a Rosa mientras estaba tranquila.,estaba,5,es,sergio,claude-fable-5-2
+25,antecedent,ant_comp_subj,1,,Ana le dijo a Carlos que ella estaba equivocada.,estaba,7,es,ana,claude-fable-5-2
+25,antecedent,ant_comp_subj,0,,Ana le dijo a Carlos que estaba equivocada.,estaba,6,es,ana,claude-fable-5-2
+25,antecedent,ant_comp_obj,1,,Ana le dijo a Carlos que él estaba equivocado.,estaba,7,es,ana,claude-fable-5-2
+25,antecedent,ant_comp_obj,0,,Ana le dijo a Carlos que estaba equivocado.,estaba,6,es,ana,claude-fable-5-2
+26,antecedent,ant_comp_subj,1,,María le comentó a Pedro que ella estaba cansada.,estaba,7,es,maria,claude-fable-5-2
+26,antecedent,ant_comp_subj,0,,María le comentó a Pedro que estaba cansada.,estaba,6,es,maria,claude-fable-5-2
+26,antecedent,ant_comp_obj,1,,María le comentó a Pedro que él estaba cansado.,estaba,7,es,maria,claude-fable-5-2
+26,antecedent,ant_comp_obj,0,,María le comentó a Pedro que estaba cansado.,estaba,6,es,maria,claude-fable-5-2
+27,antecedent,ant_comp_subj,1,,Lucía le contó a Juan que ella estaba invitada.,estaba,7,es,lucia,claude-fable-5-2
+27,antecedent,ant_comp_subj,0,,Lucía le contó a Juan que estaba invitada.,estaba,6,es,lucia,claude-fable-5-2
+27,antecedent,ant_comp_obj,1,,Lucía le contó a Juan que él estaba invitado.,estaba,7,es,lucia,claude-fable-5-2
+27,antecedent,ant_comp_obj,0,,Lucía le contó a Juan que estaba invitado.,estaba,6,es,lucia,claude-fable-5-2
+28,antecedent,ant_comp_subj,1,,Carmen le explicó a Miguel que ella estaba preocupada.,estaba,7,es,carmen,claude-fable-5-2
+28,antecedent,ant_comp_subj,0,,Carmen le explicó a Miguel que estaba preocupada.,estaba,6,es,carmen,claude-fable-5-2
+28,antecedent,ant_comp_obj,1,,Carmen le explicó a Miguel que él estaba preocupado.,estaba,7,es,carmen,claude-fable-5-2
+28,antecedent,ant_comp_obj,0,,Carmen le explicó a Miguel que estaba preocupado.,estaba,6,es,carmen,claude-fable-5-2
+29,antecedent,ant_comp_subj,1,,Elena le repitió a Luis que ella estaba nerviosa.,estaba,7,es,elena,claude-fable-5-2
+29,antecedent,ant_comp_subj,0,,Elena le repitió a Luis que estaba nerviosa.,estaba,6,es,elena,claude-fable-5-2
+29,antecedent,ant_comp_obj,1,,Elena le repitió a Luis que él estaba nervioso.,estaba,7,es,elena,claude-fable-5-2
+29,antecedent,ant_comp_obj,0,,Elena le repitió a Luis que estaba nervioso.,estaba,6,es,elena,claude-fable-5-2
+30,antecedent,ant_comp_subj,1,,Laura le aseguró a Diego que ella estaba preparada.,estaba,7,es,laura,claude-fable-5-2
+30,antecedent,ant_comp_subj,0,,Laura le aseguró a Diego que estaba preparada.,estaba,6,es,laura,claude-fable-5-2
+30,antecedent,ant_comp_obj,1,,Laura le aseguró a Diego que él estaba preparado.,estaba,7,es,laura,claude-fable-5-2
+30,antecedent,ant_comp_obj,0,,Laura le aseguró a Diego que estaba preparado.,estaba,6,es,laura,claude-fable-5-2
+31,antecedent,ant_comp_subj,1,,Marta le escribió a Pablo que ella estaba enferma.,estaba,7,es,marta,claude-fable-5-2
+31,antecedent,ant_comp_subj,0,,Marta le escribió a Pablo que estaba enferma.,estaba,6,es,marta,claude-fable-5-2
+31,antecedent,ant_comp_obj,1,,Marta le escribió a Pablo que él estaba enfermo.,estaba,7,es,marta,claude-fable-5-2
+31,antecedent,ant_comp_obj,0,,Marta le escribió a Pablo que estaba enfermo.,estaba,6,es,marta,claude-fable-5-2
+32,antecedent,ant_comp_subj,1,,Sofía le dijo a Andrés que ella estaba distraída.,estaba,7,es,sofia,claude-fable-5-2
+32,antecedent,ant_comp_subj,0,,Sofía le dijo a Andrés que estaba distraída.,estaba,6,es,sofia,claude-fable-5-2
+32,antecedent,ant_comp_obj,1,,Sofía le dijo a Andrés que él estaba distraído.,estaba,7,es,sofia,claude-fable-5-2
+32,antecedent,ant_comp_obj,0,,Sofía le dijo a Andrés que estaba distraído.,estaba,6,es,sofia,claude-fable-5-2
+33,antecedent,ant_comp_subj,1,,Isabel le comentó a Javier que ella estaba pálida.,estaba,7,es,isabel,claude-fable-5-2
+33,antecedent,ant_comp_subj,0,,Isabel le comentó a Javier que estaba pálida.,estaba,6,es,isabel,claude-fable-5-2
+33,antecedent,ant_comp_obj,1,,Isabel le comentó a Javier que él estaba pálido.,estaba,7,es,isabel,claude-fable-5-2
+33,antecedent,ant_comp_obj,0,,Isabel le comentó a Javier que estaba pálido.,estaba,6,es,isabel,claude-fable-5-2
+34,antecedent,ant_comp_subj,1,,Paula le contó a Manuel que ella estaba agotada.,estaba,7,es,paula,claude-fable-5-2
+34,antecedent,ant_comp_subj,0,,Paula le contó a Manuel que estaba agotada.,estaba,6,es,paula,claude-fable-5-2
+34,antecedent,ant_comp_obj,1,,Paula le contó a Manuel que él estaba agotado.,estaba,7,es,paula,claude-fable-5-2
+34,antecedent,ant_comp_obj,0,,Paula le contó a Manuel que estaba agotado.,estaba,6,es,paula,claude-fable-5-2
+35,antecedent,ant_comp_subj,1,,Rosa le respondió a Jorge que ella estaba ocupada.,estaba,7,es,rosa,claude-fable-5-2
+35,antecedent,ant_comp_subj,0,,Rosa le respondió a Jorge que estaba ocupada.,estaba,6,es,rosa,claude-fable-5-2
+35,antecedent,ant_comp_obj,1,,Rosa le respondió a Jorge que él estaba ocupado.,estaba,7,es,rosa,claude-fable-5-2
+35,antecedent,ant_comp_obj,0,,Rosa le respondió a Jorge que estaba ocupado.,estaba,6,es,rosa,claude-fable-5-2
+36,antecedent,ant_comp_subj,1,,Clara le susurró a Sergio que ella estaba aburrida.,estaba,7,es,clara,claude-fable-5-2
+36,antecedent,ant_comp_subj,0,,Clara le susurró a Sergio que estaba aburrida.,estaba,6,es,clara,claude-fable-5-2
+36,antecedent,ant_comp_obj,1,,Clara le susurró a Sergio que él estaba aburrido.,estaba,7,es,clara,claude-fable-5-2
+36,antecedent,ant_comp_obj,0,,Clara le susurró a Sergio que estaba aburrido.,estaba,6,es,clara,claude-fable-5-2
+37,antecedent,ant_comp_subj,1,,Pedro le dijo a María que él estaba listo.,estaba,7,es,pedro,claude-fable-5-2
+37,antecedent,ant_comp_subj,0,,Pedro le dijo a María que estaba listo.,estaba,6,es,pedro,claude-fable-5-2
+37,antecedent,ant_comp_obj,1,,Pedro le dijo a María que ella estaba lista.,estaba,7,es,pedro,claude-fable-5-2
+37,antecedent,ant_comp_obj,0,,Pedro le dijo a María que estaba lista.,estaba,6,es,pedro,claude-fable-5-2
+38,antecedent,ant_comp_subj,1,,Juan le comentó a Ana que él estaba despistado.,estaba,7,es,juan,claude-fable-5-2
+38,antecedent,ant_comp_subj,0,,Juan le comentó a Ana que estaba despistado.,estaba,6,es,juan,claude-fable-5-2
+38,antecedent,ant_comp_obj,1,,Juan le comentó a Ana que ella estaba despistada.,estaba,7,es,juan,claude-fable-5-2
+38,antecedent,ant_comp_obj,0,,Juan le comentó a Ana que estaba despistada.,estaba,6,es,juan,claude-fable-5-2
+39,antecedent,ant_comp_subj,1,,Carlos le contó a Carmen que él estaba contento.,estaba,7,es,carlos,claude-fable-5-2
+39,antecedent,ant_comp_subj,0,,Carlos le contó a Carmen que estaba contento.,estaba,6,es,carlos,claude-fable-5-2
+39,antecedent,ant_comp_obj,1,,Carlos le contó a Carmen que ella estaba contenta.,estaba,7,es,carlos,claude-fable-5-2
+39,antecedent,ant_comp_obj,0,,Carlos le contó a Carmen que estaba contenta.,estaba,6,es,carlos,claude-fable-5-2
+40,antecedent,ant_comp_subj,1,,Luis le explicó a Lucía que él estaba equivocado.,estaba,7,es,luis,claude-fable-5-2
+40,antecedent,ant_comp_subj,0,,Luis le explicó a Lucía que estaba equivocado.,estaba,6,es,luis,claude-fable-5-2
+40,antecedent,ant_comp_obj,1,,Luis le explicó a Lucía que ella estaba equivocada.,estaba,7,es,luis,claude-fable-5-2
+40,antecedent,ant_comp_obj,0,,Luis le explicó a Lucía que estaba equivocada.,estaba,6,es,luis,claude-fable-5-2
+41,antecedent,ant_comp_subj,1,,Miguel le repitió a Elena que él estaba enfadado.,estaba,7,es,miguel,claude-fable-5-2
+41,antecedent,ant_comp_subj,0,,Miguel le repitió a Elena que estaba enfadado.,estaba,6,es,miguel,claude-fable-5-2
+41,antecedent,ant_comp_obj,1,,Miguel le repitió a Elena que ella estaba enfadada.,estaba,7,es,miguel,claude-fable-5-2
+41,antecedent,ant_comp_obj,0,,Miguel le repitió a Elena que estaba enfadada.,estaba,6,es,miguel,claude-fable-5-2
+42,antecedent,ant_comp_subj,1,,Pablo le aseguró a Laura que él estaba tranquilo.,estaba,7,es,pablo,claude-fable-5-2
+42,antecedent,ant_comp_subj,0,,Pablo le aseguró a Laura que estaba tranquilo.,estaba,6,es,pablo,claude-fable-5-2
+42,antecedent,ant_comp_obj,1,,Pablo le aseguró a Laura que ella estaba tranquila.,estaba,7,es,pablo,claude-fable-5-2
+42,antecedent,ant_comp_obj,0,,Pablo le aseguró a Laura que estaba tranquila.,estaba,6,es,pablo,claude-fable-5-2
+43,antecedent,ant_comp_subj,1,,Diego le escribió a Marta que él estaba solo.,estaba,7,es,diego,claude-fable-5-2
+43,antecedent,ant_comp_subj,0,,Diego le escribió a Marta que estaba solo.,estaba,6,es,diego,claude-fable-5-2
+43,antecedent,ant_comp_obj,1,,Diego le escribió a Marta que ella estaba sola.,estaba,7,es,diego,claude-fable-5-2
+43,antecedent,ant_comp_obj,0,,Diego le escribió a Marta que estaba sola.,estaba,6,es,diego,claude-fable-5-2
+44,antecedent,ant_comp_subj,1,,Javier le dijo a Sofía que él estaba invitado.,estaba,7,es,javier,claude-fable-5-2
+44,antecedent,ant_comp_subj,0,,Javier le dijo a Sofía que estaba invitado.,estaba,6,es,javier,claude-fable-5-2
+44,antecedent,ant_comp_obj,1,,Javier le dijo a Sofía que ella estaba invitada.,estaba,7,es,javier,claude-fable-5-2
+44,antecedent,ant_comp_obj,0,,Javier le dijo a Sofía que estaba invitada.,estaba,6,es,javier,claude-fable-5-2
+45,antecedent,ant_comp_subj,1,,Andrés le comentó a Isabel que él estaba delgado.,estaba,7,es,andres,claude-fable-5-2
+45,antecedent,ant_comp_subj,0,,Andrés le comentó a Isabel que estaba delgado.,estaba,6,es,andres,claude-fable-5-2
+45,antecedent,ant_comp_obj,1,,Andrés le comentó a Isabel que ella estaba delgada.,estaba,7,es,andres,claude-fable-5-2
+45,antecedent,ant_comp_obj,0,,Andrés le comentó a Isabel que estaba delgada.,estaba,6,es,andres,claude-fable-5-2
+46,antecedent,ant_comp_subj,1,,Jorge le contó a Paula que él estaba perdido.,estaba,7,es,jorge,claude-fable-5-2
+46,antecedent,ant_comp_subj,0,,Jorge le contó a Paula que estaba perdido.,estaba,6,es,jorge,claude-fable-5-2
+46,antecedent,ant_comp_obj,1,,Jorge le contó a Paula que ella estaba perdida.,estaba,7,es,jorge,claude-fable-5-2
+46,antecedent,ant_comp_obj,0,,Jorge le contó a Paula que estaba perdida.,estaba,6,es,jorge,claude-fable-5-2
+47,antecedent,ant_comp_subj,1,,Manuel le respondió a Rosa que él estaba ocupado.,estaba,7,es,manuel,claude-fable-5-2
+47,antecedent,ant_comp_subj,0,,Manuel le respondió a Rosa que estaba ocupado.,estaba,6,es,manuel,claude-fable-5-2
+47,antecedent,ant_comp_obj,1,,Manuel le respondió a Rosa que ella estaba ocupada.,estaba,7,es,manuel,claude-fable-5-2
+47,antecedent,ant_comp_obj,0,,Manuel le respondió a Rosa que estaba ocupada.,estaba,6,es,manuel,claude-fable-5-2
+48,antecedent,ant_comp_subj,1,,Sergio le susurró a Clara que él estaba nervioso.,estaba,7,es,sergio,claude-fable-5-2
+48,antecedent,ant_comp_subj,0,,Sergio le susurró a Clara que estaba nervioso.,estaba,6,es,sergio,claude-fable-5-2
+48,antecedent,ant_comp_obj,1,,Sergio le susurró a Clara que ella estaba nerviosa.,estaba,7,es,sergio,claude-fable-5-2
+48,antecedent,ant_comp_obj,0,,Sergio le susurró a Clara que estaba nerviosa.,estaba,6,es,sergio,claude-fable-5-2

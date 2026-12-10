@@ -1,0 +1,97 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,extraction,ext_subj,0,,¿Quién crees ganará la carrera?,ganará,2,es,,claude-opus-4.7
+1,extraction,ext_subj,1,,¿Quién crees que ganará la carrera?,ganará,3,es,,claude-opus-4.7
+2,extraction,ext_subj,0,,¿Quién piensas resolverá el rompecabezas?,resolverá,2,es,,claude-opus-4.7
+2,extraction,ext_subj,1,,¿Quién piensas que resolverá el rompecabezas?,resolverá,3,es,,claude-opus-4.7
+3,extraction,ext_subj,0,,¿Quién dices dirigirá el comité?,dirigirá,2,es,,claude-opus-4.7
+3,extraction,ext_subj,1,,¿Quién dices que dirigirá el comité?,dirigirá,3,es,,claude-opus-4.7
+4,extraction,ext_subj,0,,¿Quién supones escribirá el informe?,escribirá,2,es,,claude-opus-4.7
+4,extraction,ext_subj,1,,¿Quién supones que escribirá el informe?,escribirá,3,es,,claude-opus-4.7
+5,extraction,ext_subj,0,,¿Quién afirmas encontrará la respuesta?,encontrará,2,es,,claude-opus-4.7
+5,extraction,ext_subj,1,,¿Quién afirmas que encontrará la respuesta?,encontrará,3,es,,claude-opus-4.7
+6,extraction,ext_subj,0,,¿Quién sospechas romperá el silencio?,romperá,2,es,,claude-opus-4.7
+6,extraction,ext_subj,1,,¿Quién sospechas que romperá el silencio?,romperá,3,es,,claude-opus-4.7
+7,extraction,ext_subj,0,,¿Quién imaginas tomará el puesto?,tomará,2,es,,claude-opus-4.7
+7,extraction,ext_subj,1,,¿Quién imaginas que tomará el puesto?,tomará,3,es,,claude-opus-4.7
+8,extraction,ext_subj,0,,¿Quién supones visitará la clase?,visitará,2,es,,claude-fable-5-2
+8,extraction,ext_subj,1,,¿Quién supones que visitará la clase?,visitará,3,es,,claude-fable-5-2
+9,extraction,ext_subj,0,,¿Quién asumes abrirá la reunión?,abrirá,2,es,,claude-opus-4.7
+9,extraction,ext_subj,1,,¿Quién asumes que abrirá la reunión?,abrirá,3,es,,claude-opus-4.7
+10,extraction,ext_subj,0,,¿Quién admites enseñará la lección?,enseñará,2,es,,claude-opus-4.7
+10,extraction,ext_subj,1,,¿Quién admites que enseñará la lección?,enseñará,3,es,,claude-opus-4.7
+11,extraction,ext_subj,0,,¿Quién adivinas comprará la casa?,comprará,2,es,,claude-opus-4.7
+11,extraction,ext_subj,1,,¿Quién adivinas que comprará la casa?,comprará,3,es,,claude-opus-4.7
+12,extraction,ext_subj,0,,¿Quién argumentas salvará el proyecto?,salvará,2,es,,claude-opus-4.7
+12,extraction,ext_subj,1,,¿Quién argumentas que salvará el proyecto?,salvará,3,es,,claude-opus-4.7
+13,extraction,ext_subj,0,,¿Qué científico crees hará el descubrimiento?,hará,3,es,,claude-opus-4.7
+13,extraction,ext_subj,1,,¿Qué científico crees que hará el descubrimiento?,hará,4,es,,claude-opus-4.7
+14,extraction,ext_subj,0,,¿Qué autor piensas escribirá la secuela?,escribirá,3,es,,claude-opus-4.7
+14,extraction,ext_subj,1,,¿Qué autor piensas que escribirá la secuela?,escribirá,4,es,,claude-opus-4.7
+15,extraction,ext_subj,0,,¿Qué estudiante asumes aprobará el examen?,aprobará,3,es,,claude-opus-4.7
+15,extraction,ext_subj,1,,¿Qué estudiante asumes que aprobará el examen?,aprobará,4,es,,claude-opus-4.7
+16,extraction,ext_subj,0,,¿Qué cocinero imaginas preparará la cena?,preparará,3,es,,claude-fable-5-2
+16,extraction,ext_subj,1,,¿Qué cocinero imaginas que preparará la cena?,preparará,4,es,,claude-fable-5-2
+17,extraction,ext_subj,0,,¿Qué corredor supones terminará la carrera?,terminará,3,es,,claude-opus-4.7
+17,extraction,ext_subj,1,,¿Qué corredor supones que terminará la carrera?,terminará,4,es,,claude-opus-4.7
+18,extraction,ext_subj,0,,¿Qué artista imaginas pintará el mural?,pintará,3,es,,claude-opus-4.7
+18,extraction,ext_subj,1,,¿Qué artista imaginas que pintará el mural?,pintará,4,es,,claude-opus-4.7
+19,extraction,ext_subj,0,,¿Qué profesor afirmas corregirá los ensayos?,corregirá,3,es,,claude-opus-4.7
+19,extraction,ext_subj,1,,¿Qué profesor afirmas que corregirá los ensayos?,corregirá,4,es,,claude-opus-4.7
+20,extraction,ext_subj,0,,¿Qué médico sospechas tratará al paciente?,tratará,3,es,,claude-opus-4.7
+20,extraction,ext_subj,1,,¿Qué médico sospechas que tratará al paciente?,tratará,4,es,,claude-opus-4.7
+21,extraction,ext_subj,0,,¿Qué dices pasará en el juicio?,pasará,2,es,,claude-opus-4.7
+21,extraction,ext_subj,1,,¿Qué dices que pasará en el juicio?,pasará,3,es,,claude-opus-4.7
+22,extraction,ext_subj,0,,¿Qué supones saldrá mal mañana?,saldrá,2,es,,claude-opus-4.7
+22,extraction,ext_subj,1,,¿Qué supones que saldrá mal mañana?,saldrá,3,es,,claude-opus-4.7
+23,extraction,ext_subj,0,,¿Qué crees cambiará la próxima semana?,cambiará,2,es,,claude-opus-4.7
+23,extraction,ext_subj,1,,¿Qué crees que cambiará la próxima semana?,cambiará,3,es,,claude-opus-4.7
+24,extraction,ext_subj,0,,¿Qué piensas resultará de este plan?,resultará,2,es,,claude-opus-4.7
+24,extraction,ext_subj,1,,¿Qué piensas que resultará de este plan?,resultará,3,es,,claude-opus-4.7
+1,extraction,ext_obj,0,,¿Qué crees el científico descubrirá?,el,2,es,,claude-opus-4.7
+1,extraction,ext_obj,1,,¿Qué crees que el científico descubrirá?,el,3,es,,claude-opus-4.7
+2,extraction,ext_obj,0,,¿Qué piensas el autor publicará?,el,2,es,,claude-opus-4.7
+2,extraction,ext_obj,1,,¿Qué piensas que el autor publicará?,el,3,es,,claude-opus-4.7
+3,extraction,ext_obj,0,,¿Qué dices el comité elegirá?,el,2,es,,claude-opus-4.7
+3,extraction,ext_obj,1,,¿Qué dices que el comité elegirá?,el,3,es,,claude-opus-4.7
+4,extraction,ext_obj,0,,¿Qué supones el cocinero preparará?,el,2,es,,claude-opus-4.7
+4,extraction,ext_obj,1,,¿Qué supones que el cocinero preparará?,el,3,es,,claude-opus-4.7
+5,extraction,ext_obj,0,,¿Qué afirmas el testigo revelará?,el,2,es,,claude-opus-4.7
+5,extraction,ext_obj,1,,¿Qué afirmas que el testigo revelará?,el,3,es,,claude-opus-4.7
+6,extraction,ext_obj,0,,¿Qué sospechas el ladrón robará?,el,2,es,,claude-opus-4.7
+6,extraction,ext_obj,1,,¿Qué sospechas que el ladrón robará?,el,3,es,,claude-opus-4.7
+7,extraction,ext_obj,0,,¿Qué imaginas el escritor inventará?,el,2,es,,claude-opus-4.7
+7,extraction,ext_obj,1,,¿Qué imaginas que el escritor inventará?,el,3,es,,claude-opus-4.7
+8,extraction,ext_obj,0,,¿Qué supones el juez decidirá?,el,2,es,,claude-fable-5-2
+8,extraction,ext_obj,1,,¿Qué supones que el juez decidirá?,el,3,es,,claude-fable-5-2
+9,extraction,ext_obj,0,,¿Qué asumes el artista creará?,el,2,es,,claude-opus-4.7
+9,extraction,ext_obj,1,,¿Qué asumes que el artista creará?,el,3,es,,claude-opus-4.7
+10,extraction,ext_obj,0,,¿Qué admites el mecánico arreglará?,el,2,es,,claude-opus-4.7
+10,extraction,ext_obj,1,,¿Qué admites que el mecánico arreglará?,el,3,es,,claude-opus-4.7
+11,extraction,ext_obj,0,,¿Qué adivinas el granjero cultivará?,el,2,es,,claude-opus-4.7
+11,extraction,ext_obj,1,,¿Qué adivinas que el granjero cultivará?,el,3,es,,claude-opus-4.7
+12,extraction,ext_obj,0,,¿Qué argumentas el senador propondrá?,el,2,es,,claude-opus-4.7
+12,extraction,ext_obj,1,,¿Qué argumentas que el senador propondrá?,el,3,es,,claude-opus-4.7
+13,extraction,ext_obj,0,,¿Qué libro crees el profesor asignará?,el,3,es,,claude-opus-4.7
+13,extraction,ext_obj,1,,¿Qué libro crees que el profesor asignará?,el,4,es,,claude-opus-4.7
+14,extraction,ext_obj,0,,¿Qué canción piensas el grupo tocará?,el,3,es,,claude-opus-4.7
+14,extraction,ext_obj,1,,¿Qué canción piensas que el grupo tocará?,el,4,es,,claude-opus-4.7
+15,extraction,ext_obj,0,,¿Qué pintura asumes el museo expondrá?,el,3,es,,claude-opus-4.7
+15,extraction,ext_obj,1,,¿Qué pintura asumes que el museo expondrá?,el,4,es,,claude-opus-4.7
+16,extraction,ext_obj,0,,¿Qué plato imaginas el cocinero preparará?,el,3,es,,claude-fable-5-2
+16,extraction,ext_obj,1,,¿Qué plato imaginas que el cocinero preparará?,el,4,es,,claude-fable-5-2
+17,extraction,ext_obj,0,,¿Qué coche supones el conductor elegirá?,el,3,es,,claude-opus-4.7
+17,extraction,ext_obj,1,,¿Qué coche supones que el conductor elegirá?,el,4,es,,claude-opus-4.7
+18,extraction,ext_obj,0,,¿Qué novela imaginas el club leerá?,el,3,es,,claude-opus-4.7
+18,extraction,ext_obj,1,,¿Qué novela imaginas que el club leerá?,el,4,es,,claude-opus-4.7
+19,extraction,ext_obj,0,,¿Qué casa afirmas el comprador pagará?,el,3,es,,claude-opus-4.7
+19,extraction,ext_obj,1,,¿Qué casa afirmas que el comprador pagará?,el,4,es,,claude-opus-4.7
+20,extraction,ext_obj,0,,¿Qué película sospechas el crítico odiará?,el,3,es,,claude-opus-4.7
+20,extraction,ext_obj,1,,¿Qué película sospechas que el crítico odiará?,el,4,es,,claude-opus-4.7
+21,extraction,ext_obj,0,,¿A quién dices el entrenador contratará?,el,3,es,,claude-opus-4.7
+21,extraction,ext_obj,1,,¿A quién dices que el entrenador contratará?,el,4,es,,claude-opus-4.7
+22,extraction,ext_obj,0,,¿A quién supones el director elegirá?,el,3,es,,claude-opus-4.7
+22,extraction,ext_obj,1,,¿A quién supones que el director elegirá?,el,4,es,,claude-opus-4.7
+23,extraction,ext_obj,0,,¿A quién crees el jurado creerá?,el,3,es,,claude-opus-4.7
+23,extraction,ext_obj,1,,¿A quién crees que el jurado creerá?,el,4,es,,claude-opus-4.7
+24,extraction,ext_obj,0,,¿A quién piensas el jefe ascenderá?,el,3,es,,claude-opus-4.7
+24,extraction,ext_obj,1,,¿A quién piensas que el jefe ascenderá?,el,4,es,,claude-opus-4.7

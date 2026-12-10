@@ -1,0 +1,97 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,embedded_drop,emb_coref,1,Ana horneó galletas para la clase.,Ana dice que ella disfruta horneando.,disfruta,4,es,ana,claude-fable-5-2
+1,embedded_drop,emb_coref,0,Ana horneó galletas para la clase.,Ana dice que disfruta horneando.,disfruta,3,es,ana,claude-fable-5-2
+2,embedded_drop,emb_coref,1,Sara llegó a casa bastante temprano.,Sara afirma que ella terminó su tarea.,terminó,4,es,sara,claude-opus-4.7
+2,embedded_drop,emb_coref,0,Sara llegó a casa bastante temprano.,Sara afirma que terminó su tarea.,terminó,3,es,sara,claude-opus-4.7
+3,embedded_drop,emb_coref,1,Elena se unió al club de arte.,Elena piensa que ella necesita más práctica.,necesita,4,es,elena,claude-opus-4.7
+3,embedded_drop,emb_coref,0,Elena se unió al club de arte.,Elena piensa que necesita más práctica.,necesita,3,es,elena,claude-opus-4.7
+4,embedded_drop,emb_coref,1,Marta habló durante la reunión.,Marta sabe que ella cometió un error.,cometió,4,es,marta,claude-opus-4.7
+4,embedded_drop,emb_coref,0,Marta habló durante la reunión.,Marta sabe que cometió un error.,cometió,3,es,marta,claude-opus-4.7
+5,embedded_drop,emb_coref,1,Clara perdió el partido final.,Clara cree que ella merece otra oportunidad.,merece,4,es,clara,claude-opus-4.7
+5,embedded_drop,emb_coref,0,Clara perdió el partido final.,Clara cree que merece otra oportunidad.,merece,3,es,clara,claude-opus-4.7
+6,embedded_drop,emb_coref,1,Lucía perdió el autobús de la mañana.,Lucía admite que ella llegó tarde hoy.,llegó,4,es,lucia,claude-opus-4.7
+6,embedded_drop,emb_coref,0,Lucía perdió el autobús de la mañana.,Lucía admite que llegó tarde hoy.,llegó,3,es,lucia,claude-opus-4.7
+7,embedded_drop,emb_coref,1,Sofía revisó el horno dos veces.,Sofía insiste en que ella cerró la puerta.,cerró,5,es,sofia,claude-fable-5-2
+7,embedded_drop,emb_coref,0,Sofía revisó el horno dos veces.,Sofía insiste en que cerró la puerta.,cerró,4,es,sofia,claude-fable-5-2
+8,embedded_drop,emb_coref,1,Daniel corrió la carrera entera.,Daniel dice que él entrenó muy duro.,entrenó,4,es,daniel,claude-opus-4.7
+8,embedded_drop,emb_coref,0,Daniel corrió la carrera entera.,Daniel dice que entrenó muy duro.,entrenó,3,es,daniel,claude-opus-4.7
+9,embedded_drop,emb_coref,1,Mario cocinó una cena enorme.,Mario afirma que él sigue la receta.,sigue,4,es,mario,claude-opus-4.7
+9,embedded_drop,emb_coref,0,Mario cocinó una cena enorme.,Mario afirma que sigue la receta.,sigue,3,es,mario,claude-opus-4.7
+10,embedded_drop,emb_coref,1,Pablo estudió toda la noche.,Pablo piensa que él aprobó el examen.,aprobó,4,es,pablo,claude-opus-4.7
+10,embedded_drop,emb_coref,0,Pablo estudió toda la noche.,Pablo piensa que aprobó el examen.,aprobó,3,es,pablo,claude-opus-4.7
+11,embedded_drop,emb_coref,1,Lucas arregló la silla rota.,Lucas sabe que él hizo buen trabajo.,hizo,4,es,lucas,claude-opus-4.7
+11,embedded_drop,emb_coref,0,Lucas arregló la silla rota.,Lucas sabe que hizo buen trabajo.,hizo,3,es,lucas,claude-opus-4.7
+12,embedded_drop,emb_coref,1,Marco tomó el vuelo temprano.,Marco cree que él ahorró mucho dinero.,ahorró,4,es,marco,claude-opus-4.7
+12,embedded_drop,emb_coref,0,Marco tomó el vuelo temprano.,Marco cree que ahorró mucho dinero.,ahorró,3,es,marco,claude-opus-4.7
+13,embedded_drop,emb_coref,1,David adoptó un perro callejero.,David admite que él mima al cachorro.,mima,4,es,david,claude-opus-4.7
+13,embedded_drop,emb_coref,0,David adoptó un perro callejero.,David admite que mima al cachorro.,mima,3,es,david,claude-opus-4.7
+14,embedded_drop,emb_coref,1,Óscar pintó la cerca entera.,Óscar cree que él terminará para el viernes.,terminará,4,es,oscar,claude-fable-5-2
+14,embedded_drop,emb_coref,0,Óscar pintó la cerca entera.,Óscar cree que terminará para el viernes.,terminará,3,es,oscar,claude-fable-5-2
+15,embedded_drop,emb_coref,1,Ana cantó en el show de la tarde.,Ana jura que ella olvidó la letra.,olvidó,4,es,ana,claude-opus-4.7
+15,embedded_drop,emb_coref,0,Ana cantó en el show de la tarde.,Ana jura que olvidó la letra.,olvidó,3,es,ana,claude-opus-4.7
+16,embedded_drop,emb_coref,1,Sara llamó a la oficina principal.,Sara confirma que ella reservó la sala.,reservó,4,es,sara,claude-opus-4.7
+16,embedded_drop,emb_coref,0,Sara llamó a la oficina principal.,Sara confirma que reservó la sala.,reservó,3,es,sara,claude-opus-4.7
+17,embedded_drop,emb_coref,1,Elena plantó un pequeño jardín.,Elena dice que ella la riega todos los días.,riega,5,es,elena,claude-opus-4.7
+17,embedded_drop,emb_coref,0,Elena plantó un pequeño jardín.,Elena dice que la riega todos los días.,riega,4,es,elena,claude-opus-4.7
+18,embedded_drop,emb_coref,1,Daniel conoció a la nueva gerente.,Daniel piensa que él la impresionó mucho.,impresionó,5,es,daniel,claude-opus-4.7
+18,embedded_drop,emb_coref,0,Daniel conoció a la nueva gerente.,Daniel piensa que la impresionó mucho.,impresionó,4,es,daniel,claude-opus-4.7
+19,embedded_drop,emb_coref,1,Mario condujo por la fuerte tormenta.,Mario afirma que él condujo con calma.,condujo,4,es,mario,claude-opus-4.7
+19,embedded_drop,emb_coref,0,Mario condujo por la fuerte tormenta.,Mario afirma que condujo con calma.,condujo,3,es,mario,claude-opus-4.7
+20,embedded_drop,emb_coref,1,Pablo escribió un ensayo largo.,Pablo sabe que él necesita otra versión.,necesita,4,es,pablo,claude-opus-4.7
+20,embedded_drop,emb_coref,0,Pablo escribió un ensayo largo.,Pablo sabe que necesita otra versión.,necesita,3,es,pablo,claude-opus-4.7
+21,embedded_drop,emb_coref,1,Lucas se unió al club de ajedrez.,Lucas cree que él juega bastante bien.,juega,4,es,lucas,claude-opus-4.7
+21,embedded_drop,emb_coref,0,Lucas se unió al club de ajedrez.,Lucas cree que juega bastante bien.,juega,3,es,lucas,claude-opus-4.7
+22,embedded_drop,emb_coref,1,Marta vio la película entera.,Marta admite que ella lloró al final.,lloró,4,es,marta,claude-opus-4.7
+22,embedded_drop,emb_coref,0,Marta vio la película entera.,Marta admite que lloró al final.,lloró,3,es,marta,claude-opus-4.7
+23,embedded_drop,emb_coref,1,Clara habló con el entrenador principal.,Clara insiste en que ella quiere competir.,quiere,5,es,clara,claude-fable-5-2
+23,embedded_drop,emb_coref,0,Clara habló con el entrenador principal.,Clara insiste en que quiere competir.,quiere,4,es,clara,claude-fable-5-2
+24,embedded_drop,emb_coref,1,Marco abrió una pequeña panadería.,Marco cree que él atraerá a muchos clientes.,atraerá,4,es,marco,claude-fable-5-2
+24,embedded_drop,emb_coref,0,Marco abrió una pequeña panadería.,Marco cree que atraerá a muchos clientes.,atraerá,3,es,marco,claude-fable-5-2
+1,embedded_drop,emb_noncoref,1,Ana perdió el plazo otra vez.,Yo creo que ella necesita más tiempo.,necesita,4,es,ana,claude-opus-4.7
+1,embedded_drop,emb_noncoref,0,Ana perdió el plazo otra vez.,Yo creo que necesita más tiempo.,necesita,3,es,ana,claude-opus-4.7
+2,embedded_drop,emb_noncoref,1,Sara ganó el concurso de escritura.,Yo oigo que ella escribió sobre su familia.,escribió,4,es,sara,claude-opus-4.7
+2,embedded_drop,emb_noncoref,0,Sara ganó el concurso de escritura.,Yo oigo que escribió sobre su familia.,escribió,3,es,sara,claude-opus-4.7
+3,embedded_drop,emb_noncoref,1,Elena se mudó a una nueva ciudad.,Yo sé que ella ama su apartamento.,ama,4,es,elena,claude-opus-4.7
+3,embedded_drop,emb_noncoref,0,Elena se mudó a una nueva ciudad.,Yo sé que ama su apartamento.,ama,3,es,elena,claude-opus-4.7
+4,embedded_drop,emb_noncoref,1,Marta horneó el pastel de cumpleaños.,Yo sospecho que ella usó mantequilla fresca.,usó,4,es,marta,claude-opus-4.7
+4,embedded_drop,emb_noncoref,0,Marta horneó el pastel de cumpleaños.,Yo sospecho que usó mantequilla fresca.,usó,3,es,marta,claude-opus-4.7
+5,embedded_drop,emb_noncoref,1,Clara dejó la fiesta temprano.,Yo supongo que ella estaba cansada.,estaba,4,es,clara,claude-opus-4.7
+5,embedded_drop,emb_noncoref,0,Clara dejó la fiesta temprano.,Yo supongo que estaba cansada.,estaba,3,es,clara,claude-opus-4.7
+6,embedded_drop,emb_noncoref,1,Lucía empezó un nuevo pasatiempo.,Yo creo que ella toca la guitarra.,toca,4,es,lucia,claude-opus-4.7
+6,embedded_drop,emb_noncoref,0,Lucía empezó un nuevo pasatiempo.,Yo creo que toca la guitarra.,toca,3,es,lucia,claude-opus-4.7
+7,embedded_drop,emb_noncoref,1,Sofía llamó tres veces hoy.,Yo imagino que ella quiere un consejo.,quiere,4,es,sofia,claude-opus-4.7
+7,embedded_drop,emb_noncoref,0,Sofía llamó tres veces hoy.,Yo imagino que quiere un consejo.,quiere,3,es,sofia,claude-opus-4.7
+8,embedded_drop,emb_noncoref,1,Daniel llegó antes del amanecer hoy.,Yo pienso que él condujo toda la noche.,condujo,4,es,daniel,claude-opus-4.7
+8,embedded_drop,emb_noncoref,0,Daniel llegó antes del amanecer hoy.,Yo pienso que condujo toda la noche.,condujo,3,es,daniel,claude-opus-4.7
+9,embedded_drop,emb_noncoref,1,Mario faltó a la reunión del equipo.,Yo oigo que él tuvo un conflicto.,tuvo,4,es,mario,claude-opus-4.7
+9,embedded_drop,emb_noncoref,0,Mario faltó a la reunión del equipo.,Yo oigo que tuvo un conflicto.,tuvo,3,es,mario,claude-opus-4.7
+10,embedded_drop,emb_noncoref,1,Pablo terminó su proyecto final.,Yo sé que él trabajó muy duro.,trabajó,4,es,pablo,claude-opus-4.7
+10,embedded_drop,emb_noncoref,0,Pablo terminó su proyecto final.,Yo sé que trabajó muy duro.,trabajó,3,es,pablo,claude-opus-4.7
+11,embedded_drop,emb_noncoref,1,Lucas hizo el turno de la mañana.,Yo veo que él abrió a tiempo.,abrió,4,es,lucas,claude-opus-4.7
+11,embedded_drop,emb_noncoref,0,Lucas hizo el turno de la mañana.,Yo veo que abrió a tiempo.,abrió,3,es,lucas,claude-opus-4.7
+12,embedded_drop,emb_noncoref,1,Marco regresó de un largo viaje.,Yo sospecho que él visitó a sus primos.,visitó,4,es,marco,claude-opus-4.7
+12,embedded_drop,emb_noncoref,0,Marco regresó de un largo viaje.,Yo sospecho que visitó a sus primos.,visitó,3,es,marco,claude-opus-4.7
+13,embedded_drop,emb_noncoref,1,David aceptó la nueva oferta de trabajo.,Yo supongo que él necesita el dinero extra.,necesita,4,es,david,claude-opus-4.7
+13,embedded_drop,emb_noncoref,0,David aceptó la nueva oferta de trabajo.,Yo supongo que necesita el dinero extra.,necesita,3,es,david,claude-opus-4.7
+14,embedded_drop,emb_noncoref,1,Óscar arregló el fregadero de la cocina.,Yo creo que él vio un tutorial.,vio,4,es,oscar,claude-opus-4.7
+14,embedded_drop,emb_noncoref,0,Óscar arregló el fregadero de la cocina.,Yo creo que vio un tutorial.,vio,3,es,oscar,claude-opus-4.7
+15,embedded_drop,emb_noncoref,1,Ana cantó durante el show de la tarde.,Yo reconozco que ella practicó por meses.,practicó,4,es,ana,claude-opus-4.7
+15,embedded_drop,emb_noncoref,0,Ana cantó durante el show de la tarde.,Yo reconozco que practicó por meses.,practicó,3,es,ana,claude-opus-4.7
+16,embedded_drop,emb_noncoref,1,Sara plantó un pequeño árbol.,Yo noto que ella la riega a menudo.,riega,5,es,sara,claude-opus-4.7
+16,embedded_drop,emb_noncoref,0,Sara plantó un pequeño árbol.,Yo noto que la riega a menudo.,riega,4,es,sara,claude-opus-4.7
+17,embedded_drop,emb_noncoref,1,Elena tomó el vuelo muy tarde.,Yo imagino que ella ahorró algo de dinero.,ahorró,4,es,elena,claude-opus-4.7
+17,embedded_drop,emb_noncoref,0,Elena tomó el vuelo muy tarde.,Yo imagino que ahorró algo de dinero.,ahorró,3,es,elena,claude-opus-4.7
+18,embedded_drop,emb_noncoref,1,Daniel organizó una cena tranquila.,Yo oigo que él cocinó todo solo.,cocinó,4,es,daniel,claude-opus-4.7
+18,embedded_drop,emb_noncoref,0,Daniel organizó una cena tranquila.,Yo oigo que cocinó todo solo.,cocinó,3,es,daniel,claude-opus-4.7
+19,embedded_drop,emb_noncoref,1,Mario dejó la reunión temprano.,Yo veo que él corrió a otra cita.,corrió,4,es,mario,claude-opus-4.7
+19,embedded_drop,emb_noncoref,0,Mario dejó la reunión temprano.,Yo veo que corrió a otra cita.,corrió,3,es,mario,claude-opus-4.7
+20,embedded_drop,emb_noncoref,1,Pablo compró un coche pequeño.,Yo noto que él lo conduce a todas partes.,conduce,5,es,pablo,claude-opus-4.7
+20,embedded_drop,emb_noncoref,0,Pablo compró un coche pequeño.,Yo noto que lo conduce a todas partes.,conduce,4,es,pablo,claude-opus-4.7
+21,embedded_drop,emb_noncoref,1,Lucas estudió en la biblioteca.,Yo noto que él prefiere el silencio.,prefiere,4,es,lucas,claude-opus-4.7
+21,embedded_drop,emb_noncoref,0,Lucas estudió en la biblioteca.,Yo noto que prefiere el silencio.,prefiere,3,es,lucas,claude-opus-4.7
+22,embedded_drop,emb_noncoref,1,Marco pintó el porche delantero.,Yo sospecho que él eligió el color solo.,eligió,4,es,marco,claude-opus-4.7
+22,embedded_drop,emb_noncoref,0,Marco pintó el porche delantero.,Yo sospecho que eligió el color solo.,eligió,3,es,marco,claude-opus-4.7
+23,embedded_drop,emb_noncoref,1,Marta pescó un fuerte resfriado.,Yo sé que ella descansó en cama.,descansó,4,es,marta,claude-opus-4.7
+23,embedded_drop,emb_noncoref,0,Marta pescó un fuerte resfriado.,Yo sé que descansó en cama.,descansó,3,es,marta,claude-opus-4.7
+24,embedded_drop,emb_noncoref,1,Clara se unió al grupo de senderismo.,Yo afirmo que ella disfruta del aire libre.,disfruta,4,es,clara,claude-opus-4.7
+24,embedded_drop,emb_noncoref,0,Clara se unió al grupo de senderismo.,Yo afirmo que disfruta del aire libre.,disfruta,3,es,clara,claude-opus-4.7

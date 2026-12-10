@@ -1,0 +1,193 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando llegué a Madrid, yo trabajaba en un banco.",trabajaba,5,es,,claude-fable-5-2
+1,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando llegué a Madrid, trabajaba en un banco.",trabajaba,4,es,,claude-fable-5-2
+1,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando llegué a Madrid, yo trabajé en un banco.",trabajé,5,es,,claude-fable-5-2
+1,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando llegué a Madrid, trabajé en un banco.",trabajé,4,es,,claude-fable-5-2
+1,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Ana llegó a Madrid, ella trabajaba en un banco.",trabajaba,6,es,ana,claude-fable-5-2
+1,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Ana llegó a Madrid, trabajaba en un banco.",trabajaba,5,es,ana,claude-fable-5-2
+1,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Ana llegó a Madrid, ella trabajó en un banco.",trabajó,6,es,ana,claude-fable-5-2
+1,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Ana llegó a Madrid, trabajó en un banco.",trabajó,5,es,ana,claude-fable-5-2
+2,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando terminé la carrera, yo vivía con unos amigos.",vivía,5,es,,claude-fable-5-2
+2,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando terminé la carrera, vivía con unos amigos.",vivía,4,es,,claude-fable-5-2
+2,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando terminé la carrera, yo viví con unos amigos.",viví,5,es,,claude-fable-5-2
+2,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando terminé la carrera, viví con unos amigos.",viví,4,es,,claude-fable-5-2
+2,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Pedro terminó la carrera, él vivía con unos amigos.",vivía,6,es,pedro,claude-fable-5-2
+2,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Pedro terminó la carrera, vivía con unos amigos.",vivía,5,es,pedro,claude-fable-5-2
+2,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Pedro terminó la carrera, él vivió con unos amigos.",vivió,6,es,pedro,claude-fable-5-2
+2,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Pedro terminó la carrera, vivió con unos amigos.",vivió,5,es,pedro,claude-fable-5-2
+3,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando cumplí veinte años, yo estudiaba medicina en Sevilla.",estudiaba,5,es,,claude-fable-5-2
+3,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando cumplí veinte años, estudiaba medicina en Sevilla.",estudiaba,4,es,,claude-fable-5-2
+3,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando cumplí veinte años, yo estudié medicina en Sevilla.",estudié,5,es,,claude-fable-5-2
+3,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando cumplí veinte años, estudié medicina en Sevilla.",estudié,4,es,,claude-fable-5-2
+3,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Lucía cumplió veinte años, ella estudiaba medicina en Sevilla.",estudiaba,6,es,lucia,claude-fable-5-2
+3,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Lucía cumplió veinte años, estudiaba medicina en Sevilla.",estudiaba,5,es,lucia,claude-fable-5-2
+3,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Lucía cumplió veinte años, ella estudió medicina en Sevilla.",estudió,6,es,lucia,claude-fable-5-2
+3,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Lucía cumplió veinte años, estudió medicina en Sevilla.",estudió,5,es,lucia,claude-fable-5-2
+4,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando dejé el pueblo, yo conducía un camión viejo.",conducía,5,es,,claude-fable-5-2
+4,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando dejé el pueblo, conducía un camión viejo.",conducía,4,es,,claude-fable-5-2
+4,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando dejé el pueblo, yo conduje un camión viejo.",conduje,5,es,,claude-fable-5-2
+4,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando dejé el pueblo, conduje un camión viejo.",conduje,4,es,,claude-fable-5-2
+4,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Juan dejó el pueblo, él conducía un camión viejo.",conducía,6,es,juan,claude-fable-5-2
+4,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Juan dejó el pueblo, conducía un camión viejo.",conducía,5,es,juan,claude-fable-5-2
+4,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Juan dejó el pueblo, él condujo un camión viejo.",condujo,6,es,juan,claude-fable-5-2
+4,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Juan dejó el pueblo, condujo un camión viejo.",condujo,5,es,juan,claude-fable-5-2
+5,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando empecé el instituto, yo jugaba al baloncesto.",jugaba,5,es,,claude-fable-5-2
+5,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando empecé el instituto, jugaba al baloncesto.",jugaba,4,es,,claude-fable-5-2
+5,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando empecé el instituto, yo jugué al baloncesto.",jugué,5,es,,claude-fable-5-2
+5,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando empecé el instituto, jugué al baloncesto.",jugué,4,es,,claude-fable-5-2
+5,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando María empezó el instituto, ella jugaba al baloncesto.",jugaba,6,es,maria,claude-fable-5-2
+5,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando María empezó el instituto, jugaba al baloncesto.",jugaba,5,es,maria,claude-fable-5-2
+5,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando María empezó el instituto, ella jugó al baloncesto.",jugó,6,es,maria,claude-fable-5-2
+5,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando María empezó el instituto, jugó al baloncesto.",jugó,5,es,maria,claude-fable-5-2
+6,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando cambié de ciudad, yo tocaba el piano en un bar.",tocaba,5,es,,claude-fable-5-2
+6,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando cambié de ciudad, tocaba el piano en un bar.",tocaba,4,es,,claude-fable-5-2
+6,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando cambié de ciudad, yo toqué el piano en un bar.",toqué,5,es,,claude-fable-5-2
+6,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando cambié de ciudad, toqué el piano en un bar.",toqué,4,es,,claude-fable-5-2
+6,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Carlos cambió de ciudad, él tocaba el piano en un bar.",tocaba,6,es,carlos,claude-fable-5-2
+6,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Carlos cambió de ciudad, tocaba el piano en un bar.",tocaba,5,es,carlos,claude-fable-5-2
+6,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Carlos cambió de ciudad, él tocó el piano en un bar.",tocó,6,es,carlos,claude-fable-5-2
+6,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Carlos cambió de ciudad, tocó el piano en un bar.",tocó,5,es,carlos,claude-fable-5-2
+7,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando entré en la empresa, yo hablaba poco con los jefes.",hablaba,6,es,,claude-fable-5-2
+7,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando entré en la empresa, hablaba poco con los jefes.",hablaba,5,es,,claude-fable-5-2
+7,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando entré en la empresa, yo hablé poco con los jefes.",hablé,6,es,,claude-fable-5-2
+7,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando entré en la empresa, hablé poco con los jefes.",hablé,5,es,,claude-fable-5-2
+7,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Elena entró en la empresa, ella hablaba poco con los jefes.",hablaba,7,es,elena,claude-fable-5-2
+7,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Elena entró en la empresa, hablaba poco con los jefes.",hablaba,6,es,elena,claude-fable-5-2
+7,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Elena entró en la empresa, ella habló poco con los jefes.",habló,7,es,elena,claude-fable-5-2
+7,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Elena entró en la empresa, habló poco con los jefes.",habló,6,es,elena,claude-fable-5-2
+8,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando conocí a Marta, yo cantaba en un coro.",cantaba,5,es,,claude-fable-5-2
+8,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando conocí a Marta, cantaba en un coro.",cantaba,4,es,,claude-fable-5-2
+8,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando conocí a Marta, yo canté en un coro.",canté,5,es,,claude-fable-5-2
+8,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando conocí a Marta, canté en un coro.",canté,4,es,,claude-fable-5-2
+8,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Luis conoció a Marta, él cantaba en un coro.",cantaba,6,es,luis,claude-fable-5-2
+8,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Luis conoció a Marta, cantaba en un coro.",cantaba,5,es,luis,claude-fable-5-2
+8,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Luis conoció a Marta, él cantó en un coro.",cantó,6,es,luis,claude-fable-5-2
+8,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Luis conoció a Marta, cantó en un coro.",cantó,5,es,luis,claude-fable-5-2
+9,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando volví de Francia, yo enseñaba francés en una academia.",enseñaba,5,es,,claude-fable-5-2
+9,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando volví de Francia, enseñaba francés en una academia.",enseñaba,4,es,,claude-fable-5-2
+9,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando volví de Francia, yo enseñé francés en una academia.",enseñé,5,es,,claude-fable-5-2
+9,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando volví de Francia, enseñé francés en una academia.",enseñé,4,es,,claude-fable-5-2
+9,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Carmen volvió de Francia, ella enseñaba francés en una academia.",enseñaba,6,es,carmen,claude-fable-5-2
+9,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Carmen volvió de Francia, enseñaba francés en una academia.",enseñaba,5,es,carmen,claude-fable-5-2
+9,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Carmen volvió de Francia, ella enseñó francés en una academia.",enseñó,6,es,carmen,claude-fable-5-2
+9,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Carmen volvió de Francia, enseñó francés en una academia.",enseñó,5,es,carmen,claude-fable-5-2
+10,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando compré la casa, yo ahorraba mucho dinero.",ahorraba,5,es,,claude-fable-5-2
+10,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando compré la casa, ahorraba mucho dinero.",ahorraba,4,es,,claude-fable-5-2
+10,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando compré la casa, yo ahorré mucho dinero.",ahorré,5,es,,claude-fable-5-2
+10,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando compré la casa, ahorré mucho dinero.",ahorré,4,es,,claude-fable-5-2
+10,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Miguel compró la casa, él ahorraba mucho dinero.",ahorraba,6,es,miguel,claude-fable-5-2
+10,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Miguel compró la casa, ahorraba mucho dinero.",ahorraba,5,es,miguel,claude-fable-5-2
+10,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Miguel compró la casa, él ahorró mucho dinero.",ahorró,6,es,miguel,claude-fable-5-2
+10,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Miguel compró la casa, ahorró mucho dinero.",ahorró,5,es,miguel,claude-fable-5-2
+11,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando perdí el trabajo, yo escribía cuentos para niños.",escribía,5,es,,claude-fable-5-2
+11,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando perdí el trabajo, escribía cuentos para niños.",escribía,4,es,,claude-fable-5-2
+11,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando perdí el trabajo, yo escribí cuentos para niños.",escribí,5,es,,claude-fable-5-2
+11,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando perdí el trabajo, escribí cuentos para niños.",escribí,4,es,,claude-fable-5-2
+11,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Laura perdió el trabajo, ella escribía cuentos para niños.",escribía,6,es,laura,claude-fable-5-2
+11,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Laura perdió el trabajo, escribía cuentos para niños.",escribía,5,es,laura,claude-fable-5-2
+11,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Laura perdió el trabajo, ella escribió cuentos para niños.",escribió,6,es,laura,claude-fable-5-2
+11,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Laura perdió el trabajo, escribió cuentos para niños.",escribió,5,es,laura,claude-fable-5-2
+12,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando abrí la tienda, yo vendía libros usados.",vendía,5,es,,claude-fable-5-2
+12,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando abrí la tienda, vendía libros usados.",vendía,4,es,,claude-fable-5-2
+12,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando abrí la tienda, yo vendí libros usados.",vendí,5,es,,claude-fable-5-2
+12,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando abrí la tienda, vendí libros usados.",vendí,4,es,,claude-fable-5-2
+12,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Pablo abrió la tienda, él vendía libros usados.",vendía,6,es,pablo,claude-fable-5-2
+12,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Pablo abrió la tienda, vendía libros usados.",vendía,5,es,pablo,claude-fable-5-2
+12,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Pablo abrió la tienda, él vendió libros usados.",vendió,6,es,pablo,claude-fable-5-2
+12,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Pablo abrió la tienda, vendió libros usados.",vendió,5,es,pablo,claude-fable-5-2
+13,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando llegué al equipo, yo corría todas las mañanas.",corría,5,es,,claude-fable-5-2
+13,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando llegué al equipo, corría todas las mañanas.",corría,4,es,,claude-fable-5-2
+13,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando llegué al equipo, yo corrí todas las mañanas.",corrí,5,es,,claude-fable-5-2
+13,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando llegué al equipo, corrí todas las mañanas.",corrí,4,es,,claude-fable-5-2
+13,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Sofía llegó al equipo, ella corría todas las mañanas.",corría,6,es,sofia,claude-fable-5-2
+13,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Sofía llegó al equipo, corría todas las mañanas.",corría,5,es,sofia,claude-fable-5-2
+13,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Sofía llegó al equipo, ella corrió todas las mañanas.",corrió,6,es,sofia,claude-fable-5-2
+13,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Sofía llegó al equipo, corrió todas las mañanas.",corrió,5,es,sofia,claude-fable-5-2
+14,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando salí del hospital, yo dormía muchas horas.",dormía,5,es,,claude-fable-5-2
+14,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando salí del hospital, dormía muchas horas.",dormía,4,es,,claude-fable-5-2
+14,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando salí del hospital, yo dormí muchas horas.",dormí,5,es,,claude-fable-5-2
+14,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando salí del hospital, dormí muchas horas.",dormí,4,es,,claude-fable-5-2
+14,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Diego salió del hospital, él dormía muchas horas.",dormía,6,es,diego,claude-fable-5-2
+14,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Diego salió del hospital, dormía muchas horas.",dormía,5,es,diego,claude-fable-5-2
+14,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Diego salió del hospital, él durmió muchas horas.",durmió,6,es,diego,claude-fable-5-2
+14,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Diego salió del hospital, durmió muchas horas.",durmió,5,es,diego,claude-fable-5-2
+15,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando empecé el curso, yo leía muchas novelas.",leía,5,es,,claude-fable-5-2
+15,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando empecé el curso, leía muchas novelas.",leía,4,es,,claude-fable-5-2
+15,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando empecé el curso, yo leí muchas novelas.",leí,5,es,,claude-fable-5-2
+15,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando empecé el curso, leí muchas novelas.",leí,4,es,,claude-fable-5-2
+15,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Marta empezó el curso, ella leía muchas novelas.",leía,6,es,marta,claude-fable-5-2
+15,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Marta empezó el curso, leía muchas novelas.",leía,5,es,marta,claude-fable-5-2
+15,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Marta empezó el curso, ella leyó muchas novelas.",leyó,6,es,marta,claude-fable-5-2
+15,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Marta empezó el curso, leyó muchas novelas.",leyó,5,es,marta,claude-fable-5-2
+16,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando visité a los abuelos, yo cocinaba para toda la familia.",cocinaba,6,es,,claude-fable-5-2
+16,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando visité a los abuelos, cocinaba para toda la familia.",cocinaba,5,es,,claude-fable-5-2
+16,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando visité a los abuelos, yo cociné para toda la familia.",cociné,6,es,,claude-fable-5-2
+16,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando visité a los abuelos, cociné para toda la familia.",cociné,5,es,,claude-fable-5-2
+16,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Javier visitó a los abuelos, él cocinaba para toda la familia.",cocinaba,7,es,javier,claude-fable-5-2
+16,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Javier visitó a los abuelos, cocinaba para toda la familia.",cocinaba,6,es,javier,claude-fable-5-2
+16,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Javier visitó a los abuelos, él cocinó para toda la familia.",cocinó,7,es,javier,claude-fable-5-2
+16,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Javier visitó a los abuelos, cocinó para toda la familia.",cocinó,6,es,javier,claude-fable-5-2
+17,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando acabé el colegio, yo pintaba cuadros pequeños.",pintaba,5,es,,claude-fable-5-2
+17,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando acabé el colegio, pintaba cuadros pequeños.",pintaba,4,es,,claude-fable-5-2
+17,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando acabé el colegio, yo pinté cuadros pequeños.",pinté,5,es,,claude-fable-5-2
+17,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando acabé el colegio, pinté cuadros pequeños.",pinté,4,es,,claude-fable-5-2
+17,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Isabel acabó el colegio, ella pintaba cuadros pequeños.",pintaba,6,es,isabel,claude-fable-5-2
+17,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Isabel acabó el colegio, pintaba cuadros pequeños.",pintaba,5,es,isabel,claude-fable-5-2
+17,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Isabel acabó el colegio, ella pintó cuadros pequeños.",pintó,6,es,isabel,claude-fable-5-2
+17,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Isabel acabó el colegio, pintó cuadros pequeños.",pintó,5,es,isabel,claude-fable-5-2
+18,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando alquilé el piso, yo pagaba demasiado dinero.",pagaba,5,es,,claude-fable-5-2
+18,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando alquilé el piso, pagaba demasiado dinero.",pagaba,4,es,,claude-fable-5-2
+18,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando alquilé el piso, yo pagué demasiado dinero.",pagué,5,es,,claude-fable-5-2
+18,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando alquilé el piso, pagué demasiado dinero.",pagué,4,es,,claude-fable-5-2
+18,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Andrés alquiló el piso, él pagaba demasiado dinero.",pagaba,6,es,andres,claude-fable-5-2
+18,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Andrés alquiló el piso, pagaba demasiado dinero.",pagaba,5,es,andres,claude-fable-5-2
+18,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Andrés alquiló el piso, él pagó demasiado dinero.",pagó,6,es,andres,claude-fable-5-2
+18,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Andrés alquiló el piso, pagó demasiado dinero.",pagó,5,es,andres,claude-fable-5-2
+19,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando viajé a Italia, yo comía pasta todos los días.",comía,5,es,,claude-fable-5-2
+19,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando viajé a Italia, comía pasta todos los días.",comía,4,es,,claude-fable-5-2
+19,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando viajé a Italia, yo comí pasta todos los días.",comí,5,es,,claude-fable-5-2
+19,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando viajé a Italia, comí pasta todos los días.",comí,4,es,,claude-fable-5-2
+19,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Paula viajó a Italia, ella comía pasta todos los días.",comía,6,es,paula,claude-fable-5-2
+19,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Paula viajó a Italia, comía pasta todos los días.",comía,5,es,paula,claude-fable-5-2
+19,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Paula viajó a Italia, ella comió pasta todos los días.",comió,6,es,paula,claude-fable-5-2
+19,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Paula viajó a Italia, comió pasta todos los días.",comió,5,es,paula,claude-fable-5-2
+20,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando encontré el empleo, yo caminaba hasta la oficina.",caminaba,5,es,,claude-fable-5-2
+20,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando encontré el empleo, caminaba hasta la oficina.",caminaba,4,es,,claude-fable-5-2
+20,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando encontré el empleo, yo caminé hasta la oficina.",caminé,5,es,,claude-fable-5-2
+20,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando encontré el empleo, caminé hasta la oficina.",caminé,4,es,,claude-fable-5-2
+20,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Jorge encontró el empleo, él caminaba hasta la oficina.",caminaba,6,es,jorge,claude-fable-5-2
+20,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Jorge encontró el empleo, caminaba hasta la oficina.",caminaba,5,es,jorge,claude-fable-5-2
+20,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Jorge encontró el empleo, él caminó hasta la oficina.",caminó,6,es,jorge,claude-fable-5-2
+20,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Jorge encontró el empleo, caminó hasta la oficina.",caminó,5,es,jorge,claude-fable-5-2
+21,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando gané el premio, yo bailaba en una compañía pequeña.",bailaba,5,es,,claude-fable-5-2
+21,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando gané el premio, bailaba en una compañía pequeña.",bailaba,4,es,,claude-fable-5-2
+21,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando gané el premio, yo bailé en una compañía pequeña.",bailé,5,es,,claude-fable-5-2
+21,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando gané el premio, bailé en una compañía pequeña.",bailé,4,es,,claude-fable-5-2
+21,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Rosa ganó el premio, ella bailaba en una compañía pequeña.",bailaba,6,es,rosa,claude-fable-5-2
+21,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Rosa ganó el premio, bailaba en una compañía pequeña.",bailaba,5,es,rosa,claude-fable-5-2
+21,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Rosa ganó el premio, ella bailó en una compañía pequeña.",bailó,6,es,rosa,claude-fable-5-2
+21,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Rosa ganó el premio, bailó en una compañía pequeña.",bailó,5,es,rosa,claude-fable-5-2
+22,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando regresé al barrio, yo ayudaba en la panadería.",ayudaba,5,es,,claude-fable-5-2
+22,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando regresé al barrio, ayudaba en la panadería.",ayudaba,4,es,,claude-fable-5-2
+22,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando regresé al barrio, yo ayudé en la panadería.",ayudé,5,es,,claude-fable-5-2
+22,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando regresé al barrio, ayudé en la panadería.",ayudé,4,es,,claude-fable-5-2
+22,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Manuel regresó al barrio, él ayudaba en la panadería.",ayudaba,6,es,manuel,claude-fable-5-2
+22,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Manuel regresó al barrio, ayudaba en la panadería.",ayudaba,5,es,manuel,claude-fable-5-2
+22,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Manuel regresó al barrio, él ayudó en la panadería.",ayudó,6,es,manuel,claude-fable-5-2
+22,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Manuel regresó al barrio, ayudó en la panadería.",ayudó,5,es,manuel,claude-fable-5-2
+23,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando empecé la dieta, yo nadaba tres veces por semana.",nadaba,5,es,,claude-fable-5-2
+23,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando empecé la dieta, nadaba tres veces por semana.",nadaba,4,es,,claude-fable-5-2
+23,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando empecé la dieta, yo nadé tres veces por semana.",nadé,5,es,,claude-fable-5-2
+23,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando empecé la dieta, nadé tres veces por semana.",nadé,4,es,,claude-fable-5-2
+23,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Clara empezó la dieta, ella nadaba tres veces por semana.",nadaba,6,es,clara,claude-fable-5-2
+23,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Clara empezó la dieta, nadaba tres veces por semana.",nadaba,5,es,clara,claude-fable-5-2
+23,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Clara empezó la dieta, ella nadó tres veces por semana.",nadó,6,es,clara,claude-fable-5-2
+23,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Clara empezó la dieta, nadó tres veces por semana.",nadó,5,es,clara,claude-fable-5-2
+24,subject_drop_ambiguous,amb_1sg_impf,1,,"Cuando recibí la beca, yo viajaba mucho por Europa.",viajaba,5,es,,claude-fable-5-2
+24,subject_drop_ambiguous,amb_1sg_impf,0,,"Cuando recibí la beca, viajaba mucho por Europa.",viajaba,4,es,,claude-fable-5-2
+24,subject_drop_ambiguous,amb_1sg_pret,1,,"Cuando recibí la beca, yo viajé mucho por Europa.",viajé,5,es,,claude-fable-5-2
+24,subject_drop_ambiguous,amb_1sg_pret,0,,"Cuando recibí la beca, viajé mucho por Europa.",viajé,4,es,,claude-fable-5-2
+24,subject_drop_ambiguous,amb_3sg_impf,1,,"Cuando Sergio recibió la beca, él viajaba mucho por Europa.",viajaba,6,es,sergio,claude-fable-5-2
+24,subject_drop_ambiguous,amb_3sg_impf,0,,"Cuando Sergio recibió la beca, viajaba mucho por Europa.",viajaba,5,es,sergio,claude-fable-5-2
+24,subject_drop_ambiguous,amb_3sg_pret,1,,"Cuando Sergio recibió la beca, él viajó mucho por Europa.",viajó,6,es,sergio,claude-fable-5-2
+24,subject_drop_ambiguous,amb_3sg_pret,0,,"Cuando Sergio recibió la beca, viajó mucho por Europa.",viajó,5,es,sergio,claude-fable-5-2

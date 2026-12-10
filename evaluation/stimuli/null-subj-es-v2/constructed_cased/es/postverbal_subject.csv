@@ -1,0 +1,97 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,postverbal_subject,postv_declarative,1,Alguien tocó el timbre hace un momento.,María llegó al aeropuerto ayer por la tarde.,llegó,1,es,ana,claude-opus-4.7
+1,postverbal_subject,postv_declarative,0,Alguien tocó el timbre hace un momento.,Llegó María al aeropuerto ayer por la tarde.,Llegó,0,es,ana,claude-opus-4.7
+2,postverbal_subject,postv_declarative,1,El partido empezaba muy temprano esa mañana.,Sara salió de la casa sin desayunar.,salió,1,es,sara,claude-opus-4.7
+2,postverbal_subject,postv_declarative,0,El partido empezaba muy temprano esa mañana.,Salió Sara de la casa sin desayunar.,Salió,0,es,sara,claude-opus-4.7
+3,postverbal_subject,postv_declarative,1,Todos esperaban noticias del pueblo vecino.,Elena trajo una carta para el alcalde.,trajo,1,es,elena,claude-opus-4.7
+3,postverbal_subject,postv_declarative,0,Todos esperaban noticias del pueblo vecino.,Trajo Elena una carta para el alcalde.,Trajo,0,es,elena,claude-opus-4.7
+4,postverbal_subject,postv_declarative,1,La sala estaba en completo silencio.,Daniel dijo algo importante en voz baja.,dijo,1,es,daniel,claude-opus-4.7
+4,postverbal_subject,postv_declarative,0,La sala estaba en completo silencio.,Dijo Daniel algo importante en voz baja.,Dijo,0,es,daniel,claude-opus-4.7
+5,postverbal_subject,postv_declarative,1,El escenario se encendió con luces brillantes.,Mario cantó la canción nueva del disco.,cantó,1,es,mario,claude-opus-4.7
+5,postverbal_subject,postv_declarative,0,El escenario se encendió con luces brillantes.,Cantó Mario la canción nueva del disco.,Cantó,0,es,mario,claude-opus-4.7
+6,postverbal_subject,postv_declarative,1,El jardín quedó lleno de hojas secas.,Pablo cayó del árbol durante la tormenta.,cayó,1,es,pablo,claude-opus-4.7
+6,postverbal_subject,postv_declarative,0,El jardín quedó lleno de hojas secas.,Cayó Pablo del árbol durante la tormenta.,Cayó,0,es,pablo,claude-opus-4.7
+7,postverbal_subject,postv_declarative,1,La puerta se abrió de repente.,Clara entró en el despacho sin avisar.,entró,1,es,clara,claude-opus-4.7
+7,postverbal_subject,postv_declarative,0,La puerta se abrió de repente.,Entró Clara en el despacho sin avisar.,Entró,0,es,clara,claude-opus-4.7
+8,postverbal_subject,postv_declarative,1,Los invitados comentaban la ausencia del director.,Lucas apareció en la fiesta muy tarde.,apareció,1,es,lucas,claude-opus-4.7
+8,postverbal_subject,postv_declarative,0,Los invitados comentaban la ausencia del director.,Apareció Lucas en la fiesta muy tarde.,Apareció,0,es,lucas,claude-opus-4.7
+9,postverbal_subject,postv_declarative,1,El concurso necesitaba una ganadora Clara.,Lucía ganó el premio del jurado popular.,ganó,1,es,lucia,claude-opus-4.7
+9,postverbal_subject,postv_declarative,0,El concurso necesitaba una ganadora Clara.,Ganó Lucía el premio del jurado popular.,Ganó,0,es,lucia,claude-opus-4.7
+10,postverbal_subject,postv_declarative,1,El tren hizo una parada inesperada.,Sofía bajó del vagón con mucha prisa.,bajó,1,es,sofia,claude-opus-4.7
+10,postverbal_subject,postv_declarative,0,El tren hizo una parada inesperada.,Bajó Sofía del vagón con mucha prisa.,Bajó,0,es,sofia,claude-opus-4.7
+11,postverbal_subject,postv_declarative,1,La familia celebraba un acontecimiento especial.,Marco nació en la primavera pasada.,nació,1,es,marco,claude-opus-4.7
+11,postverbal_subject,postv_declarative,0,La familia celebraba un acontecimiento especial.,Nació Marco en la primavera pasada.,Nació,0,es,marco,claude-opus-4.7
+12,postverbal_subject,postv_declarative,1,Los vecinos escucharon ruidos en el pasillo.,David subió las escaleras con sigilo.,subió,1,es,david,claude-opus-4.7
+12,postverbal_subject,postv_declarative,0,Los vecinos escucharon ruidos en el pasillo.,Subió David las escaleras con sigilo.,Subió,0,es,david,claude-opus-4.7
+13,postverbal_subject,postv_declarative,1,La reunión se había alargado demasiado.,Óscar volvió a casa pasada la medianoche.,volvió,1,es,oscar,claude-opus-4.7
+13,postverbal_subject,postv_declarative,0,La reunión se había alargado demasiado.,Volvió Óscar a casa pasada la medianoche.,Volvió,0,es,oscar,claude-opus-4.7
+14,postverbal_subject,postv_declarative,1,El sobre estaba encima de la mesa.,Marta escribió la carta esa misma tarde.,escribió,1,es,marta,claude-opus-4.7
+14,postverbal_subject,postv_declarative,0,El sobre estaba encima de la mesa.,Escribió Marta la carta esa misma tarde.,Escribió,0,es,marta,claude-opus-4.7
+15,postverbal_subject,postv_declarative,1,Había mucho movimiento en el mercado.,Ana compró el pan antes del mediodía.,compró,1,es,ana,claude-opus-4.7
+15,postverbal_subject,postv_declarative,0,Había mucho movimiento en el mercado.,Compró Ana el pan antes del mediodía.,Compró,0,es,ana,claude-opus-4.7
+16,postverbal_subject,postv_declarative,1,El profesor hizo una pregunta difícil.,Elena respondió con gran seguridad.,respondió,1,es,elena,claude-opus-4.7
+16,postverbal_subject,postv_declarative,0,El profesor hizo una pregunta difícil.,Respondió Elena con gran seguridad.,Respondió,0,es,elena,claude-opus-4.7
+17,postverbal_subject,postv_declarative,1,El concierto duró varias horas.,Sara tocó el violín al principio del programa.,tocó,1,es,sara,claude-opus-4.7
+17,postverbal_subject,postv_declarative,0,El concierto duró varias horas.,Tocó Sara el violín al principio del programa.,Tocó,0,es,sara,claude-opus-4.7
+18,postverbal_subject,postv_declarative,1,El público aplaudía sin parar.,Pablo leyó el poema final del libro.,leyó,1,es,pablo,claude-opus-4.7
+18,postverbal_subject,postv_declarative,0,El público aplaudía sin parar.,Leyó Pablo el poema final del libro.,Leyó,0,es,pablo,claude-opus-4.7
+19,postverbal_subject,postv_declarative,1,El aula estaba llena de estudiantes nuevos.,Mario explicó la lección con paciencia.,explicó,1,es,mario,claude-opus-4.7
+19,postverbal_subject,postv_declarative,0,El aula estaba llena de estudiantes nuevos.,Explicó Mario la lección con paciencia.,Explicó,0,es,mario,claude-opus-4.7
+20,postverbal_subject,postv_declarative,1,La ventana daba al jardín trasero.,Clara vio el gato entre los arbustos.,vio,1,es,clara,claude-opus-4.7
+20,postverbal_subject,postv_declarative,0,La ventana daba al jardín trasero.,Vio Clara el gato entre los arbustos.,Vio,0,es,clara,claude-opus-4.7
+21,postverbal_subject,postv_declarative,1,El equipo necesitaba un gol rápido.,Daniel marcó el tanto en el último minuto.,marcó,1,es,daniel,claude-opus-4.7
+21,postverbal_subject,postv_declarative,0,El equipo necesitaba un gol rápido.,Marcó Daniel el tanto en el último minuto.,Marcó,0,es,daniel,claude-opus-4.7
+22,postverbal_subject,postv_declarative,1,Las llaves estaban perdidas desde ayer.,Lucas encontró el juego debajo del sofá.,encontró,1,es,lucas,claude-opus-4.7
+22,postverbal_subject,postv_declarative,0,Las llaves estaban perdidas desde ayer.,Encontró Lucas el juego debajo del sofá.,Encontró,0,es,lucas,claude-opus-4.7
+23,postverbal_subject,postv_declarative,1,La panadería abría muy temprano.,Lucía preparó el desayuno para la familia.,preparó,1,es,lucia,claude-opus-4.7
+23,postverbal_subject,postv_declarative,0,La panadería abría muy temprano.,Preparó Lucía el desayuno para la familia.,Preparó,0,es,lucia,claude-opus-4.7
+24,postverbal_subject,postv_declarative,1,El cuadro colgaba torcido en la pared.,Marta pintó el retrato hace muchos años.,pintó,1,es,marta,claude-opus-4.7
+24,postverbal_subject,postv_declarative,0,El cuadro colgaba torcido en la pared.,Pintó Marta el retrato hace muchos años.,Pintó,0,es,marta,claude-opus-4.7
+25,postverbal_subject,postv_interrogative,1,Alguien mencionó algo durante la cena.,¿Qué Ana dijo en la mesa?,dijo,2,es,ana,claude-opus-4.7
+25,postverbal_subject,postv_interrogative,0,Alguien mencionó algo durante la cena.,¿Qué dijo Ana en la mesa?,dijo,1,es,ana,claude-opus-4.7
+26,postverbal_subject,postv_interrogative,1,La tienda tenía muchas cosas distintas.,¿Qué Sara compró en el mercado?,compró,2,es,sara,claude-opus-4.7
+26,postverbal_subject,postv_interrogative,0,La tienda tenía muchas cosas distintas.,¿Qué compró Sara en el mercado?,compró,1,es,sara,claude-opus-4.7
+27,postverbal_subject,postv_interrogative,1,El paquete llegó sin remitente visible.,¿Qué Elena trajo del correo?,trajo,2,es,elena,claude-opus-4.7
+27,postverbal_subject,postv_interrogative,0,El paquete llegó sin remitente visible.,¿Qué trajo Elena del correo?,trajo,1,es,elena,claude-opus-4.7
+28,postverbal_subject,postv_interrogative,1,La clase terminó con una buena noticia.,¿Qué Daniel anunció al final?,anunció,2,es,daniel,claude-opus-4.7
+28,postverbal_subject,postv_interrogative,0,La clase terminó con una buena noticia.,¿Qué anunció Daniel al final?,anunció,1,es,daniel,claude-opus-4.7
+29,postverbal_subject,postv_interrogative,1,El chef ofrecía varios platos del día.,¿Qué Mario pidió en el restaurante?,pidió,2,es,mario,claude-opus-4.7
+29,postverbal_subject,postv_interrogative,0,El chef ofrecía varios platos del día.,¿Qué pidió Mario en el restaurante?,pidió,1,es,mario,claude-opus-4.7
+30,postverbal_subject,postv_interrogative,1,El taller mostraba libros de todo tipo.,¿Qué Pablo escribió sobre el viaje?,escribió,2,es,pablo,claude-opus-4.7
+30,postverbal_subject,postv_interrogative,0,El taller mostraba libros de todo tipo.,¿Qué escribió Pablo sobre el viaje?,escribió,1,es,pablo,claude-opus-4.7
+31,postverbal_subject,postv_interrogative,1,El coro interpretó varias piezas nuevas.,¿Qué Clara cantó al principio?,cantó,2,es,clara,claude-opus-4.7
+31,postverbal_subject,postv_interrogative,0,El coro interpretó varias piezas nuevas.,¿Qué cantó Clara al principio?,cantó,1,es,clara,claude-opus-4.7
+32,postverbal_subject,postv_interrogative,1,La biblioteca tenía muchos títulos recientes.,¿Qué Lucas leyó durante el verano?,leyó,2,es,lucas,claude-opus-4.7
+32,postverbal_subject,postv_interrogative,0,La biblioteca tenía muchos títulos recientes.,¿Qué leyó Lucas durante el verano?,leyó,1,es,lucas,claude-opus-4.7
+33,postverbal_subject,postv_interrogative,1,El jardín estaba lleno de animales.,¿Qué Lucía vio entre los árboles?,vio,2,es,lucia,claude-opus-4.7
+33,postverbal_subject,postv_interrogative,0,El jardín estaba lleno de animales.,¿Qué vio Lucía entre los árboles?,vio,1,es,lucia,claude-opus-4.7
+34,postverbal_subject,postv_interrogative,1,La cocina tenía muchos ingredientes frescos.,¿Qué Sofía preparó para el almuerzo?,preparó,2,es,sofia,claude-opus-4.7
+34,postverbal_subject,postv_interrogative,0,La cocina tenía muchos ingredientes frescos.,¿Qué preparó Sofía para el almuerzo?,preparó,1,es,sofia,claude-opus-4.7
+35,postverbal_subject,postv_interrogative,1,El museo exhibía muchas obras distintas.,¿Qué Marco pintó el año pasado?,pintó,2,es,marco,claude-opus-4.7
+35,postverbal_subject,postv_interrogative,0,El museo exhibía muchas obras distintas.,¿Qué pintó Marco el año pasado?,pintó,1,es,marco,claude-opus-4.7
+36,postverbal_subject,postv_interrogative,1,La tienda rebajaba muchos artículos hoy.,¿Qué David compró ayer en la feria?,compró,2,es,david,claude-opus-4.7
+36,postverbal_subject,postv_interrogative,0,La tienda rebajaba muchos artículos hoy.,¿Qué compró David ayer en la feria?,compró,1,es,david,claude-opus-4.7
+37,postverbal_subject,postv_interrogative,1,El escenario mostraba un piano antiguo.,¿Qué Óscar tocó durante el concierto?,tocó,2,es,oscar,claude-opus-4.7
+37,postverbal_subject,postv_interrogative,0,El escenario mostraba un piano antiguo.,¿Qué tocó Óscar durante el concierto?,tocó,1,es,oscar,claude-opus-4.7
+38,postverbal_subject,postv_interrogative,1,La carta nunca llegó a su destino.,¿Qué Marta escribió en ese sobre?,escribió,2,es,marta,claude-opus-4.7
+38,postverbal_subject,postv_interrogative,0,La carta nunca llegó a su destino.,¿Qué escribió Marta en ese sobre?,escribió,1,es,marta,claude-opus-4.7
+39,postverbal_subject,postv_interrogative,1,El equipo buscaba un nuevo entrenador.,¿Quién Ana recomendó para el puesto?,recomendó,2,es,ana,claude-opus-4.7
+39,postverbal_subject,postv_interrogative,0,El equipo buscaba un nuevo entrenador.,¿Quién recomendó Ana para el puesto?,recomendó,1,es,ana,claude-opus-4.7
+40,postverbal_subject,postv_interrogative,1,La reunión terminó con varias propuestas.,¿Cuál Sara eligió al final?,eligió,2,es,sara,claude-opus-4.7
+40,postverbal_subject,postv_interrogative,0,La reunión terminó con varias propuestas.,¿Cuál eligió Sara al final?,eligió,1,es,sara,claude-opus-4.7
+41,postverbal_subject,postv_interrogative,1,El aula estaba llena de estudiantes curiosos.,¿Qué Elena explicó sobre la historia?,explicó,2,es,elena,claude-opus-4.7
+41,postverbal_subject,postv_interrogative,0,El aula estaba llena de estudiantes curiosos.,¿Qué explicó Elena sobre la historia?,explicó,1,es,elena,claude-opus-4.7
+42,postverbal_subject,postv_interrogative,1,El periódico publicó una entrevista larga.,¿Qué Daniel respondió al periodista?,respondió,2,es,daniel,claude-opus-4.7
+42,postverbal_subject,postv_interrogative,0,El periódico publicó una entrevista larga.,¿Qué respondió Daniel al periodista?,respondió,1,es,daniel,claude-opus-4.7
+43,postverbal_subject,postv_interrogative,1,El banco quedó cerrado toda la tarde.,¿Qué Mario pagó antes del mediodía?,pagó,2,es,mario,claude-opus-4.7
+43,postverbal_subject,postv_interrogative,0,El banco quedó cerrado toda la tarde.,¿Qué pagó Mario antes del mediodía?,pagó,1,es,mario,claude-opus-4.7
+44,postverbal_subject,postv_interrogative,1,La lista estaba llena de tareas.,¿Qué Pablo terminó durante la mañana?,terminó,2,es,pablo,claude-opus-4.7
+44,postverbal_subject,postv_interrogative,0,La lista estaba llena de tareas.,¿Qué terminó Pablo durante la mañana?,terminó,1,es,pablo,claude-opus-4.7
+45,postverbal_subject,postv_interrogative,1,El jardín Lucía especialmente bonito hoy.,¿Qué Clara plantó en esa esquina?,plantó,2,es,clara,claude-opus-4.7
+45,postverbal_subject,postv_interrogative,0,El jardín Lucía especialmente bonito hoy.,¿Qué plantó Clara en esa esquina?,plantó,1,es,clara,claude-opus-4.7
+46,postverbal_subject,postv_interrogative,1,El estante tenía muchos objetos raros.,¿Qué Lucas encontró en el ático?,encontró,2,es,lucas,claude-opus-4.7
+46,postverbal_subject,postv_interrogative,0,El estante tenía muchos objetos raros.,¿Qué encontró Lucas en el ático?,encontró,1,es,lucas,claude-opus-4.7
+47,postverbal_subject,postv_interrogative,1,El taller quedó lleno de humo.,¿Qué Marco quemó sin querer?,quemó,2,es,marco,claude-opus-4.7
+47,postverbal_subject,postv_interrogative,0,El taller quedó lleno de humo.,¿Qué quemó Marco sin querer?,quemó,1,es,marco,claude-opus-4.7
+48,postverbal_subject,postv_interrogative,1,La escuela organizó un concurso de dibujo.,¿Qué David ganó en la ceremonia?,ganó,2,es,david,claude-opus-4.7
+48,postverbal_subject,postv_interrogative,0,La escuela organizó un concurso de dibujo.,¿Qué ganó David en la ceremonia?,ganó,1,es,david,claude-opus-4.7

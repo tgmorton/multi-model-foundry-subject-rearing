@@ -1,0 +1,97 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,se_impersonal,se_passive,1,,Se dice que ganará el partido el domingo.,dice,1,es,,claude-opus-4.7
+1,se_impersonal,se_passive,0,,Dicen que ganará el partido el domingo.,Dicen,0,es,,claude-opus-4.7
+2,se_impersonal,se_passive,1,,Se sabe que el precio subirá pronto.,sabe,1,es,,claude-opus-4.7
+2,se_impersonal,se_passive,0,,Saben que el precio subirá pronto.,Saben,0,es,,claude-opus-4.7
+3,se_impersonal,se_passive,1,,Se comenta que llegará un nuevo director.,comenta,1,es,,claude-opus-4.7
+3,se_impersonal,se_passive,0,,Comentan que llegará un nuevo director.,Comentan,0,es,,claude-opus-4.7
+4,se_impersonal,se_passive,1,,Se afirma que el acuerdo está cerrado.,afirma,1,es,,claude-opus-4.7
+4,se_impersonal,se_passive,0,,Afirman que el acuerdo está cerrado.,Afirman,0,es,,claude-opus-4.7
+5,se_impersonal,se_passive,1,,Se cree que la tormenta pasará rápido.,cree,1,es,,claude-opus-4.7
+5,se_impersonal,se_passive,0,,Creen que la tormenta pasará rápido.,Creen,0,es,,claude-opus-4.7
+6,se_impersonal,se_passive,1,,Se piensa que el plan funcionará bien.,piensa,1,es,,claude-opus-4.7
+6,se_impersonal,se_passive,0,,Piensan que el plan funcionará bien.,Piensan,0,es,,claude-opus-4.7
+7,se_impersonal,se_passive,1,,Se menciona que habrá una fiesta esta noche.,menciona,1,es,,claude-opus-4.7
+7,se_impersonal,se_passive,0,,Mencionan que habrá una fiesta esta noche.,Mencionan,0,es,,claude-opus-4.7
+8,se_impersonal,se_passive,1,,Se oye que los vecinos se mudaron ayer.,oye,1,es,,claude-opus-4.7
+8,se_impersonal,se_passive,0,,Oyen que los vecinos se mudaron ayer.,Oyen,0,es,,claude-opus-4.7
+9,se_impersonal,se_passive,1,,Se rumorea que subirán los impuestos pronto.,rumorea,1,es,,claude-opus-4.7
+9,se_impersonal,se_passive,0,,Rumorean que subirán los impuestos pronto.,Rumorean,0,es,,claude-opus-4.7
+10,se_impersonal,se_passive,1,,Se asegura que el tren llegará a tiempo.,asegura,1,es,,claude-opus-4.7
+10,se_impersonal,se_passive,0,,Aseguran que el tren llegará a tiempo.,Aseguran,0,es,,claude-opus-4.7
+11,se_impersonal,se_passive,1,,Se supone que vendrán todos los invitados.,supone,1,es,,claude-opus-4.7
+11,se_impersonal,se_passive,0,,Suponen que vendrán todos los invitados.,Suponen,0,es,,claude-opus-4.7
+12,se_impersonal,se_passive,1,,Se cuenta que aquel bosque está encantado.,cuenta,1,es,,claude-opus-4.7
+12,se_impersonal,se_passive,0,,Cuentan que aquel bosque está encantado.,Cuentan,0,es,,claude-opus-4.7
+13,se_impersonal,se_passive,1,,Se decía que el puente era muy antiguo.,decía,1,es,,claude-opus-4.7
+13,se_impersonal,se_passive,0,,Decían que el puente era muy antiguo.,Decían,0,es,,claude-opus-4.7
+14,se_impersonal,se_passive,1,,Se sabía que el examen sería difícil.,sabía,1,es,,claude-opus-4.7
+14,se_impersonal,se_passive,0,,Sabían que el examen sería difícil.,Sabían,0,es,,claude-opus-4.7
+15,se_impersonal,se_passive,1,,Se comentaba que el actor cambiaría de agencia.,comentaba,1,es,,claude-opus-4.7
+15,se_impersonal,se_passive,0,,Comentaban que el actor cambiaría de agencia.,Comentaban,0,es,,claude-opus-4.7
+16,se_impersonal,se_passive,1,,Se pensaba que el museo estaba cerrado.,pensaba,1,es,,claude-opus-4.7
+16,se_impersonal,se_passive,0,,Pensaban que el museo estaba cerrado.,Pensaban,0,es,,claude-opus-4.7
+17,se_impersonal,se_passive,1,,Se creía que aquel cuadro era valioso.,creía,1,es,,claude-opus-4.7
+17,se_impersonal,se_passive,0,,Creían que aquel cuadro era valioso.,Creían,0,es,,claude-opus-4.7
+18,se_impersonal,se_passive,1,,Se oía que los niños jugaban en el patio.,oía,1,es,,claude-opus-4.7
+18,se_impersonal,se_passive,0,,Oían que los niños jugaban en el patio.,Oían,0,es,,claude-opus-4.7
+19,se_impersonal,se_passive,1,,Se dijo que la reunión se había cancelado.,dijo,1,es,,claude-opus-4.7
+19,se_impersonal,se_passive,0,,Dijeron que la reunión se había cancelado.,Dijeron,0,es,,claude-opus-4.7
+20,se_impersonal,se_passive,1,,Se supo que el ladrón había escapado.,supo,1,es,,claude-opus-4.7
+20,se_impersonal,se_passive,0,,Supieron que el ladrón había escapado.,Supieron,0,es,,claude-opus-4.7
+21,se_impersonal,se_passive,1,,Se afirmó que el documento era auténtico.,afirmó,1,es,,claude-opus-4.7
+21,se_impersonal,se_passive,0,,Afirmaron que el documento era auténtico.,Afirmaron,0,es,,claude-opus-4.7
+22,se_impersonal,se_passive,1,,Se aseguró que el evento sería gratuito.,aseguró,1,es,,claude-opus-4.7
+22,se_impersonal,se_passive,0,,Aseguraron que el evento sería gratuito.,Aseguraron,0,es,,claude-opus-4.7
+23,se_impersonal,se_passive,1,,Se contaba que había un tesoro escondido.,contaba,1,es,,claude-opus-4.7
+23,se_impersonal,se_passive,0,,Contaban que había un tesoro escondido.,Contaban,0,es,,claude-opus-4.7
+24,se_impersonal,se_passive,1,,Se rumoreaba que la tienda iba a cerrar.,rumoreaba,1,es,,claude-opus-4.7
+24,se_impersonal,se_passive,0,,Rumoreaban que la tienda iba a cerrar.,Rumoreaban,0,es,,claude-opus-4.7
+25,se_impersonal,se_reflexive,1,,Se vendió la casa rápidamente el mes pasado.,vendió,1,es,,claude-opus-4.7
+25,se_impersonal,se_reflexive,0,,Alguien vendió la casa rápidamente el mes pasado.,vendió,1,es,,claude-opus-4.7
+26,se_impersonal,se_reflexive,1,,Se construyó el puente en pocos meses.,construyó,1,es,,claude-opus-4.7
+26,se_impersonal,se_reflexive,0,,Alguien construyó el puente en pocos meses.,construyó,1,es,,claude-opus-4.7
+27,se_impersonal,se_reflexive,1,,Se terminó el proyecto antes de la fecha límite.,terminó,1,es,,claude-opus-4.7
+27,se_impersonal,se_reflexive,0,,Alguien terminó el proyecto antes de la fecha límite.,terminó,1,es,,claude-opus-4.7
+28,se_impersonal,se_reflexive,1,,Se resolvió el problema sin mayores complicaciones.,resolvió,1,es,,claude-opus-4.7
+28,se_impersonal,se_reflexive,0,,Alguien resolvió el problema sin mayores complicaciones.,resolvió,1,es,,claude-opus-4.7
+29,se_impersonal,se_reflexive,1,,Se abrió la tienda muy temprano esta mañana.,abrió,1,es,,claude-opus-4.7
+29,se_impersonal,se_reflexive,0,,Alguien abrió la tienda muy temprano esta mañana.,abrió,1,es,,claude-opus-4.7
+30,se_impersonal,se_reflexive,1,,Se cerró la fábrica después de la crisis.,cerró,1,es,,claude-opus-4.7
+30,se_impersonal,se_reflexive,0,,Alguien cerró la fábrica después de la crisis.,cerró,1,es,,claude-opus-4.7
+31,se_impersonal,se_reflexive,1,,Se pintó la pared de color azul.,pintó,1,es,,claude-opus-4.7
+31,se_impersonal,se_reflexive,0,,Alguien pintó la pared de color azul.,pintó,1,es,,claude-opus-4.7
+32,se_impersonal,se_reflexive,1,,Se firmó el contrato sin leerlo con cuidado.,firmó,1,es,,claude-opus-4.7
+32,se_impersonal,se_reflexive,0,,Alguien firmó el contrato sin leerlo con cuidado.,firmó,1,es,,claude-opus-4.7
+33,se_impersonal,se_reflexive,1,,Se rompió la ventana durante la tormenta.,rompió,1,es,,claude-opus-4.7
+33,se_impersonal,se_reflexive,0,,Alguien rompió la ventana durante la tormenta.,rompió,1,es,,claude-opus-4.7
+34,se_impersonal,se_reflexive,1,,Se arregló el coche en el taller del barrio.,arregló,1,es,,claude-opus-4.7
+34,se_impersonal,se_reflexive,0,,Alguien arregló el coche en el taller del barrio.,arregló,1,es,,claude-opus-4.7
+35,se_impersonal,se_reflexive,1,,Se publica el libro cada primavera sin falta.,publica,1,es,,claude-opus-4.7
+35,se_impersonal,se_reflexive,0,,Alguien publica el libro cada primavera sin falta.,publica,1,es,,claude-opus-4.7
+36,se_impersonal,se_reflexive,1,,Se repara el tejado todos los veranos.,repara,1,es,,claude-opus-4.7
+36,se_impersonal,se_reflexive,0,,Alguien repara el tejado todos los veranos.,repara,1,es,,claude-opus-4.7
+37,se_impersonal,se_reflexive,1,,Se limpia la piscina una vez por semana.,limpia,1,es,,claude-opus-4.7
+37,se_impersonal,se_reflexive,0,,Alguien limpia la piscina una vez por semana.,limpia,1,es,,claude-opus-4.7
+38,se_impersonal,se_reflexive,1,,Se cocina el arroz con mucho cuidado.,cocina,1,es,,claude-opus-4.7
+38,se_impersonal,se_reflexive,0,,Alguien cocina el arroz con mucho cuidado.,cocina,1,es,,claude-opus-4.7
+39,se_impersonal,se_reflexive,1,,Se escribía la carta a mano en aquella época.,escribía,1,es,,claude-opus-4.7
+39,se_impersonal,se_reflexive,0,,Alguien escribía la carta a mano en aquella época.,escribía,1,es,,claude-opus-4.7
+40,se_impersonal,se_reflexive,1,,Se leía el periódico cada mañana en la cafetería.,leía,1,es,,claude-opus-4.7
+40,se_impersonal,se_reflexive,0,,Alguien leía el periódico cada mañana en la cafetería.,leía,1,es,,claude-opus-4.7
+41,se_impersonal,se_reflexive,1,,Se preparaba la cena mientras sonaba música suave.,preparaba,1,es,,claude-opus-4.7
+41,se_impersonal,se_reflexive,0,,Alguien preparaba la cena mientras sonaba música suave.,preparaba,1,es,,claude-opus-4.7
+42,se_impersonal,se_reflexive,1,,Se usaba el salón para las reuniones importantes.,usaba,1,es,,claude-opus-4.7
+42,se_impersonal,se_reflexive,0,,Alguien usaba el salón para las reuniones importantes.,usaba,1,es,,claude-opus-4.7
+43,se_impersonal,se_reflexive,1,,Se lavó la ropa con agua muy fría.,lavó,1,es,,claude-opus-4.7
+43,se_impersonal,se_reflexive,0,,Alguien lavó la ropa con agua muy fría.,lavó,1,es,,claude-opus-4.7
+44,se_impersonal,se_reflexive,1,,Se plantó el árbol en el jardín trasero.,plantó,1,es,,claude-opus-4.7
+44,se_impersonal,se_reflexive,0,,Alguien plantó el árbol en el jardín trasero.,plantó,1,es,,claude-opus-4.7
+45,se_impersonal,se_reflexive,1,,Se envió el paquete por correo urgente.,envió,1,es,,claude-opus-4.7
+45,se_impersonal,se_reflexive,0,,Alguien envió el paquete por correo urgente.,envió,1,es,,claude-opus-4.7
+46,se_impersonal,se_reflexive,1,,Se pierde la paciencia con facilidad por aquí.,pierde,1,es,,claude-opus-4.7
+46,se_impersonal,se_reflexive,0,,Alguien pierde la paciencia con facilidad por aquí.,pierde,1,es,,claude-opus-4.7
+47,se_impersonal,se_reflexive,1,,Se encuentra la respuesta al final del libro.,encuentra,1,es,,claude-opus-4.7
+47,se_impersonal,se_reflexive,0,,Alguien encuentra la respuesta al final del libro.,encuentra,1,es,,claude-opus-4.7
+48,se_impersonal,se_reflexive,1,,Se escuchaba la radio durante el desayuno.,escuchaba,1,es,,claude-opus-4.7
+48,se_impersonal,se_reflexive,0,,Alguien escuchaba la radio durante el desayuno.,escuchaba,1,es,,claude-opus-4.7

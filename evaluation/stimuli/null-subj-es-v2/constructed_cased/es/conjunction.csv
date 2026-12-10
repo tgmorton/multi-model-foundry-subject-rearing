@@ -1,0 +1,97 @@
+item_id,category,condition,pronoun_status,context,target,hotspot_token,hotspot_position,language,names,generator
+1,conjunction,conj_no_shift,1,Ana tenía mucha sed.,Ana abrió la botella y ella sirvió un poco de agua.,sirvió,6,es,ana,claude-opus-4.7
+1,conjunction,conj_no_shift,0,Ana tenía mucha sed.,Ana abrió la botella y sirvió un poco de agua.,sirvió,5,es,ana,claude-opus-4.7
+2,conjunction,conj_no_shift,1,Sara se sentía muy cansada.,Sara se sentó en el sofá y ella cerró los ojos.,cerró,8,es,sara,claude-opus-4.7
+2,conjunction,conj_no_shift,0,Sara se sentía muy cansada.,Sara se sentó en el sofá y cerró los ojos.,cerró,7,es,sara,claude-opus-4.7
+3,conjunction,conj_no_shift,1,Elena terminó sus deberes.,Elena preparó su mochila y ella salió para la escuela.,salió,6,es,elena,claude-opus-4.7
+3,conjunction,conj_no_shift,0,Elena terminó sus deberes.,Elena preparó su mochila y salió para la escuela.,salió,5,es,elena,claude-opus-4.7
+4,conjunction,conj_no_shift,1,Marta adora las flores frescas.,Marta caminó hasta el jardín y ella cortó unas rosas.,cortó,7,es,marta,claude-opus-4.7
+4,conjunction,conj_no_shift,0,Marta adora las flores frescas.,Marta caminó hasta el jardín y cortó unas rosas.,cortó,6,es,marta,claude-opus-4.7
+5,conjunction,conj_no_shift,1,Clara tuvo un día largo.,Clara llegó a casa y ella preparó un baño caliente.,preparó,6,es,clara,claude-opus-4.7
+5,conjunction,conj_no_shift,0,Clara tuvo un día largo.,Clara llegó a casa y preparó un baño caliente.,preparó,5,es,clara,claude-opus-4.7
+6,conjunction,conj_no_shift,1,Lucía adora leer.,Lucía se sentó junto a la ventana y ella abrió su novela.,abrió,9,es,lucia,claude-opus-4.7
+6,conjunction,conj_no_shift,0,Lucía adora leer.,Lucía se sentó junto a la ventana y abrió su novela.,abrió,8,es,lucia,claude-opus-4.7
+7,conjunction,conj_no_shift,1,Sofía quería pintar.,Sofía mezcló los colores y ella tomó el pincel.,tomó,6,es,sofia,claude-opus-4.7
+7,conjunction,conj_no_shift,0,Sofía quería pintar.,Sofía mezcló los colores y tomó el pincel.,tomó,5,es,sofia,claude-opus-4.7
+8,conjunction,conj_no_shift,1,Daniel se despertó tarde.,Daniel agarró su chaqueta y él corrió al autobús.,corrió,6,es,daniel,claude-opus-4.7
+8,conjunction,conj_no_shift,0,Daniel se despertó tarde.,Daniel agarró su chaqueta y corrió al autobús.,corrió,5,es,daniel,claude-opus-4.7
+9,conjunction,conj_no_shift,1,Mario tenía mucha hambre.,Mario abrió la nevera y él tomó un sándwich.,tomó,6,es,mario,claude-opus-4.7
+9,conjunction,conj_no_shift,0,Mario tenía mucha hambre.,Mario abrió la nevera y tomó un sándwich.,tomó,5,es,mario,claude-opus-4.7
+10,conjunction,conj_no_shift,1,Pablo disfruta las mañanas tranquilas.,Pablo preparó un café y él leyó el periódico.,leyó,6,es,pablo,claude-opus-4.7
+10,conjunction,conj_no_shift,0,Pablo disfruta las mañanas tranquilas.,Pablo preparó un café y leyó el periódico.,leyó,5,es,pablo,claude-opus-4.7
+11,conjunction,conj_no_shift,1,Lucas aprecia los discos antiguos.,Lucas limpió el tocadiscos y él puso algo de jazz.,puso,6,es,lucas,claude-opus-4.7
+11,conjunction,conj_no_shift,0,Lucas aprecia los discos antiguos.,Lucas limpió el tocadiscos y puso algo de jazz.,puso,5,es,lucas,claude-opus-4.7
+12,conjunction,conj_no_shift,1,Marco oyó un golpe.,Marco cruzó la sala y él abrió la puerta pesada.,abrió,6,es,marco,claude-opus-4.7
+12,conjunction,conj_no_shift,0,Marco oyó un golpe.,Marco cruzó la sala y abrió la puerta pesada.,abrió,5,es,marco,claude-opus-4.7
+13,conjunction,conj_no_shift,1,David tenía mucho frío.,David encendió un fuego pequeño y él calentó sus manos.,calentó,7,es,david,claude-opus-4.7
+13,conjunction,conj_no_shift,0,David tenía mucho frío.,David encendió un fuego pequeño y calentó sus manos.,calentó,6,es,david,claude-opus-4.7
+14,conjunction,conj_no_shift,1,Óscar tenía el día libre.,Óscar fue al parque y él alimentó a los patos.,alimentó,6,es,oscar,claude-opus-4.7
+14,conjunction,conj_no_shift,0,Óscar tenía el día libre.,Óscar fue al parque y alimentó a los patos.,alimentó,5,es,oscar,claude-opus-4.7
+15,conjunction,conj_no_shift,1,Ana organizó una fiesta pequeña.,Ana saludó a sus amigos y ella ofreció bebidas.,ofreció,7,es,ana,claude-opus-4.7
+15,conjunction,conj_no_shift,0,Ana organizó una fiesta pequeña.,Ana saludó a sus amigos y ofreció bebidas.,ofreció,6,es,ana,claude-opus-4.7
+16,conjunction,conj_no_shift,1,Sara aprendió una canción nueva.,Sara afinó la guitarra y ella tocó el primer verso.,tocó,6,es,sara,claude-opus-4.7
+16,conjunction,conj_no_shift,0,Sara aprendió una canción nueva.,Sara afinó la guitarra y tocó el primer verso.,tocó,5,es,sara,claude-opus-4.7
+17,conjunction,conj_no_shift,1,Clara se sentía inspirada hoy.,Clara afiló su lápiz y ella dibujó una escena rápida.,dibujó,6,es,clara,claude-opus-4.7
+17,conjunction,conj_no_shift,0,Clara se sentía inspirada hoy.,Clara afiló su lápiz y dibujó una escena rápida.,dibujó,5,es,clara,claude-opus-4.7
+18,conjunction,conj_no_shift,1,Daniel tenía tiempo extra.,Daniel lavó el coche y él barrió la entrada.,barrió,6,es,daniel,claude-opus-4.7
+18,conjunction,conj_no_shift,0,Daniel tenía tiempo extra.,Daniel lavó el coche y barrió la entrada.,barrió,5,es,daniel,claude-opus-4.7
+19,conjunction,conj_no_shift,1,Pablo planeó una caminata larga.,Pablo llenó su cantimplora y él ató sus botas.,ató,6,es,pablo,claude-opus-4.7
+19,conjunction,conj_no_shift,0,Pablo planeó una caminata larga.,Pablo llenó su cantimplora y ató sus botas.,ató,5,es,pablo,claude-opus-4.7
+20,conjunction,conj_no_shift,1,Lucas quería aire fresco.,Lucas salió afuera y él respiró la mañana fría.,respiró,5,es,lucas,claude-opus-4.7
+20,conjunction,conj_no_shift,0,Lucas quería aire fresco.,Lucas salió afuera y respiró la mañana fría.,respiró,4,es,lucas,claude-opus-4.7
+21,conjunction,conj_no_shift,1,Marco necesitaba concentrarse.,Marco cerró el portátil y él tomó un libro.,tomó,6,es,marco,claude-opus-4.7
+21,conjunction,conj_no_shift,0,Marco necesitaba concentrarse.,Marco cerró el portátil y tomó un libro.,tomó,5,es,marco,claude-opus-4.7
+22,conjunction,conj_no_shift,1,Óscar quería relajarse.,Óscar llenó la bañera y él encendió una vela.,encendió,6,es,oscar,claude-opus-4.7
+22,conjunction,conj_no_shift,0,Óscar quería relajarse.,Óscar llenó la bañera y encendió una vela.,encendió,5,es,oscar,claude-opus-4.7
+23,conjunction,conj_no_shift,1,Sofía vio a un perro callejero.,Sofía se arrodilló en la hierba y ella ofreció una mano suave.,ofreció,8,es,sofia,claude-opus-4.7
+23,conjunction,conj_no_shift,0,Sofía vio a un perro callejero.,Sofía se arrodilló en la hierba y ofreció una mano suave.,ofreció,7,es,sofia,claude-opus-4.7
+24,conjunction,conj_no_shift,1,David necesitaba ejercicio.,David se ató los zapatos y él trotó por la cuadra.,trotó,7,es,david,claude-opus-4.7
+24,conjunction,conj_no_shift,0,David necesitaba ejercicio.,David se ató los zapatos y trotó por la cuadra.,trotó,6,es,david,claude-opus-4.7
+1,conjunction,conj_shift,1,Ana se sentía mal.,Ana llamó al doctor y él recetó una medicina nueva.,recetó,6,es,ana,claude-opus-4.7
+1,conjunction,conj_shift,0,Ana se sentía mal.,Ana llamó al doctor y recetó una medicina nueva.,recetó,5,es,ana,claude-opus-4.7
+2,conjunction,conj_shift,1,Sara vio a un camarero amable.,Sara pidió al camarero y él trajo la comida rápidamente.,trajo,6,es,sara,claude-opus-4.7
+2,conjunction,conj_shift,0,Sara vio a un camarero amable.,Sara pidió al camarero y trajo la comida rápidamente.,trajo,5,es,sara,claude-opus-4.7
+3,conjunction,conj_shift,1,Elena necesitaba un vestido nuevo.,Elena visitó a la modista y ella cosió un vestido brillante.,cosió,7,es,elena,claude-opus-4.7
+3,conjunction,conj_shift,0,Elena necesitaba un vestido nuevo.,Elena visitó a la modista y cosió un vestido brillante.,cosió,6,es,elena,claude-opus-4.7
+4,conjunction,conj_shift,1,Marta tenía una fuga en el fregadero.,Marta avisó al fontanero y él arregló el desagüe pronto.,arregló,6,es,marta,claude-opus-4.7
+4,conjunction,conj_shift,0,Marta tenía una fuga en el fregadero.,Marta avisó al fontanero y arregló el desagüe pronto.,arregló,5,es,marta,claude-opus-4.7
+5,conjunction,conj_shift,1,Clara estaba perdida en el centro.,Clara preguntó a un desconocido y él señaló hacia la estación.,señaló,7,es,clara,claude-opus-4.7
+5,conjunction,conj_shift,0,Clara estaba perdida en el centro.,Clara preguntó a un desconocido y señaló hacia la estación.,señaló,6,es,clara,claude-opus-4.7
+6,conjunction,conj_shift,1,Lucía conoció a una desconocida amable.,Lucía saludó a la mujer y ella sonrió con calidez.,sonrió,7,es,lucia,claude-opus-4.7
+6,conjunction,conj_shift,0,Lucía conoció a una desconocida amable.,Lucía saludó a la mujer y sonrió con calidez.,sonrió,6,es,lucia,claude-opus-4.7
+7,conjunction,conj_shift,1,Sofía conoció a una panadera.,Sofía felicitó a la panadera y ella compartió su receta.,compartió,7,es,sofia,claude-opus-4.7
+7,conjunction,conj_shift,0,Sofía conoció a una panadera.,Sofía felicitó a la panadera y compartió su receta.,compartió,6,es,sofia,claude-opus-4.7
+8,conjunction,conj_shift,1,Daniel quería un corte de pelo.,Daniel se sentó frente a la peluquera y ella recortó su cabello con cuidado.,recortó,9,es,daniel,claude-opus-4.7
+8,conjunction,conj_shift,0,Daniel quería un corte de pelo.,Daniel se sentó frente a la peluquera y recortó su cabello con cuidado.,recortó,8,es,daniel,claude-opus-4.7
+9,conjunction,conj_shift,1,Mario vio a su antigua maestra.,Mario saludó a la maestra y ella sonrió al verlo.,sonrió,7,es,mario,claude-opus-4.7
+9,conjunction,conj_shift,0,Mario vio a su antigua maestra.,Mario saludó a la maestra y sonrió al verlo.,sonrió,6,es,mario,claude-opus-4.7
+10,conjunction,conj_shift,1,Pablo notó a un guardia alto.,Pablo se acercó al guardia y él asintió con cortesía.,asintió,7,es,pablo,claude-opus-4.7
+10,conjunction,conj_shift,0,Pablo notó a un guardia alto.,Pablo se acercó al guardia y asintió con cortesía.,asintió,6,es,pablo,claude-opus-4.7
+11,conjunction,conj_shift,1,Lucas necesitaba direcciones urgentes.,Lucas detuvo a una corredora y ella dibujó un mapa rápido.,dibujó,7,es,lucas,claude-opus-4.7
+11,conjunction,conj_shift,0,Lucas necesitaba direcciones urgentes.,Lucas detuvo a una corredora y dibujó un mapa rápido.,dibujó,6,es,lucas,claude-opus-4.7
+12,conjunction,conj_shift,1,Marco vio a una amiga cerca.,Marco abrazó a la amiga y ella rió con alegría.,rió,7,es,marco,claude-opus-4.7
+12,conjunction,conj_shift,0,Marco vio a una amiga cerca.,Marco abrazó a la amiga y rió con alegría.,rió,6,es,marco,claude-opus-4.7
+13,conjunction,conj_shift,1,David necesitaba un libro de consulta.,David preguntó a la bibliotecaria y ella buscó el volumen raro.,buscó,7,es,david,claude-opus-4.7
+13,conjunction,conj_shift,0,David necesitaba un libro de consulta.,David preguntó a la bibliotecaria y buscó el volumen raro.,buscó,6,es,david,claude-opus-4.7
+14,conjunction,conj_shift,1,Óscar conoció a la nueva entrenadora.,Óscar estrechó la mano a la entrenadora y ella lo recibió con calidez.,recibió,10,es,oscar,claude-opus-4.7
+14,conjunction,conj_shift,0,Óscar conoció a la nueva entrenadora.,Óscar estrechó la mano a la entrenadora y lo recibió con calidez.,recibió,9,es,oscar,claude-opus-4.7
+15,conjunction,conj_shift,1,Ana tenía un reloj roto.,Ana lo llevó al joyero y él reparó los pequeños engranajes.,reparó,7,es,ana,claude-opus-4.7
+15,conjunction,conj_shift,0,Ana tenía un reloj roto.,Ana lo llevó al joyero y reparó los pequeños engranajes.,reparó,6,es,ana,claude-opus-4.7
+16,conjunction,conj_shift,1,Sara quería verduras frescas.,Sara compró al granjero y él cargó las cajas arriba.,cargó,6,es,sara,claude-opus-4.7
+16,conjunction,conj_shift,0,Sara quería verduras frescas.,Sara compró al granjero y cargó las cajas arriba.,cargó,5,es,sara,claude-opus-4.7
+17,conjunction,conj_shift,1,Elena necesitaba consejo legal.,Elena escribió al abogado y él respondió en una hora.,respondió,6,es,elena,claude-opus-4.7
+17,conjunction,conj_shift,0,Elena necesitaba consejo legal.,Elena escribió al abogado y respondió en una hora.,respondió,5,es,elena,claude-opus-4.7
+18,conjunction,conj_shift,1,Clara necesitaba llegar a casa.,Clara saludó a un conductor y él frenó de inmediato.,frenó,7,es,clara,claude-opus-4.7
+18,conjunction,conj_shift,0,Clara necesitaba llegar a casa.,Clara saludó a un conductor y frenó de inmediato.,frenó,6,es,clara,claude-opus-4.7
+19,conjunction,conj_shift,1,Lucía derramó su bebida.,Lucía se disculpó con la camarera y ella limpió la mesa.,limpió,8,es,lucia,claude-opus-4.7
+19,conjunction,conj_shift,0,Lucía derramó su bebida.,Lucía se disculpó con la camarera y limpió la mesa.,limpió,7,es,lucia,claude-opus-4.7
+20,conjunction,conj_shift,1,Daniel conoció a una guía turística.,Daniel escuchó a la guía y ella explicó las ruinas antiguas.,explicó,7,es,daniel,claude-opus-4.7
+20,conjunction,conj_shift,0,Daniel conoció a una guía turística.,Daniel escuchó a la guía y explicó las ruinas antiguas.,explicó,6,es,daniel,claude-opus-4.7
+21,conjunction,conj_shift,1,Mario notó a una artista callejera.,Mario observó a la artista y ella pintó un retrato rápido.,pintó,7,es,mario,claude-opus-4.7
+21,conjunction,conj_shift,0,Mario notó a una artista callejera.,Mario observó a la artista y pintó un retrato rápido.,pintó,6,es,mario,claude-opus-4.7
+22,conjunction,conj_shift,1,Pablo necesitaba un café fuerte.,Pablo llamó a la barista y ella calentó la leche con cuidado.,calentó,7,es,pablo,claude-fable-5-2
+22,conjunction,conj_shift,0,Pablo necesitaba un café fuerte.,Pablo llamó a la barista y calentó la leche con cuidado.,calentó,6,es,pablo,claude-fable-5-2
+23,conjunction,conj_shift,1,Marco perdió su cartera.,Marco avisó al agente y él redactó un informe escrito.,redactó,6,es,marco,claude-opus-4.7
+23,conjunction,conj_shift,0,Marco perdió su cartera.,Marco avisó al agente y redactó un informe escrito.,redactó,5,es,marco,claude-opus-4.7
+24,conjunction,conj_shift,1,Óscar encontró a un niño perdido.,Óscar habló con la madre y ella lo agradeció entre lágrimas.,agradeció,8,es,oscar,claude-opus-4.7
+24,conjunction,conj_shift,0,Óscar encontró a un niño perdido.,Óscar habló con la madre y lo agradeció entre lágrimas.,agradeció,7,es,oscar,claude-opus-4.7

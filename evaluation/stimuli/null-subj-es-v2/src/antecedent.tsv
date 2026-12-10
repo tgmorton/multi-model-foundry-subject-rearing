@@ -1,0 +1,49 @@
+item_id	frame	subj	subj_gender	verb	obj	connective	copula	adj_m	adj_f
+1	adv	Ana	f	saludó a	Pedro	cuando	estaba	cansado	cansada
+2	adv	María	f	llamó a	Juan	cuando	estaba	preocupado	preocupada
+3	adv	Lucía	f	visitó a	Carlos	cuando	estaba	enfermo	enferma
+4	adv	Carmen	f	vio a	Luis	mientras	estaba	sentado	sentada
+5	adv	Elena	f	abrazó a	Miguel	cuando	estaba	nervioso	nerviosa
+6	adv	Laura	f	esperó a	Pablo	mientras	estaba	ocupado	ocupada
+7	adv	Marta	f	escuchó a	Diego	mientras	estaba	distraído	distraída
+8	adv	Sofía	f	acompañó a	Javier	cuando	estaba	asustado	asustada
+9	adv	Isabel	f	encontró a	Andrés	cuando	estaba	perdido	perdida
+10	adv	Paula	f	miró a	Jorge	mientras	estaba	callado	callada
+11	adv	Rosa	f	cuidó a	Manuel	cuando	estaba	solo	sola
+12	adv	Clara	f	fotografió a	Sergio	mientras	estaba	relajado	relajada
+13	adv	Pedro	m	saludó a	Lucía	cuando	estaba	distraído	distraída
+14	adv	Juan	m	llamó a	Carmen	cuando	estaba	aburrido	aburrida
+15	adv	Carlos	m	visitó a	Ana	cuando	estaba	preocupado	preocupada
+16	adv	Luis	m	vio a	María	mientras	estaba	sentado	sentada
+17	adv	Miguel	m	abrazó a	Laura	cuando	estaba	emocionado	emocionada
+18	adv	Pablo	m	esperó a	Elena	mientras	estaba	cansado	cansada
+19	adv	Diego	m	escuchó a	Sofía	mientras	estaba	enfadado	enfadada
+20	adv	Javier	m	acompañó a	Marta	cuando	estaba	enfermo	enferma
+21	adv	Andrés	m	encontró a	Paula	cuando	estaba	solo	sola
+22	adv	Jorge	m	miró a	Isabel	mientras	estaba	nervioso	nerviosa
+23	adv	Manuel	m	cuidó a	Clara	cuando	estaba	agotado	agotada
+24	adv	Sergio	m	fotografió a	Rosa	mientras	estaba	tranquilo	tranquila
+25	comp	Ana	f	le dijo a	Carlos	que	estaba	equivocado	equivocada
+26	comp	María	f	le comentó a	Pedro	que	estaba	cansado	cansada
+27	comp	Lucía	f	le contó a	Juan	que	estaba	invitado	invitada
+28	comp	Carmen	f	le explicó a	Miguel	que	estaba	preocupado	preocupada
+29	comp	Elena	f	le repitió a	Luis	que	estaba	nervioso	nerviosa
+30	comp	Laura	f	le aseguró a	Diego	que	estaba	preparado	preparada
+31	comp	Marta	f	le escribió a	Pablo	que	estaba	enfermo	enferma
+32	comp	Sofía	f	le dijo a	Andrés	que	estaba	distraído	distraída
+33	comp	Isabel	f	le comentó a	Javier	que	estaba	pálido	pálida
+34	comp	Paula	f	le contó a	Manuel	que	estaba	agotado	agotada
+35	comp	Rosa	f	le respondió a	Jorge	que	estaba	ocupado	ocupada
+36	comp	Clara	f	le susurró a	Sergio	que	estaba	aburrido	aburrida
+37	comp	Pedro	m	le dijo a	María	que	estaba	listo	lista
+38	comp	Juan	m	le comentó a	Ana	que	estaba	despistado	despistada
+39	comp	Carlos	m	le contó a	Carmen	que	estaba	contento	contenta
+40	comp	Luis	m	le explicó a	Lucía	que	estaba	equivocado	equivocada
+41	comp	Miguel	m	le repitió a	Elena	que	estaba	enfadado	enfadada
+42	comp	Pablo	m	le aseguró a	Laura	que	estaba	tranquilo	tranquila
+43	comp	Diego	m	le escribió a	Marta	que	estaba	solo	sola
+44	comp	Javier	m	le dijo a	Sofía	que	estaba	invitado	invitada
+45	comp	Andrés	m	le comentó a	Isabel	que	estaba	delgado	delgada
+46	comp	Jorge	m	le contó a	Paula	que	estaba	perdido	perdida
+47	comp	Manuel	m	le respondió a	Rosa	que	estaba	ocupado	ocupada
+48	comp	Sergio	m	le susurró a	Clara	que	estaba	nervioso	nerviosa
