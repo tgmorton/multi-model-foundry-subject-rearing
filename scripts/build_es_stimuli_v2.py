@@ -16,7 +16,7 @@ What changes from the previous version:
   * new `antecedent` cells: gender agreement says whether the embedded subject
     is the matrix subject (no pronoun expected) or the object (pronoun expected);
   * new `subject_drop_ambiguous` cells: the same sentence with a verb form that
-    does not mark person (imperfect) or one that does (preterite).
+    is shared by first and third person singular (imperfect) or one that is not (preterite).
 
 Also writes `item_key.csv` (one row per pair, both renderings, origin and what
 is expected) and, with `--tokenizer`, checks both renderings for unknown pieces.
@@ -94,7 +94,7 @@ HEADLINES = [
     "antecedent: preference for the pronoun in ant_*_obj minus ant_*_subj (same item, same words). "
     "A model that always prefers the shorter sentence scores zero.",
     "subject_drop_ambiguous: preference for the pronoun with the imperfect minus with the preterite "
-    "(same sentence). Positive means more pronouns where the verb does not mark person.",
+    "(same sentence). Positive means more pronouns where first and third person singular share a verb form.",
 ]
 
 

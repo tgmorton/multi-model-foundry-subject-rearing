@@ -44,7 +44,7 @@ MEASURE_NAME = {"mean": "Usual score", "slor": "Frequency-corrected score"}
 
 # What the member scored as "1" contains, and the eight categories shared with English.
 SHARED = [
-    ("subject_drop", "Subject pronoun, verb marks person"),
+    ("subject_drop", "Subject pronoun, verb marks person and number"),
     ("subject_drop_no_agreement", "Subject pronoun, verb form without agreement"),
     ("embedded_drop", "Embedded subject pronoun"),
     ("conjunction", "Subject pronoun in second conjunct"),
@@ -177,7 +177,7 @@ def fig_trajectory(wins: pd.DataFrame, out_dir: Path, n_seeds: dict) -> None:
     header(
         fig,
         "Overt-subject preference over training: English-trained and Spanish-trained GPT-2 large",
-        "Subject-drop pairs where the verb marks person (144 per language). Line: mean over runs. Band: range "
+        "Subject-drop pairs where the verb marks person and number (144 per language). Line: mean over runs. Band: range "
         "across runs. Spanish items: version 1, lowercase, unvetted.",
     )
     lang_legend(fig, lambda lang: f" (mean of {n_seeds[lang]} runs)")

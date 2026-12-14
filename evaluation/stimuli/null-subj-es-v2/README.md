@@ -25,7 +25,7 @@ usual eleven columns). `pronoun_status` 1 is always the member that contains the
 | Change | Pairs | Where |
 |---|---:|---|
 | New: antecedent items | 96 | `antecedent.csv` |
-| New: verb forms that do not mark person | 96 | `subject_drop_ambiguous.csv` |
+| New: verb forms shared by first and third person singular | 96 | `subject_drop_ambiguous.csv` |
 | New: real text | all of `natural/` | `natural_subject.csv` |
 | Replaced: third-person items whose "pronoun" was a demonstrative (*esta*, *estos*) now have human referents | 20 | `subject_drop.csv` |
 | Repaired: mood, missing prepositions, calques, translated weather sentences | 23 | five files; old wording is in `item_key.csv` |
@@ -62,11 +62,11 @@ Ana saludó a Pedro cuando él estaba cansado.     pronoun, object reading      
 - The complement frame (*Ana le dijo a Carlos que …*) is the weaker test: the adjective alone settles who is
   meant.
 
-**2. Verb forms that do not mark person** (`amb_*`; 24 items, each in first and third person)
+**2. Verb forms shared by first and third person singular** (`amb_*`; 24 items, each in first and third person)
 
 ```
 Cuando llegué a Madrid, (yo) trabajaba en un banco.    imperfect: same form for yo and él/ella
-Cuando llegué a Madrid, (yo) trabajé en un banco.      preterite: marks the person
+Cuando llegué a Madrid, (yo) trabajé en un banco.      preterite: yo and él/ella have different forms
 ```
 
 - Measure: preference for the pronoun with the imperfect minus with the preterite.
