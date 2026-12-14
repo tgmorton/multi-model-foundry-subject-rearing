@@ -202,6 +202,81 @@ def fig_formats(by_cond: pd.DataFrame, out_dir: Path) -> None:
     plt.close(fig)
 
 
+def over_training(results: Path, out_dir: Path) -> None:
+    """The difference measures at every checkpoint, when the `_traj_provisional` benchmarks have been scored."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from analysis.eval_v2.es_staging_summary import AXIS, INK, INK2, SURFACE, header
+
+    rows = []
+    for name in ("constructed_cased", "natural"):
+        tdir = results / f"null_subj_es_v2_{name}_traj_provisional"
+        cells = sorted((tdir / "items").glob("cell_id=gpt2_large-es-baseline-h1-s*.parquet")) if tdir.exists() else []
+        if not cells:
+            continue
+        uni = load_cell(results / bench(name) / "items" / "cell_id=ngram_1-es-baseline-h0-s0.parquet")
+        uni = uni[uni.checkpoint_step == uni.checkpoint_step.max()].set_index(KEY)
+        for path in cells:
+            c = load_cell(path)
+            u = uni.reindex(pd.MultiIndex.from_frame(c[KEY]))
+            assert (u.n_one.values == c.n_one.values).all() and (u.n_zero.values == c.n_zero.values).all(), path
+            c["m_slor"] = (c.lp_one - u.uni_one.values) / c.n_one - (c.lp_zero - u.uni_zero.values) / c.n_zero
+            ck = pd.read_parquet(tdir / "checkpoints" / path.name, columns=["checkpoint_step", "tokens_seen"])
+            c = c.merge(ck.drop_duplicates("checkpoint_step"), on="checkpoint_step")
+            cond = c.groupby(["checkpoint_step", "tokens_seen", "condition"]).m_slor.mean().unstack("condition")
+            for label, which, a, b, _ in HEADLINES:
+                if (which == "CONSTRUCTED") != (name == "constructed_cased"):
+                    continue
+                d = (cond[a[0]] - cond[b[0]]).reset_index(name="diff")
+                d["contrast"], d["cell"] = label, path.stem.replace("cell_id=", "")
+                rows.append(d)
+    if not rows:
+        return
+    t = pd.concat(rows, ignore_index=True)
+    t.to_csv(out_dir / "v2_over_training.csv", index=False)
+    n_runs = t.cell.nunique()
+
+    panels = [
+        ("Antecedent: object reading − subject reading", [(HEADLINES[0][0], "Adverbial clause"), (HEADLINES[1][0], "Complement clause")]),
+        ("Verb form: imperfect − preterite", [(HEADLINES[2][0], "1sg"), (HEADLINES[3][0], "3sg")]),
+        ("Real text: written with pronoun − written without", [(HEADLINES[4][0], "1sg"), (HEADLINES[5][0], "2sg"), (HEADLINES[6][0], "1pl")]),
+    ]
+    colors = ["#2a78d6", "#eb6834", "#1baf7a"]
+    fig, axes = plt.subplots(1, 3, figsize=(12.5, 4.9), sharey=True)
+    fig.subplots_adjust(left=0.065, right=0.985, bottom=0.21, top=1 - 0.95 / 4.9, wspace=0.07)
+    for ax, (title, lines) in zip(axes, panels):
+        ax.grid(axis="y")
+        ax.axhline(0, color=INK2, lw=0.9, zorder=1)
+        handles = []
+        for (label, short), color in zip(lines, colors):
+            g = t[(t.contrast == label) & (t.tokens_seen >= 1e6)].groupby("tokens_seen")["diff"]
+            mean, lo, hi = g.mean(), g.min(), g.max()
+            if not len(mean):
+                continue
+            ax.fill_between(mean.index, lo.values, hi.values, color=color, alpha=0.15, lw=0, zorder=1.5)
+            ax.plot(mean.index, mean.values, color=color, lw=2, zorder=3, solid_capstyle="round")
+            handles.append(plt.Line2D([], [], color=color, lw=2, label=short))
+        ax.set_xscale("log")
+        ax.set_xlim(1e6, 4.5e9)
+        ax.set_xticks([1e6, 1e7, 1e8, 1e9])
+        ax.set_xticklabels(["1M", "10M", "100M", "1B"])
+        ax.minorticks_off()
+        ax.set_title(title, fontsize=10.5, color=INK, loc="left", pad=8)
+        ax.set_xlabel("Training tokens seen")
+        ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=3, frameon=False, fontsize=10,
+                  labelcolor=INK, handlelength=2.0, columnspacing=1.4)
+    axes[0].set_ylabel("Difference in pronoun margin")
+    header(
+        fig,
+        "Difference in pronoun margin between matched cells over training: Spanish-trained GPT-2 large (version 2 items)",
+        f"Frequency-corrected score, per token. Line: mean of {n_runs} runs. Band: range across runs. Items unvetted.",
+    )
+    for ext in ("png", "pdf"):
+        fig.savefig(out_dir / f"v2_over_training.{ext}", dpi=200)
+    plt.close(fig)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", required=True, type=Path)
@@ -244,6 +319,7 @@ def main() -> None:
     head = pd.DataFrame(rows)
     head.to_csv(args.out_dir / "v2_headline.csv", index=False)
     fig_headline(head, args.out_dir)
+    over_training(args.results, args.out_dir)
 
     core = by_cond[by_cond.set.isin(["constructed", "constructed_cased"])]
     fmt = core.pivot_table(index=["model", "cell", "measure", "category", "condition"], columns="set", values="pref").reset_index()
