@@ -93,19 +93,20 @@ def fig_headline(head: pd.DataFrame, out_dir: Path) -> None:
     import matplotlib.pyplot as plt
     from analysis.eval_v2.es_staging_summary import AXIS, INK, INK2, SURFACE, header
 
+    n_runs = head[head.model == "gpt2_large"].cell.nunique()
     series = [
         ("ngram_3", "3-gram", "#2a78d6", "o"),
         ("ngram_5", "5-gram", "#0d366b", "o"),
-        ("gpt2_large", "GPT-2 large (one marker per run)", "#eb6834", "s"),
+        ("gpt2_large_pooled", f"GPT-2 large, mean of {n_runs} runs", "#eb6834", "s"),
     ]
     rows = [
         ("Antecedent, adverbial clause\nobject reading − subject reading", HEADLINES[0][0]),
         ("Antecedent, complement clause\nobject reading − subject reading", HEADLINES[1][0]),
-        ("Ambiguous verb form, 1sg\nimperfect − preterite", HEADLINES[2][0]),
-        ("Ambiguous verb form, 3sg\nimperfect − preterite", HEADLINES[3][0]),
-        ("Real text, 1sg\nwritten with pronoun − without", HEADLINES[4][0]),
-        ("Real text, 2sg\nwritten with pronoun − without", HEADLINES[5][0]),
-        ("Real text, 1pl\nwritten with pronoun − without", HEADLINES[6][0]),
+        ("Verb form, 1sg\nimperfect − preterite", HEADLINES[2][0]),
+        ("Verb form, 3sg\nimperfect − preterite", HEADLINES[3][0]),
+        ("Real text, 1sg\nwritten with pronoun − written without", HEADLINES[4][0]),
+        ("Real text, 2sg\nwritten with pronoun − written without", HEADLINES[5][0]),
+        ("Real text, 1pl\nwritten with pronoun − written without", HEADLINES[6][0]),
     ]
     d = head[(head.measure == "slor") & (head.set != "constructed")]
     fig, ax = plt.subplots(figsize=(10.5, 6.4))
@@ -121,23 +122,26 @@ def fig_headline(head: pd.DataFrame, out_dir: Path) -> None:
         for model, _, color, marker in series:
             for _, r in d[(d.contrast == contrast) & (d.model == model)].sort_values("cell").iterrows():
                 cells.append((r, color, marker))
-        offs = np.linspace(0.27, -0.27, len(cells))
+        offs = np.linspace(0.24, -0.24, len(cells))
         for (r, color, marker), off in zip(cells, offs):
             ax.plot([r.lo, r.hi], [y0 + off, y0 + off], color=color, lw=2, solid_capstyle="round", zorder=2)
             ax.plot(r.margin_diff, y0 + off, ls="none", marker=marker, markersize=7.5, color=color,
                     markeredgecolor=SURFACE, markeredgewidth=1.2, zorder=3)
+        runs = d[(d.contrast == contrast) & (d.model == "gpt2_large")].margin_diff.values
+        ax.plot(runs, np.full(len(runs), y0 + offs[-1] - 0.16), ls="none", marker="|", markersize=7,
+                markeredgewidth=1.4, color="#eb6834", alpha=0.75, zorder=2)
     ax.set_yticks(range(n))
     ax.set_yticklabels([lab for lab, _ in rows][::-1], color=INK)
     ax.set_ylim(-0.6, n - 0.4)
     ax.set_xlim(-0.3, 0.6)
     ax.set_xticks([-0.2, 0, 0.2, 0.4, 0.6])
     ax.set_xticklabels(["−0.2", "0", "+0.2", "+0.4", "+0.6"])
-    ax.set_xlabel("Difference in how much the model favours the pronoun (frequency-corrected score, per token)")
+    ax.set_xlabel("Difference in pronoun margin between the two cells")
     header(
         fig,
-        "Spanish-trained GPT-2 large: clear on real pronoun use, suggestive on verb ambiguity, nothing on the antecedent",
-        "Each row is a difference between two matched cells, so a model that just prefers shorter sentences sits "
-        "at zero. Bars: 95% interval over items.\nEnd of training, two runs. Items are unvetted.",
+        "Difference in pronoun margin between matched cells: Spanish-trained GPT-2 large and n-grams (version 2 items)",
+        "Margin = score with the pronoun minus score without it, frequency-corrected, per token. Bars: 95% interval "
+        "over items.\nEnd of training. Ticks under the orange bar: individual runs. Cased format and real-text sets. Items unvetted.",
     )
     handles = [plt.Line2D([], [], color=c, lw=2, marker=m, markersize=7, markeredgecolor=SURFACE, label=lab)
                for _, lab, c, m in series]
@@ -145,6 +149,56 @@ def fig_headline(head: pd.DataFrame, out_dir: Path) -> None:
                handlelength=2.2, columnspacing=1.6, fontsize=10, labelcolor=INK)
     for ext in ("png", "pdf"):
         fig.savefig(out_dir / f"v2_headline_measures.{ext}", dpi=200)
+    plt.close(fig)
+
+
+def fig_formats(by_cond: pd.DataFrame, out_dir: Path) -> None:
+    """Preference per constructed cell in the two renderings, GPT-2 large, mean over runs."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from analysis.eval_v2.es_staging_summary import AXIS, INK, INK2, SURFACE, header
+
+    d = by_cond[(by_cond.model == "gpt2_large") & (by_cond.measure == "mean")
+                & by_cond.set.isin(["constructed", "constructed_cased"])]
+    n_runs = d.cell.nunique()
+    t = d.groupby(["category", "condition", "set"]).pref.mean().unstack("set").reset_index()
+    order = ["subject_drop", "subject_drop_ambiguous", "antecedent", "embedded_drop", "conjunction", "control",
+             "expletive", "object_drop", "extraction", "postverbal_subject", "se_impersonal", "clitic_climbing"]
+    t["rank"] = t.category.map({c: i for i, c in enumerate(order)})
+    t = t.sort_values(["rank", "condition"]).reset_index(drop=True)
+    styles = {"constructed": ("Lowercase, punctuation split off", "#2a78d6", "o"),
+              "constructed_cased": ("Capitals and attached punctuation (as in training text)", "#eb6834", "s")}
+    fig, ax = plt.subplots(figsize=(10.5, 10.2))
+    fig.subplots_adjust(left=0.36, right=0.97, bottom=0.065, top=1 - 1.25 / 10.2)
+    ax.grid(axis="x")
+    ax.axvline(0.5, color=INK2, lw=0.9, ls=(0, (4, 3)), zorder=1)
+    n = len(t)
+    for i, r in t.iterrows():
+        y = n - 1 - i
+        if i and r.category != t.category[i - 1]:
+            ax.axhline(y + 0.5, color=AXIS, lw=0.8, zorder=1)
+        ax.plot([r.constructed, r.constructed_cased], [y, y], color=AXIS, lw=2, zorder=2, solid_capstyle="round")
+        for key, (_, color, marker) in styles.items():
+            ax.plot(r[key], y, ls="none", marker=marker, markersize=8, color=color, markeredgecolor=SURFACE,
+                    markeredgewidth=1.3, zorder=3, clip_on=False)
+    ax.set_yticks(range(n))
+    ax.set_yticklabels([f"{r.category} / {r.condition}" for _, r in t.iterrows()][::-1], color=INK, fontsize=9.5)
+    ax.set_ylim(-0.7, n - 0.3)
+    ax.set_xlim(0, 1)
+    ax.set_xticks([0, 0.25, 0.5, 0.75, 1.0])
+    ax.set_xlabel("Preference for the version containing the word (share of pairs)")
+    header(
+        fig,
+        "Preference for the version containing the word, by cell, in two text formats: Spanish-trained GPT-2 large",
+        f"Version 2 constructed items (744 pairs). Usual score. End of training, mean of {n_runs} runs. Items unvetted.",
+    )
+    handles = [plt.Line2D([], [], ls="none", marker=m, markersize=8, color=c, markeredgecolor=SURFACE, label=lab)
+               for lab, c, m in styles.values()]
+    fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.006, 1 - 0.70 / 10.2), ncol=2, frameon=False,
+               columnspacing=1.6, fontsize=10, labelcolor=INK, handletextpad=0.3)
+    for ext in ("png", "pdf"):
+        fig.savefig(out_dir / f"v2_preference_by_cell_two_formats.{ext}", dpi=200)
     plt.close(fig)
 
 
@@ -165,6 +219,7 @@ def main() -> None:
                              pref=(g[col] > 0).mean(), mean_margin=g[col].mean(), n=len(g)))
     by_cond = pd.DataFrame(rows)
     by_cond.to_csv(args.out_dir / "v2_by_condition.csv", index=False)
+    fig_formats(by_cond, args.out_dir)
 
     rows = []
     for label, which, a, b, is_paired in HEADLINES:
@@ -175,6 +230,17 @@ def main() -> None:
                     m, lo, hi, pa, pb, n = f(g, a, b, col)
                     rows.append(dict(contrast=label, set=s, cell=cell, model=cell.split("-")[0], measure=col[2:],
                                      margin_diff=m, lo=lo, hi=hi, pref_a=pa, pref_b=pb, n=n))
+    neural = allm[allm.model == "gpt2_large"]
+    n_runs = neural.cell.nunique()
+    pooled = (neural.groupby(["set"] + KEY)[["m_mean", "m_slor"]].mean().reset_index())
+    for label, which, a, b, is_paired in HEADLINES:
+        for s in (["constructed", "constructed_cased"] if which == "CONSTRUCTED" else [which]):
+            g = pooled[pooled.set == s]
+            for col in ("m_mean", "m_slor"):
+                f = paired if is_paired else unpaired
+                m, lo, hi, pa, pb, n = f(g, a, b, col)
+                rows.append(dict(contrast=label, set=s, cell=f"gpt2_large-mean-of-{n_runs}-runs", model="gpt2_large_pooled",
+                                 measure=col[2:], margin_diff=m, lo=lo, hi=hi, pref_a=pa, pref_b=pb, n=n))
     head = pd.DataFrame(rows)
     head.to_csv(args.out_dir / "v2_headline.csv", index=False)
     fig_headline(head, args.out_dir)
@@ -186,6 +252,7 @@ def main() -> None:
     pd.set_option("display.width", 250)
     show = head[(head.set != "constructed")].copy()
     show["who"] = np.where(show.model == "gpt2_large", "gpt2_large " + show.cell.str.split("-s").str[-1].str[:4], show.model)
+    show = show[show.model != "ngram_4"]
     for measure in ("mean", "slor"):
         t = show[show.measure == measure]
         print(f"\n== headline, {measure} (cased + natural): margin difference [95%]; pref A / pref B")

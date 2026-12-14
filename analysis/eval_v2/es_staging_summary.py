@@ -137,8 +137,8 @@ def load_all(results: Path) -> pd.DataFrame:
 
 def header(fig, title: str, subtitle: str) -> None:
     h = fig.get_figheight()
-    fig.text(0.012, 1 - 0.16 / h, title, fontsize=14, fontweight="bold", color=INK, va="top", ha="left")
-    fig.text(0.012, 1 - 0.47 / h, subtitle, fontsize=10, color=INK2, va="top", ha="left")
+    fig.text(0.012, 1 - 0.16 / h, title, fontsize=13, fontweight="bold", color=INK, va="top", ha="left")
+    fig.text(0.012, 1 - 0.45 / h, subtitle, fontsize=10.5, color=INK2, va="top", ha="left")
 
 
 def lang_legend(fig, extra_label=lambda lang: "") -> None:
@@ -174,12 +174,11 @@ def fig_trajectory(wins: pd.DataFrame, out_dir: Path, n_seeds: dict) -> None:
         ax.set_title(MEASURE_NAME[measure], fontsize=10.5, color=INK, loc="left", pad=8)
         ax.set_xlabel("Training tokens seen")
     axes[0].set_ylabel("Preference for the overt subject")
-    axes[0].text(4.2e9, 0.485, "no preference", fontsize=8.5, color=INK2, ha="right", va="top")
     header(
         fig,
-        "Subject pronouns over training: English-trained and Spanish-trained GPT-2 large",
-        "Share of subject-drop pairs (144 per language, verb marks person) where the version with the pronoun "
-        "scores higher. One line per full-length run. Spanish items are unvetted.",
+        "Overt-subject preference over training: English-trained and Spanish-trained GPT-2 large",
+        "Subject-drop pairs where the verb marks person (144 per language). One line per full-length run. "
+        "Spanish items: version 1, lowercase format, unvetted.",
     )
     lang_legend(fig, lambda lang: f" ({n_seeds[lang]} runs)")
     for ext in ("png", "pdf"):
@@ -217,9 +216,10 @@ def fig_endstate(end: pd.DataFrame, out_dir: Path) -> None:
         ax.set_xlabel("Preference for the version with the word")
     header(
         fig,
-        "End of training, by sentence type: English-trained and Spanish-trained GPT-2 large",
-        "Share of pairs where the version containing the word scores higher than the version without it. "
-        "Mean over runs. Spanish items are unvetted.",
+        "Preference for the version containing the word, by sentence type, at the end of training: "
+        "English-trained and Spanish-trained GPT-2 large",
+        "Share of pairs where the version with the word scores higher. Mean over full-length runs. "
+        "Spanish items: version 1, lowercase format, unvetted.",
     )
     lang_legend(fig)
     for ext in ("png", "pdf"):
