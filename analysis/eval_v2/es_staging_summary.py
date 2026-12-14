@@ -159,11 +159,11 @@ def fig_trajectory(wins: pd.DataFrame, out_dir: Path, n_seeds: dict) -> None:
         ax.grid(axis="y")
         ax.axhline(0.5, color=INK2, lw=0.9, ls=(0, (4, 3)), zorder=1)
         for lang, style in LANG.items():
-            for _, run in d[d.lang == lang].groupby("cell"):
-                t = run.groupby("tokens_seen")[measure].mean()
-                t = t[t.index >= 1e6]
-                ax.plot(t.index, t.values, color=style["color"], lw=1.8, alpha=0.9, zorder=3,
-                        solid_capstyle="round")
+            runs = d[(d.lang == lang) & (d.tokens_seen >= 1e6)].groupby(["cell", "tokens_seen"])[measure].mean()
+            g = runs.groupby("tokens_seen")
+            mean, lo, hi = g.mean(), g.min(), g.max()
+            ax.fill_between(mean.index, lo.values, hi.values, color=style["color"], alpha=0.15, lw=0, zorder=2)
+            ax.plot(mean.index, mean.values, color=style["color"], lw=2.0, zorder=3, solid_capstyle="round")
         ax.set_xscale("log")
         ax.set_xlim(1e6, 4.5e9)
         ax.set_ylim(0, 1)
@@ -177,13 +177,52 @@ def fig_trajectory(wins: pd.DataFrame, out_dir: Path, n_seeds: dict) -> None:
     header(
         fig,
         "Overt-subject preference over training: English-trained and Spanish-trained GPT-2 large",
-        "Subject-drop pairs where the verb marks person (144 per language). One line per full-length run. "
-        "Spanish items: version 1, lowercase format, unvetted.",
+        "Subject-drop pairs where the verb marks person (144 per language). Line: mean over runs. Band: range "
+        "across runs. Spanish items: version 1, lowercase, unvetted.",
     )
-    lang_legend(fig, lambda lang: f" ({n_seeds[lang]} runs)")
+    lang_legend(fig, lambda lang: f" (mean of {n_seeds[lang]} runs)")
     for ext in ("png", "pdf"):
         fig.savefig(out_dir / f"es_vs_en_subject_drop_trajectory.{ext}", dpi=200)
     plt.close(fig)
+
+
+def fig_trajectory_by_type(traj: pd.DataFrame, out_dir: Path, n_seeds: dict) -> None:
+    """Eight shared sentence types over training, one averaged line per language."""
+    for measure, tag in (("mean", "usual"), ("slor", "corrected")):
+        fig, axes = plt.subplots(2, 4, figsize=(13.0, 6.6), sharey=True, sharex=True)
+        fig.subplots_adjust(left=0.055, right=0.99, bottom=0.09, top=1 - 1.27 / 6.6, wspace=0.07, hspace=0.24)
+        for ax, (cat, label) in zip(axes.ravel(), SHARED):
+            ax.grid(axis="y")
+            ax.axhline(0.5, color=INK2, lw=0.9, ls=(0, (4, 3)), zorder=1)
+            for lang, style in LANG.items():
+                d = traj[(traj.lang == lang) & (traj.category == cat) & (traj.tokens_seen >= 1e6)]
+                g = d.groupby("tokens_seen")[measure]
+                mean, lo, hi = g.mean(), g.min(), g.max()
+                ax.fill_between(mean.index, lo.values, hi.values, color=style["color"], alpha=0.15, lw=0, zorder=2)
+                ax.plot(mean.index, mean.values, color=style["color"], lw=1.9, zorder=3, solid_capstyle="round")
+            ax.set_xscale("log")
+            ax.set_xlim(1e6, 4.5e9)
+            ax.set_ylim(0, 1)
+            ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
+            ax.set_xticks([1e6, 1e7, 1e8, 1e9])
+            ax.set_xticklabels(["1M", "10M", "100M", "1B"])
+            ax.minorticks_off()
+            ax.set_title(label, fontsize=10, color=INK, loc="left", pad=6)
+        for ax in axes[1]:
+            ax.set_xlabel("Training tokens seen")
+        for ax in axes[:, 0]:
+            ax.set_ylabel("Preference (share of pairs)")
+        header(
+            fig,
+            "Preference for the version containing the word over training, by sentence type: "
+            "English-trained and Spanish-trained GPT-2 large",
+            f"{MEASURE_NAME[measure]}. Line: mean over runs. Band: range across runs. "
+            "Spanish items: version 1, lowercase, unvetted.",
+        )
+        lang_legend(fig, lambda lang: f" (mean of {n_seeds[lang]} runs)")
+        for ext in ("png", "pdf"):
+            fig.savefig(out_dir / f"es_vs_en_trajectory_by_type_{tag}.{ext}", dpi=200)
+        plt.close(fig)
 
 
 def fig_endstate(end: pd.DataFrame, out_dir: Path) -> None:
@@ -265,6 +304,7 @@ def main() -> None:
 
     neural_end = by_cat[by_cat.model == "gpt2_large"]
     fig_trajectory(wins, args.out_dir, n_seeds)
+    fig_trajectory_by_type(traj, args.out_dir, n_seeds)
     fig_endstate(neural_end, args.out_dir)
 
     show = (by_cat.groupby(["lang", "model", "measure", "category"]).pref.mean().unstack(["lang", "model", "measure"]))
